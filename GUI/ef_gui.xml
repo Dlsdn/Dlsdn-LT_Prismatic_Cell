@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<start>
+	<module				name="GUI"		mode="Simulation"		title="MCS[LT - Prismatic Cell] - GUI"		language="kor"/>
+	
+	<file_descriptor				file="file\io\descriptor.xml"/>
+	<file_virtual_io				file="file\io\io_virtual_gui.xml"/>	
+	<file_module_link_write			file="file\io\module_link_write.xml"/>
+	<file_gui_log_exception			file="file\gui_log_exception_io.xml"/>
+	
+	<file_module_link_alarm			module="SEQ"	offset="0"	file="..\SEQ\file\io\alarm.xml"/>
+	<file_module_link_descriptor	module="SEQ"				file="..\SEQ\file\io\descriptor.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_virtual_oem.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_virtual_system.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_virtual_lot.xml"/>
+	
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_r2405_rtex.xml"/>
+
+	
+
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_sequence_svm.xml"/>
+	
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_manager_ins_stagea.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_manager_ins_stageb.xml"/>
+	
+	
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_control_mode.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_monitor_eqp.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_monitor_reason.xml"/>
+	
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_scheduler.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_simulation.xml"/>
+	
+	
+
+	<screen_offset		x="0"		y="0"/>
+	
+	<user_level_info	index_io_name="sUser_Level_Index"	level_descriptor="Unknown,User,Admin,Master,OEM"/>
+	
+	<object_interlock	load="Yes"	name="GUI_Interlock"																															dll="bin\GUI"				namespace="GUI"					class="GUI_Interlock"				option=""/>
+
+	<screen				load="Yes"	name="Top"					module="GUI"	x="0"		y="0"		level="0"	interlock=""	navi=""											dll="bin\GUI"				namespace="GUI"					class="Top"							option="file\oem_info.ini"/>
+	<screen				load="Yes"	name="Recipe_Control"		module="SEQ"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Recipe"							dll="bin\GUI"				namespace="GUI"		    		class="Recipe_Control"				option=""/>											
+	<screen				load="Yes"	name="OP_Recipe"			module="SEQ"	x="0"		y="160"		level="0"	interlock=""	navi="dNavi_Top,Recipe"							dll="bin\GUI.Screen.RecipeMotor.CAN"	namespace="GUI.Screen.RecipeMotor.CAN"	class="Main"	option="bin\screen_recipe_motor_can.ini"/>
+		
+	<screen				load="Yes"	name="Side_Main"			module="SEQ"	x="1770"	y="80"		level="0"	interlock=""	navi="dNavi_Top,Main"							dll="bin\GUI"				namespace="GUI"					class="Side_Main"					option=""/>
+	<screen				load="Yes"	name="OP_Main"				module="SEQ"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Main,dNavi_Side_Main,Main"		dll="bin\GUI"				namespace="GUI"					class="Operation_Main"				option="..\SEQ\file\cfg\reason_register.ini,..\SEQ\file\cfg\reason_priority.cfg"/>
+	<screen				load="No"	name="OP_Main_DB_Sync"		module="SEQ"	x="0"		y="80"		level="2"	interlock=""	navi="dNavi_Top,Main,dNavi_Side_Main,DBSync"	dll="bin\GUI"				namespace="GUI"					class="Operation_DB_Sync"			option=""/>
+	<screen				load="No"	name="OP_Image_Monitor"		module="SEQ"	x="1920"	y="0"		level="0"	interlock=""	navi="dPopup_Image_Monitor,Show"				dll="bin\GUI"				namespace="GUI"					class="Operation_Image_Monitor"		option="E:\VisionSys\INSPECT,..\SEQ\file\cfg\inspection_data.json"/>
+		
+		
+	<screen				load="Yes"	name="Side_Maint"			module="SEQ"	x="1770"	y="80"		level="0"	interlock=""	navi="dNavi_Top,Maint"							dll="bin\GUI"				namespace="GUI"					class="Side_Maint"					option=""/>
+	<screen				load="Yes"	name="OP_Maint"				module="SEQ"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Maint,dNavi_Side_Maint,Maint"	dll="bin\GUI"				namespace="GUI"					class="Operation_Maint"				option="..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml"/>
+		
+	<screen				load="Yes"	name="OP_Reason"			module="GUI"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Reason"							dll="bin\GUI.Screen.Reason.Register"	namespace="GUI.Screen.Reason.Register"	class="Main"						option="bin\screen_reason_register.ini"/>
+	<screen				load="Yes"	name="OP_Alarm"				module="GUI"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Alarm"							dll="bin\GUI.Screen.Alarm"	namespace="GUI.Screen.Alarm"	class="Main"						option="bin\screen_alarm.ini"/>
+		
+	<popup_modeless		load="No"	name="Popup_Cylinder"		module="SEQ"	title=""				level="0"	interlock=""	navi="dPopup_Cylinder_Cycle,Show"				dll="bin\GUI"				namespace="GUI"					class="Popup_Cylinder"				option=""/>
+	<popup_modeless		load="No"	name="Popup_Setting_All"	module="SEQ"	title=""				level="0"	interlock=""	navi="dPopup_Setting_All,Show"					dll="bin\GUI"				namespace="GUI"					class="Popup_Setting_All"			option=""/>
+	<popup_modeless		load="No"	name="Popup_Door"			module="SEQ"	title=""				level="0"	interlock=""	navi="SEQ+dMON_Popup_Door_Show,Show"			dll="bin\GUI"							namespace="GUI"							class="Popup_Door"					option=""/>
+	<popup_modeless		load="Yes"	name="Popup_Initial"		module="SEQ"	title=""				level="0"	interlock=""	navi="SEQ+dCTL_Mode_Popup_Show,Show"			dll="bin\GUI"							namespace="GUI"							class="Popup_System_Ready"			option=""/>
+	<popup_modeless		load="Yes"	name="Popup_Pause"			module="SEQ"	title=""				level="0"	interlock=""	navi="SEQ+dSCH_Pause_Popup_Show,Show"			dll="bin\GUI"							namespace="GUI"							class="Popup_System_Pause"			option=""/>
+</start>

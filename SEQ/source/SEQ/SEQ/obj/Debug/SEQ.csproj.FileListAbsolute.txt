@@ -1,0 +1,124 @@
+D:\enscape\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\bin\SEQ.dll
+D:\enscape\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\bin\SEQ.pdb
+D:\enscape\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main_outermost\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\bin\SEQ.dll
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\bin\SEQ.pdb
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\bin\SEQ.dll
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.dll
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.pdb
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\bin\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\bin\SEQ.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\bin\SEQ.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\bin\SEQ.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\bin\SEQ.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\bin\SEQ.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\bin\SEQ.pdb
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CopyComplete
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\bin\SEQ.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\bin\SEQ.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CopyComplete
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CopyComplete
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb

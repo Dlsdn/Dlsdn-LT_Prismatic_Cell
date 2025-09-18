@@ -1,0 +1,753 @@
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\bin\GUI.dll
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\bin\GUI.pdb
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Vision_Interface.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Motor_Speed.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_2D_Monitor.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_104.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_65.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_36.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_48.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_8x3.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x3.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18x17.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_36x8.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_8x36.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Operating_Ratio.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_NG.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OK.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC2.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC1.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_LD.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OT.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_LD.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_NG.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OK.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC1.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC2.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OT.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_NG.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC2.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC1.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OT.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OK.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_LD.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_Laser.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_BCR.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control_Sync.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\MBIN-2301-01_DONGWON_2170_CAN\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Vision_Interface.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Motor_Speed.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_2D_Monitor.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_104.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_65.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_36.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_48.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_8x3.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x3.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18x17.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_36x8.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_8x36.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Operating_Ratio.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_NG.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OK.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC2.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC1.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_LD.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OT.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_LD.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_NG.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OK.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC1.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC2.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OT.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_NG.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC2.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC1.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OT.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OK.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_LD.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_Laser.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_BCR.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control_Sync.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202303_bat_aoi_caninspection_dw2170_main\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Motor_Speed.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Vision_Interface.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x3.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x7.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_LD.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_NG.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OK.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC1.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC2.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_LD.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_NG.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC1.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC2.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_BCR.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_Laser.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_LD.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_NG.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC1.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC2.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Motor_Speed.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Vision_Interface.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x3.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x7.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_LD.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_NG.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OK.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC1.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC2.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_LD.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_NG.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC1.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC2.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_BCR.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_Laser.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_LD.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_NG.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC1.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC2.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\bin\GUI.dll
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\bin\GUI.pdb
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_104.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18x17.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24_2.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_48.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_65.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OK.resources
+D:\enscape\es_202406_bat_aoi_caninspection_ikkor_2170_Step\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OK.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Motor_Speed.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Vision_Interface.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_104.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_18x17.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x3.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24x7.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_24_2.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_48.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_65.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_LD.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_NG.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_OK.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC1.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint_PC2.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_LD.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_NG.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_OK.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC1.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder_PC2.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_BCR.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_Laser.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_LD.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_NG.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_OK.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC1.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_PC2.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt46_b\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_Config.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI._1.Main.Recipe_Design.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202409_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.dll
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.pdb
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12_2.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main_DB_Sync.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12_2.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Lot.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\bin\GUI.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\bin\GUI.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3_20250623\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\bin\GUI.pdb
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\es_202504_bat_aoi_capinspection_lt_camerahousing_3\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\es_202504_bat_aoi_capinspection_lt_camerahousing_3\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\bin\GUI.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\bin\GUI.pdb
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_squareinspection\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Cylinder.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_12x8.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_9x6.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Setting_All.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_STM.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.STM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Ready.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Control.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Left_Button.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Cylinder_Right_Button.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.SVM_Control.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Properties.Resources.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<option>
+	<gui_log					folder="log\gui\"/>
+	<screen_label_dock_fill		use="Yes"/>
+	<common_log					index="1" 		title="gui_exception"		directory="log\gui_exception"	log_file_header="time"	log_file_interval="hour"		console_show_mode="None"/>
+	<common_log					index="2" 		title="gui_motionsetting"	directory="log\motionsetting"	log_file_header="time"	log_file_interval="hour"		console_show_mode="None"/>
+		
+	<io_set_start				run_mode="No"	name="sUser_Name"			value="ENSCAPE"	sleep="0"/>
+	<io_set_start				run_mode="No"	name="sUser_Level"			value="OEM"		sleep="0"/>
+	<io_set_start				run_mode="No"	name="sUser_Level_Index"	value="4"		sleep="0"/>
+		
+	<io_set_start				run_mode="Yes"	name="sUser_Name"			value="ENSCAPE"	sleep="0"/>
+	<io_set_start				run_mode="Yes"	name="sUser_Level"			value="OEM"		sleep="0"/>
+	<io_set_start				run_mode="Yes"	name="sUser_Level_Index"	value="4"		sleep="0"/>
+</option>

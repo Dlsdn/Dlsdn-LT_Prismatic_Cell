@@ -1,0 +1,78 @@
+﻿14:50:45.385	xDocument_Excel._Cell_Text(1, 1, Searching Condition) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.385	xDocument_Excel._Cell_Text(1, 2, Date) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.385	xDocument_Excel._Cell_Text(1, 3, 2025-07-08 00:00:00~2025-07-08 23:59:59) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.386	xDocument_Excel._Cell_Text(3, 1, EQP No) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.386	xDocument_Excel._Cell_Text(3, 2, Input) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.386	xDocument_Excel._Cell_Text(3, 3, OK) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.386	xDocument_Excel._Cell_Text(3, 4, NG) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.386	xDocument_Excel._Cell_Text(3, 5, Yield(%)) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(4, 1, 01) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(4, 2, 0) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(4, 3, 0) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(4, 4, 0) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(4, 5, 0.0) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 1, EQP No) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 2, Date) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 3, RECIPE) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 4, Input) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 5, OK) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 6, NG) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(6, 7, Yield(%)) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(8, 1, EQP No) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(8, 2, Date) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(8, 3, RECIPE) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.387	xDocument_Excel._Cell_Text(8, 4, Type) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Cell_Text(Int32 nRow, Int32 nCol, String strText)
+14:50:45.449	xDocument_Excel._Image_Add(E:\image_eqp.jpg) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Image_Add(String strFile, Int32 nLocation_Row, Int32 nLocation_Col, Single fWidth, Single fHeight)
+14:50:45.476	xDocument_Excel._Save(E:\Recipe_20250708_145045.xlsx) Fail
+Error Message : 개체 참조가 개체의 인스턴스로 설정되지 않았습니다.
+Stack Trace :    위치: EF.Document.xDocument_Excel._Save(String strFile)

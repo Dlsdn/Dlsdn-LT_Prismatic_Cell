@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<option>
+	<manager_module_link_client		nagle_algorithm_disable="Yes"		interval_send_packet="2.0"		self_io_update_sleep="1.0"		self_io_update_limit_count="1000"	receive_buffer_size="10"/>
+</option>

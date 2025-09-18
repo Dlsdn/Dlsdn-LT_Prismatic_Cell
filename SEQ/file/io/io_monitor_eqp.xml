@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	
+
+	<virtual	type="a"	name="aMON_Auto_Logout_Time"					default_value="10"	min="1"		max="60"	decimal="0"		unit="min"	record="Yes"	record_folder="mon"		log_list=""		option=""/>
+	<virtual	type="d"	name="dMON_Auto_Logout_Execute"					default_value=""	descriptor="No_Yes"						unit=""		record="Yes"	record_folder="mon"		log_list=""		option=""/>
+	<virtual	type="s"	name="sMON_Auto_Logout_User_Name"				default_value=""	length=""								unit=""		record=""		record_folder=""		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dMON_Alarm_Occur_INS_StageA"				default_value=""	descriptor="No_Yes"						unit=""		record="Yes"	record_folder="mon"		log_list=""		option=""/>
+	<virtual	type="d"	name="dMON_Alarm_Occur_INS_StageB"				default_value=""	descriptor="No_Yes"						unit=""		record="Yes"	record_folder="mon"		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dMON_Popup_Door_Show"						default_value=""	descriptor="Hide_Show"					unit=""		record=""		record_folder=""		log_list=""		option=""/>
+
+
+	<virtual	type="d"	name="dCFG_MON_NG_Door_Interlock"								default_value=""				descriptor="Disable_Enable"					unit=""				record="Yes"		record_folder="mon"		log_list=""		option=""/>
+
+</io_list>	
+

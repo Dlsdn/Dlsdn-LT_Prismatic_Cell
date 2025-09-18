@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<alarm>
+ 	<both_alarm_delimiter_char	light="Warning"	heavy="Alarm"/>
+	
+	
+	<data1 	offset="0000"/>																
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-X-00] 모터 구동 조건 오류"								recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="2"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-X-00] 설정한 시간 내 명령 미 완료"						recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-X-00] OEM Page 설정값 오류"							recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-X-00] 소프트에서 설정한 Limit 값 범위 벗어남"				recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	
+	<data1 	offset="0005"/>																	
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-Z-01] 모터 구동 조건 오류"								recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="2"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-Z-01] 설정한 시간 내 명령 미 완료"						recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-Z-01] OEM Page 설정값 오류"							recovery=""		both_check_io="" 		option="LD_PICKER"/>
+	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE-Z-01] 소프트에서 설정한 Limit 값 범위 벗어남"				recovery=""		both_check_io="" 		option="LD_PICKER"/>
+																																																	
+	<data1 	offset="0100"/>																	
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE] 구동 명령 조건 오류"									recovery=""		both_check_io="" 		option="TOP_STAGE"/>
+	<data2	no="2"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE] 설정한 시간 내 명령 미 완료"							recovery=""		both_check_io="" 		option="TOP_STAGE"/>
+	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE] 레시피 세팅 응답 오류"								recovery=""		both_check_io="" 		option="TOP_STAGE"/>
+	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[INS-STAGE] 검사 완료 응답 오류"									recovery=""		both_check_io="" 		option="TOP_STAGE"/>
+							
+	
+	<data1 	offset="0200"/>															
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[CTL-Mode] 구동 명령 조건 오류"									recovery=""		both_check_io="" 		option=""/>
+	
+
+	<data1 	offset="0300"/>															
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] EMS 버튼 누름 감지"										recovery=""		both_check_io="" 		option=""/>
+	<data2	no="2"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] Door 열림 감지"										recovery=""		both_check_io="" 		option=""/>
+	<data2	no="3"	code="0"	type="L"	sub_module=""	popup="Yes"		title="[MON-IO] 전장박스 FAN 알람 감지"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] Main Air#1 압력 낮음(공장단 압력 확인)"					recovery=""		both_check_io="" 		option=""/>
+	<data2	no="5"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 메인(MC) 전원 Down"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="6"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] ServoMotor EMG 전원 Down"							recovery=""		both_check_io="" 		option=""/>
+	<data2	no="7"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 모터 구동 차단 버튼 활성화 상태"							recovery=""		both_check_io="" 		option=""/>
+	<data2	no="8"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] IO 보드 통신 오프라인"									recovery=""		both_check_io="" 		option=""/>
+	
+	<data2	no="9"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] IO 보드 노드 통신 오프라인"								recovery=""		both_check_io="" 		option=""/>
+	<data2	no="10"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 서보모터 노드오프라인"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="11"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 서보모터 내부 알람 발생"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="12"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 서보모터 Limit(+) 범위 벗어남"							recovery=""		both_check_io="" 		option=""/>
+	<data2	no="13"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] 서보모터 Limit(-) 범위 벗어남"							recovery=""		both_check_io="" 		option=""/>
+	<data2	no="14"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] EC FAN Alarm SEOSNR 감지 됨"							recovery=""		both_check_io="" 		option=""/>
+	<data2	no="15"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-IO] EC TEMP SEOSNR 감지 됨"								recovery=""		both_check_io="" 		option=""/>
+	
+	<!-- hl-g2 센서 -->
+	<data1 offset="700"/>
+	<data2	no="1" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]HLG2 센서 오프라인"										recovery=""		both_check_io="" 		option=""/>
+	<data2	no="2" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]HLG2 센서 알람 발생"										recovery=""		both_check_io="" 		option=""/>
+			
+	
+	<data1 	offset="1000"/>																
+	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-DB] NAS 마리아DB 통신 연결 실패"								recovery=""		both_check_io="" 		option=""/>
+	<data2	no="2"	code="0"	type="L"	sub_module=""	popup="Yes"		title="[MON-DB] DB Data 업데이트 오류"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] 설정한 시간 내 프로그램 무언정지(이동X) 감지"					recovery=""		both_check_io="" 		option=""/>
+	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] Recipe 설정파일 오픈 에러"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="5"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] DB VS 내부정보 CAN ID 불일치"								recovery=""		both_check_io="" 		option=""/>
+	
+	<data1 	offset="9999"/>																
+	<data2	no="0"	code="0"	type="H"	sub_module=""	popup="Yes"		title="소프트웨어 예외처리 알람 발생"										recovery=""		both_check_io="" 		option=""/>
+</alarm>

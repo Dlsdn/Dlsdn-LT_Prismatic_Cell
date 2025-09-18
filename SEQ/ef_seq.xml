@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<start>
+	<module		name="SEQ"		mode="Simulation"		title="MCS[LT - PRISMATIC CELL] - SEQ"		language="kor"/>
+	
+	<file_alarm			file="file\io\alarm.xml"/>
+	<file_descriptor	file="file\io\descriptor.xml"/>
+	<file_virtual_io	file="file\io\io_virtual_oem.xml"/>	
+	<file_virtual_io	file="file\io\io_virtual_lot.xml"/>	
+	<file_virtual_io	file="file\io\io_virtual_system.xml"/>	
+
+	
+																													<!-- Option : 1th[Module Count DIO], 2th[Module Count AIO] 	-->
+	<object_device		load="No"	name="Driver_IO"		dll="bin\SEQ"	namespace="SEQ"		class="Driver_RTEX_R32IO_LCM"	file="file\io\io_driver_rtex_r32io_lcm.xml"		
+						performance="1,0.5,100,100,10"		input_io_auto_poll="No"				digital_handle="index"			option="32"/>
+	
+	<object_device		load="Yes"	name="Driver_SVM"		dll="bin\SEQ"	namespace="SEQ"		class="Driver_R2405_RTEX"		file="file\io\io_driver_r2405_rtex.xml"		
+						performance="1,0.5,52,100,30"		input_io_auto_poll="No"				digital_handle="text"			option="2,file/cfg/ajin.mot"/>
+	
+	
+    <object_device      load="No" name="driver_modbus_hlg2" dll="bin\SEQ" namespace="SEQ" 		class="Driver_Modbus_HLG2" 		file="file\io\io_driver_modbus_hlg2.xml"
+                        performance="1,0.5,52,100,100" 		input_io_auto_poll="No"             digital_handle="text"          option="192.168.1.7,502"/>
+    
+	<!-- 192.168.0.100,502 -->
+	
+	<!-- Motor Sequence Option : 1th[Repeat]("Continue" or ""), if Continue -> 2th[Repeat start Num] 3th[Repeat end Num]   -->
+	<!--INSPECTION Stage X      		: 0 -->
+	<!--INSPECTION Stage Z      		: 1 -->
+	
+
+	
+	
+	<object_sequence	load="Yes"	name="Sequence_SVM"					dll="bin\SEQ"	namespace="SEQ"		class="Sequence_SVM"					file="file\io\io_sequence_svm.xml"				
+						ctrl_io="dSEQ_SVM_Status"						ctrl_value_run="Run"				mode_io="dSEQ_SVM_Mode"					option="Continue,0,1"/>
+						
+	
+	
+	<object_sequence	load="Yes"	name="Manager_INS_StageA"			dll="bin\SEQ"	namespace="SEQ"		class="Manager_INS_StageA"				file="file\io\io_manager_ins_stagea.xml"				
+						ctrl_io="dMNG_INS_StageA_Status"				ctrl_value_run="Run"				mode_io="dMNG_INS_StageA_Mode"			option=""/>
+	
+	<object_sequence	load="Yes"	name="Manager_INS_StageB"			dll="bin\SEQ"	namespace="SEQ"		class="Manager_INS_StageB"				file="file\io\io_manager_ins_stageb.xml"				
+						ctrl_io="dMNG_INS_StageB_Status"				ctrl_value_run="Run"				mode_io="dMNG_INS_StageB_Mode"			option=""/>
+	
+	
+	<object_sequence	load="No"	name="Control_Mode"					dll="bin\SEQ"	namespace="SEQ"		class="Control_Mode"					file="file\io\io_control_mode.xml"				
+						ctrl_io="dCTL_Mode_Status"						ctrl_value_run="Run"				mode_io="dCTL_Mode_Mode"				option=""/>
+	
+	
+	<object_sequence	load="No"	name="Monitor_EQP"					dll="bin\SEQ"	namespace="SEQ"		class="Monitor_EQP"						file="file\io\io_monitor_eqp.xml"		performance="10.0"	option=""/>
+	<object_sequence	load="No"	name="Monitor_REA"					dll="bin\SEQ"	namespace="SEQ"		class="Monitor_REA"						file="file\io\io_monitor_reason.xml"	performance="10.0"	option=".\file\cfg\reason_register.ini,.\file\cfg\reason_priority.cfg"/>
+	
+	<object_sequence	load="No"	name="Scheduler"					dll="bin\SEQ"	namespace="SEQ"		class="Scheduler"						file="file\io\io_scheduler.xml"		performance="10.0"			option=".\recipe\"/>
+	<object_sequence	load="Yes"	name="Simulation"					dll="bin\SEQ"	namespace="SEQ"		class="Simulation"						file="file\io\io_simulation.xml"	performance="10.0"			option=""/>
+	
+	
+</start>

@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4AB2562C-02EC-4416-9A79-BDF526A8EBA1}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PRODUCTION_YIELD_MONITORING</RootNamespace>
+    <AssemblyName>PRODUCTION_YIELD_MONITORING</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\..\GUI\bin\db_viewer\</OutputPath>
+    <DefineConstants>TRACE;DEBUG</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>database-2-32.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EF.Control.Grid.Base">
+      <HintPath>C:\EF\EF.Control.Grid.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="EF.Controls">
+      <HintPath>C:\EF\EF.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="EF.Core">
+      <HintPath>C:\EF\EF.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\SEQ\SystemDLL\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Graph, Version=15.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\..\..\SEQ\SystemDLL\Microsoft.Office.Interop.Graph.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data, Version=8.0.30.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\GUI\bin\db_viewer\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="netchartdir_cp">
+      <HintPath>C:\EF\dll\gui\netchartdir_cp.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="SourceLibrary">
+      <HintPath>C:\EF\SourceLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Deployment">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Popup_Graph_Setting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Popup_Graph_Setting.Designer.cs">
+      <DependentUpon>Popup_Graph_Setting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Popup_Reason_Multi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Popup_Reason_Multi.Designer.cs">
+      <DependentUpon>Popup_Reason_Multi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Popup_Reason_Single.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Popup_Reason_Single.Designer.cs">
+      <DependentUpon>Popup_Reason_Single.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Popup_Progress.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Popup_Progress.Designer.cs">
+      <DependentUpon>Popup_Progress.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xControl_Image.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="xControl_Image.Designer.cs">
+      <DependentUpon>xControl_Image.cs</DependentUpon>
+    </Compile>
+    <Compile Include="xCommon.cs" />
+    <Compile Include="xDB.cs" />
+    <Compile Include="Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main.Designer.cs">
+      <DependentUpon>Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="xLanguage.cs" />
+    <EmbeddedResource Include="Main.resx">
+      <DependentUpon>Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Popup_Graph_Setting.resx">
+      <DependentUpon>Popup_Graph_Setting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Popup_Reason_Multi.resx">
+      <DependentUpon>Popup_Reason_Multi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Popup_Reason_Single.resx">
+      <DependentUpon>Popup_Reason_Single.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Popup_Progress.resx">
+      <DependentUpon>Popup_Progress.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="xControl_Image.resx">
+      <DependentUpon>xControl_Image.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="computer-4-32.ico" />
+    <Content Include="database-2-32.ico" />
+    <None Include="Icon\text-bg-color-24.ico" />
+    <None Include="Icon\previous-32.ico" />
+    <None Include="Icon\next-32.ico" />
+    <None Include="Icon\close-window-32.ico" />
+    <None Include="Icon\accept-database-32.ico" />
+    <None Include="Icon\database-2-32.ico" />
+    <None Include="Icon\minus-2-24.ico" />
+    <None Include="Icon\close-window-24.ico" />
+    <None Include="Icon\enscape.png" />
+    <None Include="Icon\error-4-24.ico" />
+    <None Include="Icon\info-16.ico" />
+    <None Include="Icon\time-10-16.ico" />
+    <None Include="Icon\cancel-32.ico" />
+    <None Include="Icon\document-2-32.ico" />
+    <None Include="Icon\fullscreen-exit-24.ico" />
+    <None Include="Icon\fullscreen-enter-24.ico" />
+    <None Include="Icon\check-mark-8-24.ico" />
+    <None Include="Icon\checked-checkbox-24.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties config_1json__JsonSchema="" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

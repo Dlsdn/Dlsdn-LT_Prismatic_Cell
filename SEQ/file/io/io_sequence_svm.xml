@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="a"	name="aCFG_SEQ_SVM_Move_TimeOut_X"		default_value="10"		min="1"		max="999"	decimal="0"		unit="sec"		record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aCFG_SEQ_SVM_Home_TimeOut_X"		default_value="300"		min="1"		max="9999"	decimal="0"		unit="sec"		record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aCFG_SEQ_SVM_Move_Acc_X"			default_value="200"		min="1"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="speed"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aCFG_SEQ_SVM_Move_Dec_X"			default_value="200"		min="1"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="speed"		log_list=""		option="Continue,0,1"/>
+
+	<virtual	type="a"	name="aSEQ_SVM_Move_Position_X"			default_value="0"		min="-9999"	max="9999"	decimal="3"		unit="mm"		record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Move_Vel_X"				default_value="1"		min="0"		max="99999"	decimal="3"		unit="mm/sec"	record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Move_Acc_X"				default_value="200"		min="1"		max="99999"	decimal="0"		unit="mm/sec2"	record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Move_Dec_X"				default_value="200"		min="1"		max="99999"	decimal="0"		unit="mm/sec2"	record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+
+	<virtual	type="a"	name="aSEQ_SVM_Manual_Position_X"		default_value="0"		min="-9999"	max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Manual_Vel_X"			default_value="0"		min="0"		max="99999"	decimal="3"		unit="mm/sec"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Manual_Acc_X"			default_value="0"		min="0"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Manual_Dec_X"			default_value="0"		min="0"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+
+	<virtual	type="a"	name="aSEQ_SVM_Index_Position_X"		default_value="0"		min="-9999"	max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Index_Vel_X"				default_value="0"		min="0"		max="99999"	decimal="3"		unit="mm/sec"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Index_Acc_X"				default_value="0"		min="0"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+	<virtual	type="a"	name="aSEQ_SVM_Index_Dec_X"				default_value="0"		min="0"		max="99999"	decimal="0"		unit="mm/sec2"	record="Yes"	record_folder="seq_svm"		log_list=""		option="Continue,0,1"/>
+
+	<virtual	type="d"	name="dSEQ_SVM_Mode_X"					default_value=""		descriptor="SEQ_Mode_SVM"				unit=""			record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+	<virtual	type="d"	name="dSEQ_SVM_Status_X"				default_value=""		descriptor="SEQ_Status"					unit=""			record=""		record_folder=""			log_list=""		option="Continue,0,1"/>
+</io_list>

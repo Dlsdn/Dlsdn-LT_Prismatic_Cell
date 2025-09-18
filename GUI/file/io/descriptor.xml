@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<descriptor_list>
+	<descriptor		name="Navi_Top"				data="Main,Maint,Reason,Data,Alarm,Recipe"/>
+	<descriptor		name="Navi_Side_Main"		data="Main,DBSync"/>
+	<descriptor		name="Navi_Side_Maint"		data="Maint"/>
+	
+	<descriptor		name="No_Yes"				data="No,Yes"/>
+
+	<descriptor		name="Hide_Show"			data="Hide,Show"/>
+</descriptor_list>

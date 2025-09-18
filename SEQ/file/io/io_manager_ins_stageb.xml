@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+	
+<io_list>
+
+	
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Action_TimeOut"							default_value="30"	min="1"			max="1000"	decimal="0"		unit="sec"		record="No"		record_folder=""					log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Align_OK_Delay_Time"						default_value="1"	min="0"			max="5000"	decimal="0"		unit="msec"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>	
+	
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Wait_Target_X"							default_value="0"	min="-9999"		max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Wait_Target_Z"							default_value="0"	min="-9999"		max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+						
+			
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Target_OK_Delay_Time"						default_value="0"	min="0"			max="5000"	decimal="0"		unit="msec"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_OK_Delay_Time"							default_value="0"	min="0"			max="5000"	decimal="0"		unit="msec"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+						
+							
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Speed_Fast_X"								default_value="1"	min="0"			max="99999"	decimal="3"		unit="mm/sec"	record="Yes"	record_folder="speed"				log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_Speed_Fast_Z"								default_value="1"	min="0"			max="99999"	decimal="3"		unit="mm/sec"	record="Yes"	record_folder="speed"				log_list=""		option=""/>
+			
+			
+		
+	<!-- Telecentric -->		
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_3D_Scan_Target_X"							default_value="0"	min="-9999"		max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_3D_Scan_Target_Z"							default_value="0"	min="-9999"		max="9999"	decimal="3"		unit="mm"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_MNG_INS_StageB_3D_Scan_Delay_Time"						default_value="0"	min="0"			max="5000"	decimal="0"		unit="msec"		record="Yes"	record_folder="mng_INS_StageB"		log_list=""		option=""/>
+			
+	<!-- Status, Mode -->	
+	<virtual	type="d"	name="dMNG_INS_StageB_Current_Position"								default_value=""	descriptor="Current_Position_INS_StageB"	unit=""			record=""		record_folder=""					log_list=""		option=""/>
+	<virtual	type="d"	name="dMNG_INS_StageB_Mode"											default_value=""	descriptor="MNG_Mode_INS_StageB"			unit=""			record=""		record_folder=""					log_list=""		option=""/>
+	<virtual	type="d"	name="dMNG_INS_StageB_Status"										default_value=""	descriptor="SEQ_Status"						unit=""			record=""		record_folder=""					log_list=""		option=""/>
+</io_list>

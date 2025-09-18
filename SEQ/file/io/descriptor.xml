@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<descriptor_list>
+	<descriptor		name="Offline_Online"							data="Offline,Online"/>
+	<descriptor		name="Off_On"									data="Off,On"/>
+	<descriptor		name="On_Off"									data="On,Off"/>
+	<descriptor		name="No_Yes"									data="No,Yes"/>
+	<descriptor		name="NG_OK"									data="NG,OK"/>
+	<descriptor		name="Hide_Show"								data="Hide,Show"/>
+	<descriptor		name="Disable_Enable"							data="Disable,Enable"/>
+	<descriptor		name="Alarm_Type"								data="Light,Heavy"/>
+	<descriptor		name="Section_No"								data="0,1"/>
+	
+	<descriptor		name="Small_Large"								data="Small,Large"/>
+		
+	<descriptor		name="Language"									data="Korean,English"/>
+	
+	<descriptor		name="SVM_Alarm"								data="NotAlarm,Alarm"/>
+	<descriptor		name="SVM_Limit"								data="NotDetect,Detect"/>
+	<descriptor		name="SVM_CMD_Sync"								data="Set,Disable,Enable,Reset"/>
+	<descriptor		name="SVM_Sync_Enable"							data="NotSync,Disable,Enable"/>
+	<descriptor		name="SVM_Sync_Error"							data="NotError,CatchUpError,SyncError,AxisError,InterruptError"/>
+	<descriptor		name="SVM_CMD"									data="ServoOn,ServoOff,Home,MoveAbs,MoveRel,TriggerMoveAbs,Stop,EStop,AlarmReset,ClearPos,RC_Enable,RC_Disable,MoveAbsOverride"/>
+	<descriptor		name="SVM_JOG"									data="Stop,Plus,Minus"/>
+	<descriptor		name="SVM_State_Op"								data="Idle,Pos,Jog,Home,Sync,GantryHome,Stop,Intpl,Velocity,ConstLinearVelocity,Trq,DirectControl,PVT,ECAM,SyncCatchUp,DancerControl"/>
+	<descriptor		name="SVM_State_Home"							data="Idle,Search,Pause,Cancel"/>
+	
+
+	<descriptor		name="Vision_Interface"							data="None,HeartBeat,Recipe,Grab,Inspection,DBMake"/>
+	<descriptor		name="Vision_Pos"								data="INS_StageA,INS_StageB"/>
+		
+	<descriptor		name="IO_Vacuum_Blower"							data="Off,Vacuum,Blower"/>
+	<descriptor		name="IO_FWD_BWD"								data="Off,FWD,BWD"/>
+	<descriptor		name="IO_Up_Down"								data="Off,Up,Down"/>
+	<descriptor		name="IO_Close_Open"							data="Off,Close,Open"/>
+	<descriptor		name="IO_Clamp_Unclamp"							data="Off,Clamp,Unclamp"/>
+	
+
+	<descriptor		name="Auto_Item_Status"							data="Wait,Start,OK,NG"/>
+	
+	<descriptor		name="DB_MOVE"									data="LD_PICKER"/>
+	
+	
+	
+	<descriptor		name="Current_Position_INS_StageA"				data="Unknown,Wait,Waiting,Load,UnLoad,Moving,TargetLongDisplacementA,L1,L2,L3,L4,TargetShortDisplacementA,T1,T2,T3,T4,T5,TargetShortDisplacementB,TargetLongDisplacementB,TargetOpeningRadiusA,TargetTelecentric,TargetOpeningRadiusB"/>
+																		
+	<descriptor		name="Current_Position_INS_StageB"				data="Unknown,Wait,Waiting,Moving,Load,UnLoad,Target"/>
+		
+	<descriptor		name="MNG_Mode_INS_StageA"						data="ManualInit,MoveWait,MoveUnloadPos,MoveLongDisplacementA,MoveLongDisplacementB,MoveShortDisplacementA,MoveShortDisplacementB,MeasurementLongDisplacementA,MeasurementLongDisplacementAHeight,MeasurementLongDisplacementBHeight,MeasurementShortDisplacementA,MeasurementShortDisplacementAHeight,MeasurementShortDisplacementBHeight,MoveOpeningRadiusA,MoveOpeningRadiusB,MoveTelecentric,InspectionOpeningRadiusA,InspectionOpeningRadiusB,InspectionTelecentric"/>
+	
+	
+	
+	
+	
+	
+	
+	<descriptor		name="MNG_Mode_INS_StageB"						data="MoveWait,ManualInit,Move3DScan,Inspection3DScan,MoveUnloadPos"/>
+	
+	
+	<descriptor		name="SEQ_Status"								data="Idle,Run,Abort,Aborted"/>
+	
+	<descriptor		name="SEQ_Mode_SVM"								data="ServoOn,ServoOff,Home,MoveAbs,MoveAbsManual,MoveRel,MoveRelManual,Stop,EStop,AlarmReset,ClearPos"/>
+	
+	<descriptor		name="CTL_Mode_Mode"							data="Maint,Ready"/>
+	<descriptor		name="Lot_Control"								data="End,Start,Pause,Resume,LotEnd"/>
+	
+	<descriptor		name="SYS_Mode"									data="Maint,Auto"/>
+	<descriptor		name="SYS_Operation"							data="Normal,DryRun,Manual"/>
+		
+	<descriptor		name="Side_Align_Status"						data="Unknown,AlignOut,AlignIn"/>
+	<descriptor		name="Side_Cylinder_Status"						data="Unknown,Down,Up,Error"/>
+
+	
+	<descriptor		name="Long_DisplacementA_Position"				data="L1,L2,L3,L4"/>
+	<descriptor		name="Short_DisplacementA_Position"				data="T1,T2,T3,T4,T5"/>
+	
+	
+	
+</descriptor_list>

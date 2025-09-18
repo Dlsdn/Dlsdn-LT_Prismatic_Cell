@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dNavi_Top"						default_value=""	descriptor="Navi_Top"			unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dNavi_Side_Main"					default_value=""	descriptor="Navi_Side_Main"		unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dNavi_Side_Maint"					default_value=""	descriptor="Navi_Side_Maint"	unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dPopup_Login"						default_value=""	descriptor="Hide_Show"			unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dPopup_Image_Monitor"				default_value=""	descriptor="Hide_Show"			unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dPopup_Cylinder_Cycle"			default_value=""	descriptor="Hide_Show"			unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dPopup_Setting_All"				default_value=""	descriptor="Hide_Show"			unit=""		record=""	record_folder=""	log_list=""		option=""/>
+				
+	<virtual	type="s"	name="sUser_Level"						default_value="Unknown"		length=""				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="s"	name="sUser_Name"						default_value=""			length=""				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="s"	name="sUser_Level_Index"				default_value="0"			length=""				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+						
+	<virtual	type="d"	name="dAlarm_Exsit"						default_value=""	descriptor="No_Yes"				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dConfig_Data_Change"				default_value=""	descriptor="No_Yes"				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dImage_Screen_Log_Use"			default_value=""	descriptor="No_Yes"							unit=""			record=""		record_folder=""		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dMaint_Interlock_Disable"			default_value=""	descriptor="No_Yes"				unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dGUI_REA_Change_Event_Register"	default_value=""	descriptor="No_Yes"							unit=""			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="d"	name="dGUI_REA_Change_Event_Priority"	default_value=""	descriptor="No_Yes"							unit=""			record=""		record_folder=""		log_list=""		option=""/>	
+		
+</io_list>

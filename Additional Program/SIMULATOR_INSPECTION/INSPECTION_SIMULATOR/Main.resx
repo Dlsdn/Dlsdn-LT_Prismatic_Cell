@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="grid._Design" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAEJFRi5Db250cm9scywgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJl
+        PW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGwMAwAAAJEBRUYuQ29udHJvbHMsIFZlcnNpb249MS4w
+        LjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsXV0sIG1zY29ybGliLCBWZXJz
+        aW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4
+        OQwEAAAA9gFtc2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tl
+        eVRva2VuPWI3N2E1YzU2MTkzNGUwODldLFtTeXN0ZW0uSW50MzIsIG1zY29ybGliLCBWZXJzaW9uPTQu
+        MC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OV1dLCBt
+        c2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3
+        N2E1YzU2MTkzNGUwODkMBQAAAIsCbXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0
+        cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5XSxbRUYuQ29udHJvbHMueERlZmluZSt0
+        c0dSSURfREVTSUdOX0NPTF9UWVBFLCBFRi5Db250cm9scywgVmVyc2lvbj0xLjAuMC4wLCBDdWx0dXJl
+        PW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxdXSwgbXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwg
+        Q3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5BQEAAAAhRUYuQ29u
+        dHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOBgAAAAxsdGhlYWRlcl9jb2wMbHRoZWFkZXJfcm93DGR0
+        cm93X2hlaWdodApkdGNvbF90eXBlC2x0Y2VsbF90eXBlEm5pbnNlcnRfcm93X2hlaWdodAQEBAQEAE9T
+        eXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW0VGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklE
+        X0RFU0lHTl9IRUFERVJfQ09MAwAAAE9TeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW0VG
+        LkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9IRUFERVJfUk9XAwAAADVTeXN0ZW0uQ29sbGVj
+        dGlvbnMuR2VuZXJpYy5EaWN0aW9uYXJ5YDJbW1N5c3RlbS5JbnQzMgQAAAA1U3lzdGVtLkNvbGxlY3Rp
+        b25zLkdlbmVyaWMuRGljdGlvbmFyeWAyW1tTeXN0ZW0uSW50MzIFAAAATlN5c3RlbS5Db2xsZWN0aW9u
+        cy5HZW5lcmljLkxpc3RgMVtbRUYuQ29udHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOX0NFTExfVFlQ
+        RQMAAAAIAgAAAAkGAAAACQcAAAAJCAAAAAkJAAAACQoAAAAZAAAABQYAAABPU3lzdGVtLkNvbGxlY3Rp
+        b25zLkdlbmVyaWMuTGlzdGAxW1tFRi5Db250cm9scy54RGVmaW5lK3RzR1JJRF9ERVNJR05fSEVBREVS
+        X0NPTAMAAAAGX2l0ZW1zBV9zaXplCF92ZXJzaW9uBAAALkVGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklE
+        X0RFU0lHTl9IRUFERVJfQ09MW10CAAAACAgDAAAACQsAAAAFAAAAAAAAAAUHAAAAT1N5c3RlbS5Db2xs
+        ZWN0aW9ucy5HZW5lcmljLkxpc3RgMVtbRUYuQ29udHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOX0hF
+        QURFUl9ST1cDAAAABl9pdGVtcwVfc2l6ZQhfdmVyc2lvbgQAAC5FRi5Db250cm9scy54RGVmaW5lK3Rz
+        R1JJRF9ERVNJR05fSEVBREVSX1JPV1tdAgAAAAgIAwAAAAkMAAAAAAAAAAAAAAAMDQAAAJoBbXNjb3Js
+        aWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1
+        NjE5MzRlMDg5XV0sIG1zY29ybGliLCBWZXJzaW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVi
+        bGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OQUIAAAANVN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmlj
+        LkRpY3Rpb25hcnlgMltbU3lzdGVtLkludDMyBAAAAAdWZXJzaW9uCENvbXBhcmVyCEhhc2hTaXplDUtl
+        eVZhbHVlUGFpcnMABAADCEJTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5HZW5lcmljRXF1YWxpdHlD
+        b21wYXJlcmAxW1tTeXN0ZW0uSW50MzINAAAACOQBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuS2V5
+        VmFsdWVQYWlyYDJbW1N5c3RlbS5JbnQzMiwgbXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVy
+        ZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5XSxbU3lzdGVtLkludDMyLCBt
+        c2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3
+        N2E1YzU2MTkzNGUwODldXVtdBAAAAAkAAAAJDgAAAAsAAAAJDwAAAAUJAAAANVN5c3RlbS5Db2xsZWN0
+        aW9ucy5HZW5lcmljLkRpY3Rpb25hcnlgMltbU3lzdGVtLkludDMyBAAAAAdWZXJzaW9uCENvbXBhcmVy
+        CEhhc2hTaXplDUtleVZhbHVlUGFpcnMABAADCEJTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5HZW5l
+        cmljRXF1YWxpdHlDb21wYXJlcmAxW1tTeXN0ZW0uSW50MzINAAAACPkBU3lzdGVtLkNvbGxlY3Rpb25z
+        LkdlbmVyaWMuS2V5VmFsdWVQYWlyYDJbW1N5c3RlbS5JbnQzMiwgbXNjb3JsaWIsIFZlcnNpb249NC4w
+        LjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5XSxbRUYu
+        Q29udHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOX0NPTF9UWVBFLCBFRi5Db250cm9scywgVmVyc2lv
+        bj0xLjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxdXVtdBQAAAAUAAAAJ
+        DgAAAAcAAAAJEQAAAAUKAAAATlN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLkxpc3RgMVtbRUYuQ29u
+        dHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOX0NFTExfVFlQRQMAAAAGX2l0ZW1zBV9zaXplCF92ZXJz
+        aW9uBAAALUVGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9DRUxMX1RZUEVbXQIAAAAICAMA
+        AAAJEgAAAAAAAAAAAAAABwsAAAAAAQAAAAUAAAAELEVGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RF
+        U0lHTl9IRUFERVJfQ09MAgAAAAwUAAAAUVN5c3RlbS5EcmF3aW5nLCBWZXJzaW9uPTQuMC4wLjAsIEN1
+        bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49YjAzZjVmN2YxMWQ1MGEzYQXt////LEVGLkNvbnRy
+        b2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9IRUFERVJfQ09MCwAAAARucm93BG5jb2wKbm1lcmdlX3Jv
+        dwpubWVyZ2VfY29sBm53aWR0aAdzdHJ0ZXh0BWJzb3J0BWNiYWNrBWNmb3JlCHN0cmFsaWduB3N0cmZv
+        bnQAAAAAAAEABAQBAQgICAgIARRTeXN0ZW0uRHJhd2luZy5Db2xvchQAAAAUU3lzdGVtLkRyYXdpbmcu
+        Q29sb3IUAAAAAgAAAAAAAAAAAAAAAQAAAAEAAACCAAAABhUAAAAETkFNRQAF6v///xRTeXN0ZW0uRHJh
+        d2luZy5Db2xvcgQAAAAEbmFtZQV2YWx1ZQprbm93bkNvbG9yBXN0YXRlAQAAAAkHBxQAAAAKAABA/wAA
+        AAAAAAIAAen////q////CgAAAAAAAAAApAABAAYYAAAADE1pZGRsZUNlbnRlcgYZAAAAF+unkeydgCDq
+        s6DrlJVAOS43NUBCb2xkAeb////t////AAAAAAEAAAABAAAAAQAAAFUAAAAGGwAAAAlEQVRFK1RJTUUA
+        AeT////q////CgAAQP8AAAAAAAACAAHj////6v///woAAAAAAAAAAKQAAQAJGAAAAAkZAAAAAeD////t
+        ////AAAAAAIAAAABAAAAAQAAAGQAAAAGIQAAAANDTUQAAd7////q////CgAAQP8AAAAAAAACAAHd////
+        6v///woAAAAAAAAAAKQAAQAJGAAAAAkZAAAAAdr////t////AAAAAAMAAAABAAAAAQAAADIAAAAGJwAA
+        AANTRVEAAdj////q////CgAAQP8AAAAAAAACAAHX////6v///woAAAAAAAAAAKQAAQAJGAAAAAkZAAAA
+        AdT////t////AAAAAAQAAAABAAAAAQAAANwAAAAGLQAAAA5QQUNLRVQgUkVDRUlWRQAB0v///+r///8K
+        AABA/wAAAAAAAAIAAdH////q////CgAAAAAAAAAApAABAAkYAAAACRkAAAAHDAAAAAABAAAAAAAAAAQs
+        RUYuQ29udHJvbHMueERlZmluZSt0c0dSSURfREVTSUdOX0hFQURFUl9ST1cCAAAABQ4AAABCU3lzdGVt
+        LkNvbGxlY3Rpb25zLkdlbmVyaWMuR2VuZXJpY0VxdWFsaXR5Q29tcGFyZXJgMVtbU3lzdGVtLkludDMy
+        AAAAAA0AAAAHDwAAAAABAAAACQAAAAQ3U3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuS2V5VmFsdWVQ
+        YWlyYDJbW1N5c3RlbS5JbnQzMgQAAAAFzv///zdTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5LZXlW
+        YWx1ZVBhaXJgMltbU3lzdGVtLkludDMyAgAAAANrZXkFdmFsdWUAAAgIBAAAAAAAAAAZAAAAAc3////O
+        ////AQAAABkAAAABzP///87///8CAAAAGQAAAAHL////zv///wMAAAAZAAAAAcr////O////BAAAABkA
+        AAAByf///87///8FAAAAGQAAAAHI////zv///wYAAAAZAAAAAcf////O////BwAAABkAAAABxv///87/
+        //8IAAAAGQAAAAcRAAAAAAEAAAAFAAAABDdTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5LZXlWYWx1
+        ZVBhaXJgMltbU3lzdGVtLkludDMyBQAAAAXF////N1N5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLktl
+        eVZhbHVlUGFpcmAyW1tTeXN0ZW0uSW50MzICAAAAA2tleQV2YWx1ZQAECCpFRi5Db250cm9scy54RGVm
+        aW5lK3RzR1JJRF9ERVNJR05fQ09MX1RZUEUCAAAABQAAAAAAAAAFxP///ypFRi5Db250cm9scy54RGVm
+        aW5lK3RzR1JJRF9ERVNJR05fQ09MX1RZUEUOAAAABG5jb2wHc3RydHlwZQdzdHJ0ZXh0CXN0cmZvcm1h
+        dAZsdHRleHQFYmVkaXQIYmNoZWNrZWQGbmluZGV4BWNiYWNrBWNmb3JlCHN0cmFsaWduB3N0cmZvbnQW
+        YmhlYWRlcl9yb3dfbm9fcmV2ZXJzZRRuaGVhZGVyX3Jvd19ub19zdGFydAABAQEEAAAABAQBAQAACDBT
+        eXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW1N5c3RlbS5TdHJpbmcNAAAAAQEIFFN5c3Rl
+        bS5EcmF3aW5nLkNvbG9yFAAAABRTeXN0ZW0uRHJhd2luZy5Db2xvchQAAAABCAIAAAAAAAAABj0AAAAJ
+        SGVhZGVyUm93Bj4AAAAACT4AAAAKAAAAAAAAAcH////q////CgAAAAAAAAAAIwABAAHA////6v///woA
+        AAAAAAAAAKYAAQAGQQAAAAxNaWRkbGVDZW50ZXIGQgAAABrrp5HsnYAg6rOg65SVQDkuNzVAUmVndWxh
+        cgAAAACABb3///83U3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuS2V5VmFsdWVQYWlyYDJbW1N5c3Rl
+        bS5JbnQzMgIAAAADa2V5BXZhbHVlAAQIKkVGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9D
+        T0xfVFlQRQIAAAAFAAAAAQAAAAG8////xP///wEAAAAGRQAAAARDZWxsCT4AAAAKCgAAAAAAAAG5////
+        6v///woAAAAAAAAAAKQAAQABuP///+r///8KAAAAAAAAAAAjAAEABkkAAAAMTWlkZGxlQ2VudGVyBkoA
+        AAAa66eR7J2AIOqzoOuUlUA4LjI1QFJlZ3VsYXIAAAAAAAW1////N1N5c3RlbS5Db2xsZWN0aW9ucy5H
+        ZW5lcmljLktleVZhbHVlUGFpcmAyW1tTeXN0ZW0uSW50MzICAAAAA2tleQV2YWx1ZQAECCpFRi5Db250
+        cm9scy54RGVmaW5lK3RzR1JJRF9ERVNJR05fQ09MX1RZUEUCAAAABQAAAAIAAAABtP///8T///8CAAAA
+        CUUAAAAJPgAAAAoKAAAAAAAAAbH////q////CgAAAAAAAAAApAABAAGw////6v///woAAAAAAAAAACMA
+        AQAJSQAAAAlKAAAAAAAAAAAFrf///zdTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5LZXlWYWx1ZVBh
+        aXJgMltbU3lzdGVtLkludDMyAgAAAANrZXkFdmFsdWUABAgqRUYuQ29udHJvbHMueERlZmluZSt0c0dS
+        SURfREVTSUdOX0NPTF9UWVBFAgAAAAUAAAADAAAAAaz////E////AwAAAAlFAAAACT4AAAAKCgAAAAAA
+        AAGp////6v///woAAAAAAAAAAKQAAQABqP///+r///8KAAAAAAAAAAAjAAEACUkAAAAJSgAAAAAAAAAA
+        BaX///83U3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuS2V5VmFsdWVQYWlyYDJbW1N5c3RlbS5JbnQz
+        MgIAAAADa2V5BXZhbHVlAAQIKkVGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9DT0xfVFlQ
+        RQIAAAAFAAAABAAAAAGk////xP///wQAAAAJRQAAAAk+AAAACgoAAAAAAAABof///+r///8KAAAAAAAA
+        AACkAAEAAaD////q////CgAAAAAAAAAAIwABAAZhAAAACk1pZGRsZUxlZnQJSgAAAAAAAAAABxIAAAAA
+        AQAAAAAAAAAEK0VGLkNvbnRyb2xzLnhEZWZpbmUrdHNHUklEX0RFU0lHTl9DRUxMX1RZUEUCAAAACw==
+</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        4BCKIeD8iiHg/4oh4P+KIeD/iiHgNAAAAACKIeC6iiHgCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AACKIeDGiiHgBgAAAACKIeDeiiHg/4oh4P+KIeD/iiHg/4oh4P+KIeD/iiHg/4oh4P+KIeD/iiHg/4oh
+        4P+KIeCeiiHgiIoh4P+KIeD/iiHg/4oh4PyKIeAOAAAAAIoh4MoAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAIoh4I6KIeBAAAAAAIoh4GqKIeCeiiHgnooh4J6KIeCeiiHgnIoh4JqKIeCaiiHgmooh
+        4JqKIeCaiiHgmooh4JqKIeCaiiHgmooh4JqKIeCaiiHggAAAAACKIeAkiiHgrAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAiiHgOIoh4JoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4ISKIeBUAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHguooh4CIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAiiHgdIoh4MqKIeCGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKIeAUiiHgyIoh
+        4AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKIeAyiiHguooh4AQAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAACKIeDOiiHgAIoh4MKKIeAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHgAIoh
+        4KqKIeBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKIeByiiHgmIoh
+        4AAAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4J6KIeC6iiHgsooh4AyKIeAWAAAAAAAAAAAAAAAAAAAAAAAA
+        AACKIeCEiiHgggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AACKIeCGiiHgnooh4AgAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4BKKIeACiiHgzIoh4M6KIeAgAAAAAAAA
+        AACKIeAEiiHgkooh4JSKIeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAACKIeBmiiHgyIoh4DwAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4ACKIeC8iiHg0Ioh
+        4BYAAAAAiiHgNooh4MaKIeBwiiHgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKIeAkiiHgqIoh4LyKIeBiiiHgHAAAAAAAAAAAAAAAAIoh
+        4ACKIeAWiiHgWooh4LiKIeCwiiHgKgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHgGooh4G6KIeDeAAAAAAAA
+        AAAAAAAAAAAAAIoh4KaKIeB6iiHgIgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIoh
+        4MQAAAAAAAAAAAAAAAAAAAAAiiHgpooh4BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAiiHgwgAAAACKIeBWiiHggooh4BSKIeCmiiHgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAACKIeDCiiHgHooh4MCKIeBiiiHglIoh4KaKIeAQAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4MKKIeAMiiHgzIoh4LiKIeBmiiHgpooh4BAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHgwgAAAACKIeAMiiHgHgAAAACKIeCmiiHgEAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHgBIoh4E6KIeDQAAAAAAAAAAAAAAAAAAAAAIoh
+        4KaKIeBiiiHgEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKIeB4iiHglooh4GAAAAAAAAAAAAAA
+        AAAAAAAAiiHgRooh4HaKIeCqAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIoh4JaKIeA0AAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAiiHgBIoh4MYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiiHgOooh
+        4MiKIeDCiiHgwooh4MKKIeDEiiHgwooh4MKKIeDIiiHgYgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAA//gP///P8///v/z//ngff/7gB7/9wAG/+4AB3/sAAP/3AABv9gYAb/YG
+        AG/2AgBv9gAYb/YAAG/3AABv+///3/v+f9/9/X+//vx/P/5/nn//v53//8/z///73///+9////tf///6
+        n///+l////vf///73///9/f//+/3///wD/8=
+</value>
+  </data>
+</root>

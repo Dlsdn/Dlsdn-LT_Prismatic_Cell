@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dCTL_Mode_Popup_Show"								default_value=""	descriptor="Hide_Show"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+								
+	<virtual	type="d"	name="dCTL_Mode_EQP_Initialize_OK"						default_value=""	descriptor="No_Yes"				unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dCTL_Mode_Mode"									default_value=""	descriptor="CTL_Mode_Mode"		unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dCTL_Mode_Status"									default_value=""	descriptor="SEQ_Status"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+		
+		
+	<virtual	type="d"	name="dCTL_Mode_Auto_Item_All_SEQ_Stop"					default_value=""	descriptor="Auto_Item_Status"	unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dCTL_Mode_Auto_Item_INS_StageA_MoveWait"			default_value=""	descriptor="Auto_Item_Status"	unit=""		record=""		record_folder=""	log_list=""		option=""/>	
+	<virtual	type="d"	name="dCTL_Mode_Auto_Item_INS_StageB_MoveWait"			default_value=""	descriptor="Auto_Item_Status"	unit=""		record=""		record_folder=""	log_list=""		option=""/>	
+	
+	<virtual	type="d"	name="dCTL_Mode_Auto_Item_Sensor_Check"					default_value=""	descriptor="Auto_Item_Status"	unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	
+</io_list>

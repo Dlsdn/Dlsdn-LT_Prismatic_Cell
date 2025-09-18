@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<option>
+	<!-- end, io_view의 security는 'Yes', 'No'로 입력한다.																													-->
+	<!-- io_set_end/start의 run_mode는 'Yes', 'No'로 입력한다.	'No'로 입력시 Simulation Mode에서 동작함																			-->
+	<!-- alarm_post_io_record record는 'Yes', 'No'로 입력한다.																												-->
+	<!-- common_log log_file_internal은 'day', 'hour', 'minute', 'user'로 입력, console_show_mode는 'None', 'Simulation', 'Run', 'All' 중 하나를 입력[입력을 하지 않으면 'None'으로 인식]	-->
+	<!-- common_log log_file_header는 'none', 'time', 'datetime'로 입력 																									-->
+	<!-- main_root_file_hide의 extension은 파일 확장자를 입력하고, 여러개 입력 가능. 구분자는','임																							-->
+	<!-- main_root_file_hide의 file_name은 특정 파일명을 확장자와 같이 입력한다, 여러개 입력 가능. 구분자는','임																					-->
+	<!-- heavy_alarm_screen_capture의 use는 'Yes', 'No'로 입력한다.																											-->
+	<!-- gui_not_use_screen_navigation의 use는 'Yes', 'No'로 입력한다. time의 단위는 sec임, io_set에는 여러 i/o를 write할 수 있다. Format은 'IO Name,IO Value'. 구분자는 ','임					-->
+	<!-- share_folder의 make는 'Yes', 'No'로 입력한다.																														-->
+	<!-- ping은 Module의 H/W 적인 연결 상태를 Check하기 위함. module에는 여러개 입력이 가능ㅎ고, 구분자는 ','임, log_write는 'Yes', 'No'로 입력														-->
+	<!-- gui_key_mouse_event은 GUI Module에서만 사용함																														-->
+	<!-- gui_key_mouse_event의 use는 'Yse', 'No' 입력가능, 동작은 설정 시간(sec) 내에 설정 count만큼 동일 event가 발생할 경우 log(engine\\launcher\\keyboard_mouse\\)를 남김						-->
+	<!-- process_start는 Launcher Loading 후 해당 process를 start 시킴, mode[Simulation, Test, Run, All], path[파일 경로], para[실행시 넘겨줄 Parameter] 								-->
+	<!-- gui_interlock_release는 F9->F11->F10을 통한 gui module interlock release screen 사용 여부를 설정한다. default value는 'Yes'임												-->
+	<!-- object_load_unload는 F6->F8->F7을 통한 object load/unload screen 사용 여부를 설정한다. default value는 'Yes'임																-->
+	<!-- seq_object_para_change는 F9->F11->F10을 통해 object parameter change screen 사용 여부를 설정한다. default value는 'Yes'임													-->
+	<!-- GUI에서만 대응하는 ITEM : gui_log, gui_not_use_screen_navigation, gui_key_mouse_event, gui_interlock_release															-->
+	<!-- SEQ에서만 대응하는 ITEM : alarm_post_io_record, seq_object_para_change																								-->
+	
+	<alarm_post_io_record	record="Yes"	folder="log\alarm_post_io_record"/>
+	<common_log				index="1" 		title="sequence"		directory="log\sequence"	log_file_header="time"	log_file_interval="hour"	console_show_mode="None"/>
+	<common_log				index="2" 		title="error"			directory="log\error"		log_file_header="time"	log_file_interval="hour"	console_show_mode="None"/>
+</option>

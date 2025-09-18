@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="a"	name="aCFG_SYS_Equipment_No"					default_value="1"	min="1"		max="1000"	decimal="0"		unit=""			record="Yes"	record_folder="vir_sys"	log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SYS_Factory_Site"					default_value="1"	min="1"		max="10"	decimal="0"		unit=""			record="Yes"	record_folder="vir_sys"	log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SYS_Buzzer_Select"					default_value="1"	min="0"		max="3"		decimal="0"		unit=""			record="Yes"	record_folder="vir_sys"	log_list=""		option=""/>
+				
+	<virtual	type="d"	name="dSYS_Reason_Priority_Update"				default_value=""	descriptor="No_Yes"						unit=""			record=""		record_folder=""		log_list=""		option=""/>
+
+	<virtual	type="d"	name="dSYS_Mode"								default_value=""	descriptor="SYS_Mode"					unit=""			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="d"	name="dSYS_Operation_Mode"						default_value=""	descriptor="SYS_Operation"				unit=""			record="Yes"	record_folder="vir_sys"	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dSYS_Manual_Test_Make_CAN_Info"			default_value="No"	descriptor="No_Yes"						unit=""			record=""		record_folder=""		log_list=""		option=""/>
+</io_list>

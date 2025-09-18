@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dMON_REA_Change_Possible"			default_value="Yes"		descriptor="No_Yes"		unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dMON_REA_Change_Event_Register"	default_value=""		descriptor="No_Yes"		unit=""		record=""	record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dMON_REA_Change_Event_Priority"	default_value=""		descriptor="No_Yes"		unit=""		record=""	record_folder=""	log_list=""		option=""/>
+</io_list>

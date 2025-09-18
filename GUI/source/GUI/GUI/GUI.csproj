@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5390E0F1-CA43-4325-8C48-D0EF14622C27}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>GUI</RootNamespace>
+    <AssemblyName>GUI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\..\..\bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\..\..\bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>..\..\..\bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EF.Control.Grid.Base">
+      <HintPath>..\..\..\SystemDLL\EF.Control.Grid.Base.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="EF.Controls">
+      <HintPath>..\..\..\SystemDLL\EF.Controls.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="EF.Core">
+      <HintPath>..\..\..\SystemDLL\EF.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="IO_INFO">
+      <HintPath>..\..\..\IO_INFO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MySql.Data">
+      <HintPath>..\..\..\SystemDLL\MySql.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=6.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\SystemDLL\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="SourceLibrary">
+      <HintPath>..\..\..\SystemDLL\SourceLibrary.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="0.Top\Popup\Popup_OEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="0.Top\Popup\Popup_OEM.designer.cs">
+      <DependentUpon>Popup_OEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Operation_DB_Sync.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Operation_DB_Sync.designer.cs">
+      <DependentUpon>Operation_DB_Sync.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Operation_Image_Monitor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Operation_Image_Monitor.Designer.cs">
+      <DependentUpon>Operation_Image_Monitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Operation_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Operation_Main.designer.cs">
+      <DependentUpon>Operation_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_1x1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_1x1.designer.cs">
+      <DependentUpon>Popup_DB_Syne_1x1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x1.designer.cs">
+      <DependentUpon>Popup_DB_Syne_4x1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x2.designer.cs">
+      <DependentUpon>Popup_DB_Syne_4x2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_Door.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_Door.designer.cs">
+      <DependentUpon>Popup_Door.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_Image_Large.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_Image_Large.designer.cs">
+      <DependentUpon>Popup_Image_Large.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_System_Pause.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_System_Pause.designer.cs">
+      <DependentUpon>Popup_System_Pause.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_System_Ready.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_System_Ready.designer.cs">
+      <DependentUpon>Popup_System_Ready.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_TACT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Popup\Popup_TACT.designer.cs">
+      <DependentUpon>Popup_TACT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Recipe_Control.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Recipe_Control.designer.cs">
+      <DependentUpon>Recipe_Control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Recipe_layer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Recipe_layer.designer.cs">
+      <DependentUpon>Recipe_layer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="1.Main\Side_Main.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1.Main\Side_Main.designer.cs">
+      <DependentUpon>Side_Main.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2.Maint\Operation_Maint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2.Maint\Operation_Maint.designer.cs">
+      <DependentUpon>Operation_Maint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2.Maint\Popup\Popup_IO_DeviceNet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2.Maint\Popup\Popup_IO_DeviceNet.designer.cs">
+      <DependentUpon>Popup_IO_DeviceNet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="2.Maint\Side_Maint.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="2.Maint\Side_Maint.designer.cs">
+      <DependentUpon>Side_Maint.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Control.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Control.designer.cs">
+      <DependentUpon>Cylinder_Control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Left_Button.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Left_Button.designer.cs">
+      <DependentUpon>Cylinder_Left_Button.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Right_Button.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3.Control\Cylinder_Right_Button.designer.cs">
+      <DependentUpon>Cylinder_Right_Button.cs</DependentUpon>
+    </Compile>
+    <Compile Include="3.Control\Remote_Label.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="3.Control\SVM_Control.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="3.Control\SVM_Control.designer.cs">
+      <DependentUpon>SVM_Control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="4.Interlock\GUI_Interlock.cs" />
+    <Compile Include="5.Common\BufferedImageViewer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="5.Common\xCommon.cs" />
+    <Compile Include="5.Common\xDB.cs" />
+    <Compile Include="5.Common\xDefine.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="0.Top\Top.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="0.Top\Top.Designer.cs">
+      <DependentUpon>Top.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="0.Top\Popup\Popup_OEM.resx">
+      <DependentUpon>Popup_OEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Operation_DB_Sync.resx">
+      <DependentUpon>Operation_DB_Sync.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Operation_Image_Monitor.resx">
+      <DependentUpon>Operation_Image_Monitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Operation_Main.resx">
+      <DependentUpon>Operation_Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_1x1.resx">
+      <DependentUpon>Popup_DB_Syne_1x1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_4x1.resx">
+      <DependentUpon>Popup_DB_Syne_4x1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_4x2.resx">
+      <DependentUpon>Popup_DB_Syne_4x2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_Door.resx">
+      <DependentUpon>Popup_Door.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_Image_Large.resx">
+      <DependentUpon>Popup_Image_Large.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_System_Pause.resx">
+      <DependentUpon>Popup_System_Pause.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_System_Ready.resx">
+      <DependentUpon>Popup_System_Ready.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Popup\Popup_TACT.resx">
+      <DependentUpon>Popup_TACT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Recipe_Control.resx">
+      <DependentUpon>Recipe_Control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Recipe_layer.resx">
+      <DependentUpon>Recipe_layer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="1.Main\Side_Main.resx">
+      <DependentUpon>Side_Main.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2.Maint\Operation_Maint.resx">
+      <DependentUpon>Operation_Maint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2.Maint\Popup\Popup_IO_DeviceNet.resx">
+      <DependentUpon>Popup_IO_DeviceNet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="2.Maint\Side_Maint.resx">
+      <DependentUpon>Side_Maint.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3.Control\Cylinder_Control.resx">
+      <DependentUpon>Cylinder_Control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3.Control\Cylinder_Left_Button.resx">
+      <DependentUpon>Cylinder_Left_Button.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3.Control\Cylinder_Right_Button.resx">
+      <DependentUpon>Cylinder_Right_Button.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="3.Control\SVM_Control.resx">
+      <DependentUpon>SVM_Control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="0.Top\Top.resx">
+      <DependentUpon>Top.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\maint.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\recipe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\data.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alarm.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\buzzer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\alarm_exist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\carmera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BCR.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\laser.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picker_07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\picker_21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stopper.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stopper2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\puck_conveyor.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stopper4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\puck_screw.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-117-48.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-17-48.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-282-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-21-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-293-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow-138-32.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings-2-64_Stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings-2-64_Run.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\motor_r1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\motor_r2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\motor_x.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\motor_y.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\motor_z.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\enscape.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\door.png" />
+    <None Include="Resources\door1.png" />
+    <None Include="Resources\door2.png" />
+    <None Include="Resources\door3.png" />
+    <None Include="Resources\HL_G2.png" />
+    <Content Include="Resources\motorlock.png" />
+    <Content Include="Resources\motorunlock.png" />
+    <None Include="Resources\reason.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

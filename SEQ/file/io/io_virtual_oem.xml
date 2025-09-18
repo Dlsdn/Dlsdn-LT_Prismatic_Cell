@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+
+	<virtual	type="a"	name="aOEM_Sleep_SCH"								default_value="10"		min="1"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="a"	name="aOEM_Sleep_CTL_Mode"							default_value="10"		min="1"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aOEM_Sleep_MNG_INS_Stage"						default_value="10"		min="1"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aOEM_Sleep_SEQ_SVM_00"						default_value="10"		min="1"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="a"	name="aOEM_Sleep_SEQ_SVM_01"						default_value="10"		min="1"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+
+	<virtual	type="a"	name="aOEM_Sleep_SEQ_SVM_Done_00"					default_value="20"		min="0"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="a"	name="aOEM_Sleep_SEQ_SVM_Done_01"					default_value="20"		min="0"		max="1000"	decimal="0"		unit="msec"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dOEM_Move_Done_Offset_Use_SEQ_SVM_00"			default_value="Yes"		descriptor="No_Yes"						unit=""			record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Move_Done_Offset_Use_SEQ_SVM_01"			default_value="Yes"		descriptor="No_Yes"						unit=""			record="Yes"	record_folder="speed"		log_list=""		option=""/>
+
+	<virtual	type="a"	name="aOEM_Move_Done_Offset_SEQ_SVM_00"				default_value="0.010"	min="0"		max="3"		decimal="3"		unit="mm"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="a"	name="aOEM_Move_Done_Offset_SEQ_SVM_01"				default_value="0.010"	min="0"		max="3"		decimal="3"		unit="mm"		record="Yes"	record_folder="speed"		log_list=""		option=""/>
+
+	<virtual	type="d"	name="dOEM_Move_Done_Check_Inposition_SEQ_SVM_00"	default_value="Yes"		descriptor="No_Yes"						unit=""			record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Move_Done_Check_Inposition_SEQ_SVM_01"	default_value="Yes"		descriptor="No_Yes"						unit=""			record="Yes"	record_folder="speed"		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dOEM_Door_Interlock"							default_value=""		descriptor="Disable_Enable"				unit=""			record="Yes"	record_folder="vir_oem"		log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_DB_Sync_ID_Modify_Possible"				default_value=""		descriptor="No_Yes"						unit=""			record="Yes"	record_folder="vir_oem"		log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_DB_Connect_Interlock"					default_value=""		descriptor="Disable_Enable"				unit=""			record="Yes"	record_folder="vir_oem"		log_list=""		option=""/>
+
+	<virtual	type="d"	name="dOEM_Vision_Interface_Make_CAN_Info"			default_value=""		descriptor="No_Yes"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_Make_Pos"				default_value=""		descriptor="Vision_Pos"					unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="s"	name="sOEM_Vision_Interface_TrayID"					default_value=""		length="0"								unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="s"	name="sOEM_Vision_Interface_Recipe"					default_value=""		length="0"								unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="s"	name="sOEM_Vision_Interface_LotID"					default_value=""		length="0"								unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_Opening_RadiusA"		default_value=""		descriptor="Vision_Interface"			unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_Opening_RadiusB"		default_value=""		descriptor="Vision_Interface"			unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_Telecentric"			default_value=""		descriptor="Vision_Interface"			unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_3D_Line_Scan"			default_value=""		descriptor="Vision_Interface"			unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dOEM_Vision_Interface_Section"				default_value=""		descriptor="Section_No"					unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="l"	name="lINS_Reason_Count_Opening_RadiusA"			default_value="0"			size="50"													record="Yes"	record_folder="ins"						option=""/>
+	<virtual	type="l"	name="lINS_Reason_Count_Opening_RadiusB"			default_value="0"			size="50"													record="Yes"	record_folder="ins"						option=""/>
+	<virtual	type="l"	name="lINS_Reason_Count_Telecentric"				default_value="0"			size="50"													record="Yes"	record_folder="ins"						option=""/>
+	<virtual	type="l"	name="lINS_Reason_Count_3D_Line_Scan"				default_value="0"			size="50"													record="Yes"	record_folder="ins"						option=""/>
+	<virtual	type="l"	name="lINS_Reason_Count_Final"						default_value="0"			size="50"													record="Yes"	record_folder="ins"						option=""/>
+	
+</io_list>

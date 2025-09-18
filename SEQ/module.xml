@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<module_ip>
+	<module_run				name="GUI"		ip="127.0.0.1"		port="8100"		path_root="..\GUI\"/>
+	<module_run				name="SEQ"		ip="127.0.0.1"		port="8200"		path_root="..\SEQ\"/>
+
+	<module_simulation		name="GUI"		ip="127.0.0.1"		port="8100"		path_root="..\GUI\"/>
+	<module_simulation		name="SEQ"		ip="127.0.0.1"		port="8200"		path_root="..\SEQ\"/>
+</module_ip>

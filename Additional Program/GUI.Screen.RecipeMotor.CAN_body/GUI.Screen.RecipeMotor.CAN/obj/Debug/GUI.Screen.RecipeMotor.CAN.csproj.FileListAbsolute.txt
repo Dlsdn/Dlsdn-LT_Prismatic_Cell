@@ -1,0 +1,76 @@
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\enscape\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\Additional Program\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN.dll
+D:\PROJECT\LT4680\03.SW자료\신규\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\ES2409002_LT_4680-VISION1_CAN\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_1\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\LT 정밀 3종\program\es_202504_bat_aoi_capinspection_lt_camerahousing_3_250708\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.AssemblyReference.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Main.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Motor_Control.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.PopupSaveSelection.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.Properties.Resources.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.GenerateResource.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.csproj.CoreCompileInputs.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.dll
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\GUI.Screen.RecipeMotor.CAN_body\GUI.Screen.RecipeMotor.CAN\obj\Debug\GUI.Screen.RecipeMotor.CAN.pdb

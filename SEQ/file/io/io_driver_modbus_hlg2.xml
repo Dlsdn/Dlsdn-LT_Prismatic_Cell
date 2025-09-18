@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+<io_list>
+
+	<virtual	type="d"	name="dDisplacement_Communication"	default_value="Online"	descriptor="Offline_Online"	unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dDisplacement_Alarm"			default_value="Off"		descriptor="Off_On"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dDisplacement_DataInvalid"	default_value="Off"		descriptor="Off_On"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dDisplacement_Judge_HI"		default_value="Off"		descriptor="Off_On"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dDisplacement_Judge_GO"		default_value="Off"		descriptor="Off_On"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	<virtual	type="d"	name="dDisplacement_Judge_LO"		default_value="Off"		descriptor="Off_On"			unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	
+	<real		type="ai"	name="aiDisplacement_MeasureValue"				online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option=""/>	
+	<real		type="ai"	name="aiIO_Long_DisplacementA_MeasureValue"		online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option=""/>	
+	<real		type="ai"	name="aiIO_Long_DisplacementB_MeasureValue"		online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option=""/>	
+	<real		type="ai"	name="aiIO_Short_DisplacementA_MeasureValue"	online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option=""/>	
+	<real		type="ai"	name="aiIO_Short_DisplacementB_MeasureValue"	online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option=""/>	
+
+
+	
+</io_list>

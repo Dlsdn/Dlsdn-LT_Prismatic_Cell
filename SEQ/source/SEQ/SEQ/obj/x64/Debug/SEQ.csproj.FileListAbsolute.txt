@@ -1,0 +1,8 @@
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202406_bat_aoi_caninspection_ikkor_2170_Step\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\bin\SEQ.pdb
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.csproj.AssemblyReference.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.csproj.CoreCompileInputs.cache
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.dll
+D:\GIT_SERVER\es_202410_bat_aoi_caninspection_lt4680_vision_2\SEQ\source\SEQ\SEQ\obj\x64\Debug\SEQ.pdb

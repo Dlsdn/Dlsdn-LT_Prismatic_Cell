@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+
+	<virtual	type="d"	name="dCFG_SCH_Inspection_Heart_Beat_Use"						default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>	
+	<virtual	type="d"	name="dCFG_SCH_Inspection_Heart_Beat_Log_Use"					default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Inspection_Heart_Beat_Interval_Time"				default_value="1"				min="1"		max="60"		decimal="0"		unit="sec"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Inspection_Heart_Beat_Check_Times"				default_value="1"				min="1"		max="10"		decimal="0"		unit="times"		record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Inspection_Heart_Beat_Timeout"					default_value="1"				min="1"		max="60"		decimal="0"		unit="sec"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Inspection_Recipe_Ack_Timeout"					default_value="1"				min="1"		max="60"		decimal="0"		unit="sec"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Inspection_Grab_Done_Timeout"					default_value="1"				min="1"		max="60"		decimal="0"		unit="sec"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Deadlock_Check_Time"								default_value="60"				min="30"	max="300"		decimal="0"		unit="sec"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+			
+			
+	<virtual	type="d"	name="dCFG_SCH_Recipe_OpeningRadiusA_Use"						default_value="Enable"			descriptor="Disable_Enable"					unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dCFG_SCH_Recipe_OpeningRadiusB_Use"						default_value="Enable"			descriptor="Disable_Enable"					unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dCFG_SCH_Recipe_Telecentric_Use"							default_value="Enable"			descriptor="Disable_Enable"					unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dCFG_SCH_Recipe_3D_Line_Scan_Use"							default_value="Enable"			descriptor="Disable_Enable"					unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+			
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Contamination"						default_value="오염"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Rust"								default_value="녹"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Fleck"								default_value="반점"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Scratch"								default_value="스크레치"			length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Crack"								default_value="크랙"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Dent"								default_value="찍힘"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_TopDent"								default_value="중대찍힘"			length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Size"								default_value="사이즈"			length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCFG_SCH_Reason_Name_Other"								default_value="기타"				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+					
+	<virtual	type="d"	name="dSCH_Pause_Popup_Show"									default_value=""				descriptor="Hide_Show"						unit=""				record=""		record_folder=""		log_list=""		option=""/>
+					
+	<virtual	type="a"	name="aSCH_PPM"													default_value="0"				min="0"		max="9999"		decimal="1"		unit="ppm"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_CAN_ID"												default_value="0"				min="0"		max="12959999"	decimal="0"		unit="EA"			record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sSCH_Lot_Start_Date"										default_value=""				length=""				unit=""									record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	
+	
+	<virtual	type="s"	name="sCell_ID_1"												default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCell_ID_2"												default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCell_ID_3"												default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sCell_ID_4"												default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dSCH_Complete_Long_DisplacementA"							default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_Long_DisplacementA_Height"					default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_Long_DisplacementB_Height"					default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_Short_DisplacementA"						default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_Short_DisplacementA_Height"					default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_OpeningRadiusA"								default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_OpeningRadiusB"								default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_Telecentric"								default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Complete_3D_Scan"									default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	
+	<virtual	type="l"	name="lSCH_CAN_Info_DB_Sync_Table"								default_value=""				size="2"														record="Yes"	record_folder="sch"						option=""/>
+	<virtual	type="d"	name="dSCH_DB_Sync_Data_Update"									default_value="No"				descriptor="No_Yes"							unit=""				record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="l"	name="lSCH_DB_Sync_Data"										default_value="0"				size="60"														record=""		record_folder=""						option=""/>
+	<virtual	type="d"	name="dCFG_SCH_BCR_Scan"										default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	
+	
+	<virtual	type="s"	name="sSCH_CAN_Info_INS_StageA"									default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sSCH_CAN_Info_INS_StageB"									default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	
+	
+	<virtual	type="d"	name="dCFG_SCH_Judge_Random_NG_Mode"							default_value="No"				descriptor="No_Yes"							unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="a"	name="aCFG_SCH_Judge_Random_NG_Ratio"							default_value="0"				min="0"			max="100"	decimal="0"		unit="%"		    record=""		record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dCFG_SCH_Judge_All_OK_Mode"								default_value="No"				descriptor="No_Yes"							unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dCFG_SCH_Judge_All_NG_Mode"								default_value="No"				descriptor="No_Yes"							unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dSCH_Manual_DB_Move_Source"								default_value=""				descriptor="DB_MOVE"						unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="d"	name="dSCH_Manual_DB_Move_Target"								default_value=""				descriptor="DB_MOVE"						unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
+	
+	
+	
+	<!-- TACT -->
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_LongA"				default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_Height_LongA"		default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_Short"				default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_Height_Short"		default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_Height_LongB"		default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartInspection_OpenRA"				default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartInspection_OpenRB"				default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartInspection_Telecentric"			default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartInspection_3D_Line_Scan"			default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	<virtual	type="a"	name="aSCH_INS_Stage_TACT_Unload"								default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>
+	
+</io_list>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dSVM_Communication"				default_value="Online"		descriptor="Offline_Online"					unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="dSVM_Node_Connection_0"			default_value="Online"		descriptor="Offline_Online"					unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dSVM_Node_Connection_1"			default_value="Online"		descriptor="Offline_Online"					unit=""			record=""		record_folder=""			log_list=""		option=""/>
+													
+	<virtual	type="d"	name="dSVM_Control_Lock"            	default_value=""		    descriptor="No_Yes"			       			unit=""			record="Yes"	record_folder="drive_r2405"	log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aSVM_Set_Move_Position_0"		default_value="0"			min="-9999"		max="9999"		decimal="3"	unit="mm"		record=""		record_folder=""			log_list=""		option=""/>	
+	<virtual	type="a"	name="aSVM_Set_Move_Position_1"		default_value="0"			min="-9999"		max="9999"		decimal="3"	unit="mm"		record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aSVM_Set_Move_Vel_0"				default_value="0.001"		min="0"			max="99999"		decimal="3"	unit="mm/sec"	record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="a"	name="aSVM_Set_Move_Vel_1"				default_value="0.001"		min="0"			max="99999"		decimal="3"	unit="mm/sec"	record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aSVM_Set_Move_Acc_0"				default_value="1"			min="0"			max="99999"		decimal="0"	unit="mm/sec2"	record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="a"	name="aSVM_Set_Move_Acc_1"				default_value="1"			min="0"			max="99999"		decimal="0"	unit="mm/sec2"	record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aSVM_Set_Move_Dec_0"				default_value="1"			min="0"			max="99999"		decimal="0"	unit="mm/sec2"	record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="a"	name="aSVM_Set_Move_Dec_1"				default_value="1"			min="0"			max="99999"		decimal="0"	unit="mm/sec2"	record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_ServoOn_0"					default_value="Yes"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_ServoOn_1"					default_value="Yes"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_Limit_Positive_0"			default_value="NotDetect"	descriptor="SVM_Limit"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_Limit_Positive_1"			default_value="NotDetect"	descriptor="SVM_Limit"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_Limit_Negative_0"			default_value="NotDetect"	descriptor="SVM_Limit"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_Limit_Negative_1"			default_value="NotDetect"	descriptor="SVM_Limit"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_Home_0"					default_value="Yes"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_Home_1"					default_value="Yes"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_Alarm_0"					default_value="NotAlarm"	descriptor="SVM_Alarm"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_Alarm_1"					default_value="NotAlarm"	descriptor="SVM_Alarm"						unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="d"	name="diSVM_EStop_0"					default_value="No"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="diSVM_EStop_1"					default_value="No"			descriptor="No_Yes"							unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="s"	name="siSVM_Alarm_No_0"				default_value=""			length=""									unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="s"	name="siSVM_Alarm_No_1"				default_value=""			length=""									unit=""			record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aiSVM_Position_0"				default_value="0"			min="-999999"		max="999999"		decimal="3"	unit="mm"		record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="a"	name="aiSVM_Position_1"				default_value="0"			min="-999999"		max="999999"		decimal="3"	unit="mm"		record=""		record_folder=""			log_list=""		option=""/>
+	
+	<virtual	type="a"	name="aiSVM_Vel_0"						default_value="0"			min="0"			max="99999"		decimal="3"	unit="mm/sec"	record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="a"	name="aiSVM_Vel_1"						default_value="0"			min="0"			max="99999"		decimal="3"	unit="mm/sec"	record=""		record_folder=""			log_list=""		option=""/>
+	
+	<real		type="di"	name="diSVM_Inposition_0"				online_identifier=""		descriptor="No_Yes"							unit=""														log_list=""		option="0,0"/> <!-- IO_No , naxis_No -->
+	<real		type="di"	name="diSVM_Inposition_1"				online_identifier=""		descriptor="No_Yes"							unit=""														log_list=""		option="0,1"/> 
+		
+	<real		type="do"	name="doSVM_Control_0"					online_identifier=""		descriptor="SVM_CMD"						unit=""			record=""		record_folder=""			log_list=""		option="0,0"/> <!-- IO_No , naxis_No -->
+	<real		type="do"	name="doSVM_Control_1"					online_identifier=""		descriptor="SVM_CMD"						unit=""			record=""		record_folder=""			log_list=""		option="0,1"/> 
+	
+	<real		type="do"	name="doSVM_Control_Jog_0"				online_identifier=""		descriptor="SVM_JOG"						unit=""			record=""		record_folder=""			log_list=""		option="1,0"/> <!-- IO_No , naxis_No -->
+	<real		type="do"	name="doSVM_Control_Jog_1"				online_identifier=""		descriptor="SVM_JOG"						unit=""			record=""		record_folder=""			log_list=""		option="1,1"/> 
+			
+</io_list>

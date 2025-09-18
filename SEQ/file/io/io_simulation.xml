@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dSIM_Alarm_Auto_Clear_Test"	default_value=""		descriptor="No_Yes"							unit=""			record="Yes"	record_folder="sim"		log_list=""		option=""/>
+
+	<virtual	type="a"	name="aSIM_Move_Amount_SVM_00"		default_value="10"		min="0.001"		max="999"	decimal="3"		unit="mm"		record="Yes"	record_folder="sim"		log_list=""		option=""/>
+	<virtual	type="a"	name="aSIM_Move_Amount_SVM_01"		default_value="10"		min="0.001"		max="999"	decimal="3"		unit="mm"		record="Yes"	record_folder="sim"		log_list=""		option=""/>
+	
+</io_list>

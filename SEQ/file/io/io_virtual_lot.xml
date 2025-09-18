@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+
+<io_list>
+	<virtual	type="d"	name="dLOT_Cycle_Stop"						default_value=""			descriptor="No_Yes"						unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+
+	<virtual	type="d"	name="dLOT_Popup_Show"						default_value=""			descriptor="Hide_Show"					unit=""		record=""		record_folder=""			log_list=""		option=""/>
+	<virtual	type="d"	name="dLOT_Control"							default_value=""			descriptor="Lot_Control"				unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+
+	<virtual	type="s"	name="sLOT_Recipe"							default_value=""			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+	<virtual	type="s"	name="sLOT_LotID"							default_value=""			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+	<virtual	type="s"	name="sLOT_TrayID"							default_value=""			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+	
+    <virtual	type="s"	name="sLOT_Yield_Total_SUM"			        default_value="0"			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>	
+	<virtual	type="s"	name="sLOT_Yield_Total_OK"					default_value="0"			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+	<virtual	type="s"	name="sLOT_Yield_Total_NG"					default_value="0"			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+	<virtual	type="s"	name="sLOT_Yield"							default_value="0.0"			length="0"								unit=""		record="Yes"	record_folder="vir_lot"		log_list=""		option=""/>
+
+</io_list>
