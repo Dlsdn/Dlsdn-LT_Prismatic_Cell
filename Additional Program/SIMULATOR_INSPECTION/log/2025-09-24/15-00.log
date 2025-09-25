@@ -1,0 +1,272 @@
+﻿15:07:39.026	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63803]) Start
+15:07:39.027	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63804]) Start
+15:07:39.028	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63805]) Start
+15:07:39.030	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63806]) Start
+15:07:51.500	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:07:51.500	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:07:51.500	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:07:51.501	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:07:51.601	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+15:07:51.602	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+15:07:51.602	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+15:07:51.602	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+15:08:45.107	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 9,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924150837",
+  "type": "opening_radiusa1",
+  "unique_id": [
+    "20250924150837_005"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    5
+  ],
+  "section": 0
+}
+15:08:45.159	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 9,
+  "type": "opening_radiusa1"
+}
+15:08:45.179	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 9,
+  "type": "opening_radiusa1",
+  "judge": "OK"
+}
+15:08:45.205	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 9,
+  "type": "opening_radiusa1",
+  "unit_pos": 1,
+  "unit_no": 5,
+  "judge": "opening_radiusa1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924150837",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 5,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924150837_005",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+15:08:45.273	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 10,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924150837",
+  "type": "telecentric1",
+  "unique_id": [
+    "20250924150837_005"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    5
+  ],
+  "section": 0
+}
+15:08:45.293	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 10,
+  "type": "telecentric1"
+}
+15:08:45.320	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 10,
+  "type": "telecentric1",
+  "judge": "OK"
+}
+15:08:45.338	TELECENTRIC1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 10,
+  "type": "telecentric1",
+  "unit_pos": 1,
+  "unit_no": 5,
+  "judge": "telecentric1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924150837",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 5,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924150837_005",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+15:08:51.809	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 11,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924150837",
+  "type": "opening_radiusb1",
+  "unique_id": [
+    "20250924150837_005"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    5
+  ],
+  "section": 0
+}
+15:08:51.841	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 11,
+  "type": "opening_radiusb1"
+}
+15:08:51.858	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 11,
+  "type": "opening_radiusb1",
+  "judge": "OK"
+}
+15:08:51.892	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 11,
+  "type": "opening_radiusb1",
+  "unit_pos": 1,
+  "unit_no": 5,
+  "judge": "opening_radiusb1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924150837",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 5,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924150837_005",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+15:08:57.795	TD_SCAN1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 12,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924150837",
+  "type": "td_scan1",
+  "unique_id": [
+    "20250924150837_005"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    5
+  ],
+  "section": 0
+}
+15:08:57.829	TD_SCAN1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 12,
+  "type": "td_scan1"
+}
+15:08:57.853	TD_SCAN1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 12,
+  "type": "td_scan1",
+  "judge": "OK"
+}
+15:08:57.883	TD_SCAN1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 12,
+  "type": "td_scan1",
+  "unit_pos": 1,
+  "unit_no": 5,
+  "judge": "td_scan1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924150837",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 5,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924150837_005",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}

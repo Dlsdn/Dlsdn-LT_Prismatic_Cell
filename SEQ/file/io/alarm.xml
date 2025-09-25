@@ -49,14 +49,15 @@
 	
 	<!-- hl-g2 센서 -->
 	<data1 offset="700"/>
-	<data2	no="1" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]HLG2 센서 오프라인"										recovery=""		both_check_io="" 		option=""/>
-	<data2	no="2" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]HLG2 센서 알람 발생"										recovery=""		both_check_io="" 		option=""/>
-			
+	<data2	no="1" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]LONGA 센서 오프라인"										recovery=""		both_check_io="" 		option=""/>
+	<data2	no="2" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]LONGB 센서 오프라인"										recovery=""		both_check_io="" 		option=""/>
+	<data2	no="3" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]SHORTA 센서 오프라인"									recovery=""		both_check_io="" 		option=""/>
+	<data2	no="4" 	code="0" 	type="H" 	sub_module="" 	popup="Yes"		title="[MON-IO]SHORTB 센서 오프라인"									recovery=""		both_check_io="" 		option=""/>	
 	
 	<data1 	offset="1000"/>																
 	<data2	no="1"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[MON-DB] NAS 마리아DB 통신 연결 실패"								recovery=""		both_check_io="" 		option=""/>
 	<data2	no="2"	code="0"	type="L"	sub_module=""	popup="Yes"		title="[MON-DB] DB Data 업데이트 오류"									recovery=""		both_check_io="" 		option=""/>
-	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] 설정한 시간 내 프로그램 무언정지(이동X) 감지"					recovery=""		both_check_io="" 		option=""/>
+	<data2	no="3"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] 설정한 시간 내 프로그램 무언정지(이동X) 감지"						recovery=""		both_check_io="" 		option=""/>
 	<data2	no="4"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] Recipe 설정파일 오픈 에러"									recovery=""		both_check_io="" 		option=""/>
 	<data2	no="5"	code="0"	type="H"	sub_module=""	popup="Yes"		title="[SCH] DB VS 내부정보 CAN ID 불일치"								recovery=""		both_check_io="" 		option=""/>
 	

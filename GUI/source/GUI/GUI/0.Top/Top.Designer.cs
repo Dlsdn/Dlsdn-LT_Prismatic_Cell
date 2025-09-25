@@ -53,11 +53,6 @@ namespace GUI
             this.btn_door_lock_disable = new System.Windows.Forms.Button();
             this.lb_door_lock_disable = new System.Windows.Forms.Label();
             this.groupBox3 = new System.Windows.Forms.GroupBox();
-            this.lb_rc_side2 = new GUI.Remote_Label();
-            this.lb_rc_height = new GUI.Remote_Label();
-            this.lb_rc_top = new GUI.Remote_Label();
-            this.lb_rc_bottom = new GUI.Remote_Label();
-            this.lb_rc_side1 = new GUI.Remote_Label();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label2 = new System.Windows.Forms.Label();
             this.btn_lamp_height_on = new System.Windows.Forms.Button();
@@ -66,6 +61,10 @@ namespace GUI
             this.btn_lamp_on = new System.Windows.Forms.Button();
             this.btn_lamp_off = new System.Windows.Forms.Button();
             this.btn_door_lock_enable = new System.Windows.Forms.Button();
+            this.lb_rc_3d_scan = new GUI.Remote_Label();
+            this.lb_rc_open_ra = new GUI.Remote_Label();
+            this.lb_rc_telecentric = new GUI.Remote_Label();
+            this.lb_rc_open_rb = new GUI.Remote_Label();
             ((System.ComponentModel.ISupportInitialize)(this.pic_logo)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -321,7 +320,6 @@ namespace GUI
             this.btn_door_lock_disable.Tag = "Empty";
             this.btn_door_lock_disable.Text = "Off";
             this.btn_door_lock_disable.UseVisualStyleBackColor = true;
-            
             // 
             // lb_door_lock_disable
             // 
@@ -337,75 +335,19 @@ namespace GUI
             // groupBox3
             // 
             this.groupBox3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(60)))), ((int)(((byte)(60)))));
-            this.groupBox3.Controls.Add(this.lb_rc_side2);
-            this.groupBox3.Controls.Add(this.lb_rc_height);
-            this.groupBox3.Controls.Add(this.lb_rc_top);
-            this.groupBox3.Controls.Add(this.lb_rc_bottom);
-            this.groupBox3.Controls.Add(this.lb_rc_side1);
+            this.groupBox3.Controls.Add(this.lb_rc_3d_scan);
+            this.groupBox3.Controls.Add(this.lb_rc_open_ra);
+            this.groupBox3.Controls.Add(this.lb_rc_telecentric);
+            this.groupBox3.Controls.Add(this.lb_rc_open_rb);
             this.groupBox3.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.groupBox3.ForeColor = System.Drawing.Color.White;
-            this.groupBox3.Location = new System.Drawing.Point(1279, 4);
+            this.groupBox3.Location = new System.Drawing.Point(1270, 4);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(355, 71);
+            this.groupBox3.Size = new System.Drawing.Size(368, 71);
             this.groupBox3.TabIndex = 735;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "검사 PC 연결 정보";
             this.groupBox3.Enter += new System.EventHandler(this.groupBox3_Enter);
-            // 
-            // lb_rc_side2
-            // 
-            this.lb_rc_side2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lb_rc_side2.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.lb_rc_side2.Location = new System.Drawing.Point(214, 22);
-            this.lb_rc_side2.Name = "lb_rc_side2";
-            this.lb_rc_side2.Size = new System.Drawing.Size(64, 37);
-            this.lb_rc_side2.TabIndex = 4;
-            this.lb_rc_side2.Text = "SIDE2";
-            this.lb_rc_side2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lb_rc_height
-            // 
-            this.lb_rc_height.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lb_rc_height.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.lb_rc_height.Location = new System.Drawing.Point(282, 22);
-            this.lb_rc_height.Name = "lb_rc_height";
-            this.lb_rc_height.Size = new System.Drawing.Size(64, 37);
-            this.lb_rc_height.TabIndex = 3;
-            this.lb_rc_height.Text = "HEIGHT";
-            this.lb_rc_height.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lb_rc_top
-            // 
-            this.lb_rc_top.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lb_rc_top.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.lb_rc_top.Location = new System.Drawing.Point(10, 22);
-            this.lb_rc_top.Name = "lb_rc_top";
-            this.lb_rc_top.Size = new System.Drawing.Size(64, 37);
-            this.lb_rc_top.TabIndex = 2;
-            this.lb_rc_top.Text = "TOP";
-            this.lb_rc_top.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lb_rc_bottom
-            // 
-            this.lb_rc_bottom.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lb_rc_bottom.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.lb_rc_bottom.Location = new System.Drawing.Point(78, 22);
-            this.lb_rc_bottom.Name = "lb_rc_bottom";
-            this.lb_rc_bottom.Size = new System.Drawing.Size(64, 37);
-            this.lb_rc_bottom.TabIndex = 1;
-            this.lb_rc_bottom.Text = "BOTTOM";
-            this.lb_rc_bottom.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lb_rc_side1
-            // 
-            this.lb_rc_side1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lb_rc_side1.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.lb_rc_side1.Location = new System.Drawing.Point(146, 22);
-            this.lb_rc_side1.Name = "lb_rc_side1";
-            this.lb_rc_side1.Size = new System.Drawing.Size(64, 37);
-            this.lb_rc_side1.TabIndex = 0;
-            this.lb_rc_side1.Text = "SIDE1";
-            this.lb_rc_side1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // groupBox2
             // 
@@ -424,6 +366,7 @@ namespace GUI
             this.groupBox2.TabIndex = 736;
             this.groupBox2.TabStop = false;
             this.groupBox2.Text = "Lamp";
+            this.groupBox2.Visible = false;
             // 
             // label2
             // 
@@ -448,7 +391,6 @@ namespace GUI
             this.btn_lamp_height_on.Tag = "Empty";
             this.btn_lamp_height_on.Text = "On";
             this.btn_lamp_height_on.UseVisualStyleBackColor = true;
-            
             // 
             // btn_lamp_height_off
             // 
@@ -462,7 +404,6 @@ namespace GUI
             this.btn_lamp_height_off.Tag = "Empty";
             this.btn_lamp_height_off.Text = "Off";
             this.btn_lamp_height_off.UseVisualStyleBackColor = true;
-            
             // 
             // label1
             // 
@@ -515,7 +456,54 @@ namespace GUI
             this.btn_door_lock_enable.Tag = "Empty";
             this.btn_door_lock_enable.Text = "On";
             this.btn_door_lock_enable.UseVisualStyleBackColor = true;
-            
+            // 
+            // lb_rc_3d_scan
+            // 
+            this.lb_rc_3d_scan.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lb_rc_3d_scan.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.lb_rc_3d_scan.Location = new System.Drawing.Point(274, 22);
+            this.lb_rc_3d_scan.Name = "lb_rc_3d_scan";
+            this.lb_rc_3d_scan.Size = new System.Drawing.Size(85, 37);
+            this.lb_rc_3d_scan.TabIndex = 4;
+            this.lb_rc_3d_scan.Text = "3D_SCAN";
+            this.lb_rc_3d_scan.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lb_rc_3d_scan.Click += new System.EventHandler(this.lb_Remote_Click);
+            // 
+            // lb_rc_open_ra
+            // 
+            this.lb_rc_open_ra.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lb_rc_open_ra.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.lb_rc_open_ra.Location = new System.Drawing.Point(7, 22);
+            this.lb_rc_open_ra.Name = "lb_rc_open_ra";
+            this.lb_rc_open_ra.Size = new System.Drawing.Size(85, 37);
+            this.lb_rc_open_ra.TabIndex = 2;
+            this.lb_rc_open_ra.Text = "OPEN_RA";
+            this.lb_rc_open_ra.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lb_rc_open_ra.Click += new System.EventHandler(this.lb_Remote_Click);
+            // 
+            // lb_rc_telecentric
+            // 
+            this.lb_rc_telecentric.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lb_rc_telecentric.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.lb_rc_telecentric.Location = new System.Drawing.Point(96, 22);
+            this.lb_rc_telecentric.Name = "lb_rc_telecentric";
+            this.lb_rc_telecentric.Size = new System.Drawing.Size(85, 37);
+            this.lb_rc_telecentric.TabIndex = 1;
+            this.lb_rc_telecentric.Text = "TELECENTRIC";
+            this.lb_rc_telecentric.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lb_rc_telecentric.Click += new System.EventHandler(this.lb_Remote_Click);
+            // 
+            // lb_rc_open_rb
+            // 
+            this.lb_rc_open_rb.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lb_rc_open_rb.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.lb_rc_open_rb.Location = new System.Drawing.Point(185, 22);
+            this.lb_rc_open_rb.Name = "lb_rc_open_rb";
+            this.lb_rc_open_rb.Size = new System.Drawing.Size(85, 37);
+            this.lb_rc_open_rb.TabIndex = 0;
+            this.lb_rc_open_rb.Text = "OPEN_RB";
+            this.lb_rc_open_rb.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            this.lb_rc_open_rb.Click += new System.EventHandler(this.lb_Remote_Click);
             // 
             // Top
             // 
@@ -585,11 +573,10 @@ namespace GUI
         private System.Windows.Forms.Button btn_door_lock_disable;
         private System.Windows.Forms.Label lb_door_lock_disable;
         private System.Windows.Forms.GroupBox groupBox3;
-        private Remote_Label lb_rc_side2;
-        private Remote_Label lb_rc_height;
-        private Remote_Label lb_rc_top;
-        private Remote_Label lb_rc_bottom;
-        private Remote_Label lb_rc_side1;
+        private Remote_Label lb_rc_3d_scan;
+        private Remote_Label lb_rc_open_ra;
+        private Remote_Label lb_rc_telecentric;
+        private Remote_Label lb_rc_open_rb;
         private System.Windows.Forms.GroupBox groupBox2;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Button btn_lamp_on;

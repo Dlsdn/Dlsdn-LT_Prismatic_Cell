@@ -1,0 +1,56 @@
+﻿15:50:02.276	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64416]) Start
+15:50:02.277	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64418]) Start
+15:50:02.277	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64417]) Start
+15:50:02.280	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64419]) Start
+15:50:24.930	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 64416]) Start
+15:50:24.930	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 64419]) Start
+15:50:24.930	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 64417]) Start
+15:50:24.930	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 64418]) Start
+15:50:29.211	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64425]) Start
+15:50:29.213	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64426]) Start
+15:50:29.214	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64427]) Start
+15:50:29.220	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64428]) Start
+15:50:42.119	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:50:42.125	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:50:42.126	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+15:50:42.272	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+15:50:42.273	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "td_scan",
+  "judge": "OK"
+}
+15:50:42.273	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "telecentric",
+  "judge": "OK"
+}
+15:53:03.696	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64445]) Start
+15:53:03.697	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64446]) Start
+15:53:03.697	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64447]) Start
+15:53:03.699	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64448]) Start
+15:53:43.912	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64456]) Start
+15:53:43.914	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64457]) Start
+15:53:43.915	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64458]) Start
+15:53:43.918	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 64459]) Start

@@ -24,19 +24,22 @@ namespace SEQ
 			LOT_END,
 		}
 
-        private enum teInsStageAStep
+        private enum teSTAGEA_CONTROL
         {
-            Idle,
-            CheckCondition,
-            WaitingFor_LongDispA,
-            WaitingFor_LongDispA_Height,
-            WaitingFor_OpeningRadiusA,
-            WaitingFor_Telecentric,
-            WaitingFor_ShortDispA,
-            WaitingFor_ShortDispA_Height,
-            WaitingFor_OpeningRadiusB,
-            WaitingFor_LongDispB_Height,
-            WaitingFor_MoveUnloadPos,
+            START_INS_STAGEA = 10,
+            
+            START_MEASUREMENT_LONG_A = 11,
+            START_MEASUREMENT_LONG_A_HEIGHT,
+            START_INSPECTION_OPEN_RA,
+            START_INSPECTION_TELECENTRIC,
+            START_MEASUREMENT_SHORT,
+            START_MEASUREMENT_SHORT_HEIGHT,
+            START_INSPECTION_OPEN_RB,
+            START_MEASUREMENT_LONG_B_HEIGHT,
+
+            START_MOVE_UNLOAD_POS = 200,
+
+            END = 500,
         }
 
         private iIO m_io										= null;
@@ -47,12 +50,13 @@ namespace SEQ
 		private xUtility_Path m_xpath							= new xUtility_Path();
         private xUtility_Time m_xtime							= new xUtility_Time();
         private readonly object m_lock_property					= new object();
-		private readonly object m_lock_sch_sort			= new object();
-		
-		private teLOT_CONTROL m_telot_control					= teLOT_CONTROL.END;
-		private teLOT_CONTROL m_telot_control_old				= teLOT_CONTROL.END;
-        private teInsStageAStep m_eCurrentStep_INS_StageA       = teInsStageAStep.Idle;
+		private readonly object m_lock_sch_sort			        = new object();
+        private readonly object m_lock_stage_a                  = new object();
 
+        private teLOT_CONTROL m_telot_control					= teLOT_CONTROL.END;
+		private teLOT_CONTROL m_telot_control_old				= teLOT_CONTROL.END;
+
+        private teSTAGEA_CONTROL m_testagea_control             = teSTAGEA_CONTROL.END;
 
         private int m_nsleep_main = 10;
 
@@ -92,6 +96,24 @@ namespace SEQ
 			}
 		}
 
+        private teSTAGEA_CONTROL ptSTAGEA_CONTROL
+        {
+            get
+            {
+                lock (m_lock_stage_a)
+                {
+                    return m_testagea_control;
+                }
+            }
+            set
+            {
+                lock (m_lock_stage_a)
+                {
+                    m_testagea_control = value;
+                }
+            }
+        }
+
         public override int     _Object_Main(string strMode = "")
         {
             try
@@ -119,8 +141,8 @@ namespace SEQ
                 m_alarm = piFactory._Get_Handle_Alarm();
                 m_iv = piFactory._Get_Handle_Internal_Variable();
 
-                m_iv._Set(xCommon.tsIV.MAIN_TACT, xCommon.tsIV.SUB_TACT_INSPECTION_END_COUNT, "0");
-                m_iv._Set(xCommon.tsIV.MAIN_TACT, xCommon.tsIV.SUB_TACT_PICK_END_COUNT, "0");
+                //m_iv._Set(xCommon.tsIV.MAIN_TACT, xCommon.tsIV.SUB_TACT_INSPECTION_END_COUNT, "0");
+                //m_iv._Set(xCommon.tsIV.MAIN_TACT, xCommon.tsIV.SUB_TACT_PICK_END_COUNT, "0");
 
 
                 switch (m_io._Get(gi.me.dLOT_Control))
@@ -145,8 +167,9 @@ namespace SEQ
 
                 piThread._Register(01, 3000);   //LOT_Control
 
-                piThread._Register(11, 1000);   //Scheduler_Loader
-                
+                piThread._Register(11, 1000);   //Scheduler_INS_StageA
+
+                piThread._Register(21, 1000);   //Scheduler_INS_StageB
 
                 piThread._Register(99, 1000);   //Scheduler_Recipe
 
@@ -160,6 +183,7 @@ namespace SEQ
 
             return 1;
         }
+
         public override int		_Object_End()
 		{
 			try
@@ -202,8 +226,10 @@ namespace SEQ
 				{
 					case 01: LOT_Control();                     break;
 
-                    case 11: Scheduler_INS_StageA();                break;
-                    
+                    case 11: Scheduler_INS_StageA();            break;
+                    case 21: Scheduler_INS_StageB();            break;
+
+                    case 99: Scheduler_Recipe();                break;
                 }
             }
 			catch (Exception ex)
@@ -215,7 +241,6 @@ namespace SEQ
 
 			return 1;
 		}
-
 
         private void            LOT_Control()
         {
@@ -271,6 +296,7 @@ namespace SEQ
 
                                     #region Reset 진행 시 Alarm Area 초기화
                                     m_io._Set(gi.me.dMON_Alarm_Occur_INS_StageA,            gd.me.dMON_Alarm_Occur_INS_StageA.No);
+                                    m_io._Set(gi.me.dMON_Alarm_Occur_INS_StageB,            gd.me.dMON_Alarm_Occur_INS_StageB.No);
                                     #endregion
 
                                     #region Start시 Lamp Off 진행 
@@ -350,13 +376,10 @@ namespace SEQ
             }
         }
 
-        
-
-        
-
         private void            Scheduler_INS_StageA()
         {
-            string strStatus;
+            int ncheck_interlock;
+            string strstatus;
 
             while (true)
             {
@@ -370,131 +393,255 @@ namespace SEQ
                         continue;
                     }
 
-                    if (Check_Interlock() < 1 && m_eCurrentStep_INS_StageA == teInsStageAStep.Idle)
+                    ncheck_interlock = Check_Interlock();
+                    switch (ncheck_interlock)
                     {
-                        Thread.Sleep(1000);
-                        continue;
+                        case 0:
+                            if (ptSTAGEA_CONTROL == teSTAGEA_CONTROL.START_INS_STAGEA)
+                            {
+                                Thread.Sleep(1000);
+
+                                continue;
+                            }
+
+                            break;
+                        case -1:
+                            ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_INS_STAGEA;
+
+                            Thread.Sleep(1000);
+
+                            continue;
                     }
 
-                    strStatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
-                    if (strStatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                    strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                    if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
                     {
-                        m_log._Write("$$$ Scheduler_INS_StageA() Pause. Aborted from Manager.");
-                        m_eCurrentStep_INS_StageA = teInsStageAStep.Idle;
+                        m_log._Write("$$$ Scheduler_INS_StageA() Pause. Aborted from Manager.");                        
                         m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                         continue;
                     }
 
-                    switch (m_eCurrentStep_INS_StageA)
+                    switch(ptSTAGEA_CONTROL)
                     {
-                        case teInsStageAStep.Idle:
+                        case teSTAGEA_CONTROL.START_INS_STAGEA:
                             if (xCommon.Check_Status_Run(gi.me.dMNG_INS_StageA_Status) < 0 &&
-                                xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
-                            {
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.CheckCondition;
+                                xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) < 0 &&
+                                xCommon.Current_Position_Unknown(gi.me.sSCH_CAN_Info_INS_StageA) > 0) break;
+                           
+                            if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
+                            {                                                                
+                                if (m_io._Equal(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Load) > 0)
+                                {
+                                    m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA, gd.me.dSCH_Complete_Long_DisplacementA.No);
+                                    m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA_Height, gd.me.dSCH_Complete_Long_DisplacementA_Height.No);
+                                    m_io._Set(gi.me.dSCH_Complete_OpeningRadiusA, gd.me.dSCH_Complete_OpeningRadiusA.No);
+                                    m_io._Set(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.No);
+                                    m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.No);
+                                    m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.No);
+                                    m_io._Set(gi.me.dSCH_Complete_OpeningRadiusB, gd.me.dSCH_Complete_OpeningRadiusB.No);
+                                    m_io._Set(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.No);
+
+                                    Thread.Sleep(2000);
+                                    xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementA);
+                                    m_log._Write("$$$ Scheduler_INS_StageA() : MeasurementLongDisplacementA Start");
+
+                                    ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MEASUREMENT_LONG_A;
+                                }
+                                else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                                {
+                                    m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                    ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                    m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
+                                }                                                                                    
                             }
                             break;
-
-                        case teInsStageAStep.CheckCondition:
-                            m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA,           gd.me.dSCH_Complete_Long_DisplacementA.No);
-                            m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA_Height,    gd.me.dSCH_Complete_Long_DisplacementA_Height.No);
-                            m_io._Set(gi.me.dSCH_Complete_OpeningRadiusA,               gd.me.dSCH_Complete_OpeningRadiusA.No);
-                            m_io._Set(gi.me.dSCH_Complete_Telecentric,                  gd.me.dSCH_Complete_Telecentric.No);
-                            m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA,          gd.me.dSCH_Complete_Short_DisplacementA.No);
-                            m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA_Height,   gd.me.dSCH_Complete_Short_DisplacementA_Height.No);
-                            m_io._Set(gi.me.dSCH_Complete_OpeningRadiusB,               gd.me.dSCH_Complete_OpeningRadiusB.No);
-                            m_io._Set(gi.me.dSCH_Complete_Long_DisplacementB_Height,    gd.me.dSCH_Complete_Long_DisplacementB_Height.No);
-
-                            // 장변 변위 검사 시작
-                            xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementA);
-                            m_log._Write("$$$ Scheduler_INS_StageA() : Start MeasurementLongtDisplacementA");
-
-                            m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_LongDispA;
-                            break;
-
-                        case teInsStageAStep.WaitingFor_LongDispA:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementA, gd.me.dSCH_Complete_Long_DisplacementA.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_MEASUREMENT_LONG_A :
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementAHeight);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_LongDispA_Height;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start MeasurementLongtDisplacementAHeight");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : MeasurementLongDisplacementAHeight Start");
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MEASUREMENT_LONG_A_HEIGHT;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_LongDispA_Height:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementA_Height, gd.me.dSCH_Complete_Long_DisplacementA_Height.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_MEASUREMENT_LONG_A_HEIGHT:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.InspectionOpeningRadiusA);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_OpeningRadiusA;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start InspectionOpeningRadiusA");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : InspectionOpeningRadiusA Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_INSPECTION_OPEN_RA;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_OpeningRadiusA:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_OpeningRadiusA, gd.me.dSCH_Complete_OpeningRadiusA.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_INSPECTION_OPEN_RA:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.InspectionTelecentric);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_Telecentric;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start InspectionTelecentric");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : InspectionTelecentric Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_INSPECTION_TELECENTRIC;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_Telecentric:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_INSPECTION_TELECENTRIC:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementShortDisplacementA);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_ShortDispA;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start MeasurementShortDisplacement");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : MeasurementShortDisplacementA Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MEASUREMENT_SHORT;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_ShortDispA:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_MEASUREMENT_SHORT:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementShortDisplacementAHeight);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_ShortDispA_Height;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start MeasurementShortDisplacementHeight");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : MeasurementShortDisplacementAHeight Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MEASUREMENT_SHORT_HEIGHT;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_ShortDispA_Height:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_MEASUREMENT_SHORT_HEIGHT:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.InspectionOpeningRadiusB);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_OpeningRadiusB;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start InspectionOpeningRadiusB");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : InspectionOpeningRadiusB Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_INSPECTION_OPEN_RB;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_OpeningRadiusB:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_OpeningRadiusB, gd.me.dSCH_Complete_OpeningRadiusB.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_INSPECTION_OPEN_RB:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
                                 xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementBHeight);
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_LongDispB_Height;
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Start MeasurementLongtDisplacementBHeight");
+                                m_log._Write("$$$ Scheduler_INS_StageA() : MeasurementLongDisplacementBHeight Start");
 
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MEASUREMENT_LONG_B_HEIGHT;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_LongDispB_Height:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle && m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.Yes) > 0)
+                        case teSTAGEA_CONTROL.START_MEASUREMENT_LONG_B_HEIGHT:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
+                            {                               
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_MOVE_UNLOAD_POS;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
                             {
-                                xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MoveUnloadPos);
-                                m_log._Write("$$$ Scheduler_INS_StageA() : All inspections complete. Moving to Wait position.");
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.WaitingFor_MoveUnloadPos;
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
-
-                        case teInsStageAStep.WaitingFor_MoveUnloadPos:
-                            if (strStatus == gd.me.dMNG_INS_StageA_Status.Idle)
+                        case teSTAGEA_CONTROL.START_MOVE_UNLOAD_POS:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
                             {
-                                m_log._Write("$$$ Scheduler_INS_StageA() : Cycle Finished.");
-                                m_eCurrentStep_INS_StageA = teInsStageAStep.Idle; 
+                                if (m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementA, gd.me.dSCH_Complete_Long_DisplacementA.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementA_Height, gd.me.dSCH_Complete_Long_DisplacementA_Height.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_OpeningRadiusA, gd.me.dSCH_Complete_OpeningRadiusA.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_OpeningRadiusB, gd.me.dSCH_Complete_OpeningRadiusB.Yes) > 0 &&
+                                        m_io._Equal(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.Yes) > 0)
+                                {
+                                    if (m_io._Equal(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Unload) < 0)
+                                    {
+                                        xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status, gi.me.dMNG_INS_StageA_Mode, gd.me.dMNG_INS_StageA_Mode.MoveUnloadPos);
+                                        m_log._Write("$$$ Scheduler_INS_StageA() : MoveUnloadPos Start");
+                                        ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+                                    }
+                                }
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
+                            }
+                            break;
+                        case teSTAGEA_CONTROL.END:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageA_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageA_Status.Idle)
+                            {
+                                // TODO : 택타임
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.START_INS_STAGEA;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageA_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageA() Pause. Step[{0}], Abort[Scheduler_INS_StageA]", ptSTAGEA_CONTROL);
+
+                                ptSTAGEA_CONTROL = teSTAGEA_CONTROL.END;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
                             }
                             break;
                     }
@@ -502,12 +649,133 @@ namespace SEQ
                 catch (Exception ex)
                 {
                     xUtility_Ex_Log._Write(m_log, ex, "$$$ Scheduler_INS_StageA() Fail");
-                    m_eCurrentStep_INS_StageA = teInsStageAStep.Idle; 
                     Thread.Sleep(1000);
                 }
             }
         }
 
+
+        private void            Scheduler_INS_StageB()
+        {
+            int nstep = 0, ncheck_interlock;
+            string strstatus, strcurrent_position;
+
+            while (true)
+            {
+                Thread.Sleep(ptSLEEP_SCH);
+
+                try
+                {
+                    if (xCommon.ptSYSTEM_OPERATION_MODE == xCommon.teOPERATION_MODE.MANUAL)
+                    {
+                        Thread.Sleep(1000);
+                        continue;
+                    }
+
+                    ncheck_interlock = Check_Interlock();
+                    switch (ncheck_interlock)
+                    {
+                        case 0:
+                            if (nstep == 0)
+                            {
+                                Thread.Sleep(1000);
+
+                                continue;
+                            }
+
+                            break;
+                        case -1:
+                            nstep = 0;
+
+                            Thread.Sleep(1000);
+
+                            continue;
+                    }
+
+                    strstatus = m_io._Get(gi.me.dMNG_INS_StageB_Status);
+                    if (strstatus == gd.me.dMNG_INS_StageB_Status.Aborted)
+                    {
+                        m_log._Write("$$$ Scheduler_INS_StageB() Pause. Aborted from Manager.");
+                        m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
+                        continue;
+                    }
+
+                    switch (nstep)
+                    {
+                        case 0:
+                            if (xCommon.Check_Status_Run(gi.me.dMNG_INS_StageB_Status) < 0 &&
+                                xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageB) < 0 &&
+                                xCommon.Current_Position_Unknown(gi.me.sSCH_CAN_Info_INS_StageB) > 0) break;
+
+                            strcurrent_position = m_io._Get(gi.me.dMNG_INS_StageB_Current_Position);
+
+                            if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageB) > 0)
+                            {
+                                if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off) > 0)
+                                {       
+                                    if (strcurrent_position == gd.me.dMNG_INS_StageB_Current_Position.Load)
+                                    {
+                                        m_io._Set(gi.me.dSCH_Complete_3D_Scan, gd.me.dSCH_Complete_3D_Scan.No);
+                                      
+                                        xCommon.SEQ_Run(gi.me.dMNG_INS_StageB_Status, gi.me.dMNG_INS_StageB_Mode, gd.me.dMNG_INS_StageB_Mode.Inspection3DScan);
+                                        m_log._Write("$$$ Scheduler_INS_StageB() : Inspection3DScan Start");
+                                        nstep = 100;
+                                    }
+                                    else if (m_io._Equal(gi.me.dSCH_Complete_3D_Scan, gd.me.dSCH_Complete_3D_Scan.Yes) > 0)
+                                    {
+                                        if (strcurrent_position != gd.me.dMNG_INS_StageB_Current_Position.Unload)
+                                        {
+                                            xCommon.SEQ_Run(gi.me.dMNG_INS_StageB_Status, gi.me.dMNG_INS_StageB_Mode, gd.me.dMNG_INS_StageB_Mode.MoveUnloadPos);
+                                            m_log._Write("$$$ Scheduler_INS_StageB() : MoveUnloadPos Start-1");
+                                            nstep = 200;
+                                        }
+                                    }
+                                }
+                            }
+                            break;
+                        case 100:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageB_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageB_Status.Idle)
+                            {
+                                nstep = 0;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageB_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageB() Pause. Step[{0}], Abort[Scheduler_INS_StageB]", nstep);
+
+                                nstep = 0;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
+                            }
+                            break;
+
+                        case 200:
+                            strstatus = m_io._Get(gi.me.dMNG_INS_StageB_Status);
+                            if (strstatus == gd.me.dMNG_INS_StageB_Status.Idle)
+                            {
+                                // TODO : 싸이클 넣기 STAGEA도 각각 다 넣어야 함
+                                // UPDATE CAN INFO JUDGE 
+                                nstep = 0;
+                            }
+                            else if (strstatus == gd.me.dMNG_INS_StageB_Status.Aborted)
+                            {
+                                m_log._Write("$$$ Scheduler_INS_StageB() Pause. Step[{0}], Abort[Scheduler_INS_StageB]", nstep);
+
+                                nstep = 0;
+
+                                m_io._Set(gi.me.dLOT_Control, gd.me.dLOT_Control.Pause);
+                            }
+                            break;
+
+                    }
+                }
+                catch (Exception ex)
+                {
+                    xUtility_Ex_Log._Write(m_log, ex, "$$$ Scheduler_INS_StageB() Fail");
+                    Thread.Sleep(1000);
+                }
+            }
+        }
 
 
         private int             Check_Interlock(bool bLot_Control_IO_Check = false)
@@ -567,10 +835,10 @@ namespace SEQ
                         case 10:
                             if (xCommon.ptSYSTEM_OPERATION_MODE != xCommon.teOPERATION_MODE.MANUAL)
                             {
-                                if (xCommon.m_tsrecipe.bskip_opening_radiusa != true) unseq_no_opening_radiusa = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, strbcruse);
-                                if (xCommon.m_tsrecipe.bskip_opening_radiusb != true) unseq_no_opening_radiusb = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, strbcruse);
-                                if (xCommon.m_tsrecipe.bskip_telecentric     != true) unseq_no_telecentric     = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC,    strbcruse);
-                                if (xCommon.m_tsrecipe.bskip_3d_line_scan    != true) unseq_no_3d_line_scan    = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN, strbcruse);
+                                if (xCommon.m_tsrecipe.bskip_opening_radiusa != true) unseq_no_opening_radiusa = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, strbcruse);
+                                if (xCommon.m_tsrecipe.bskip_opening_radiusb != true) unseq_no_opening_radiusb = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, strbcruse);
+                                if (xCommon.m_tsrecipe.bskip_telecentric     != true) unseq_no_telecentric     = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1,    strbcruse);
+                                if (xCommon.m_tsrecipe.bskip_3d_line_scan    != true) unseq_no_3d_line_scan    = xInspection.Send_Recipe(xCommon.m_tsrecipe.strname, xInspection_Data.teINSPECTION_MODULE.TD_SCAN1, strbcruse);
                             }
 
                             m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_SCH_Inspection_Recipe_Ack_Timeout) * 1000);
@@ -579,10 +847,10 @@ namespace SEQ
 
                             break;
                         case 20:
-                            if (unseq_no_opening_radiusa == 0   || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, unseq_no_opening_radiusa) > 0 &&
-                                unseq_no_opening_radiusb == 0   || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, unseq_no_opening_radiusb) > 0 &&
-                                unseq_no_telecentric == 0       || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC,     unseq_no_telecentric) > 0 &&
-                                unseq_no_3d_line_scan == 0      || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN,    unseq_no_3d_line_scan) > 0)
+                            if (unseq_no_opening_radiusa == 0   || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, unseq_no_opening_radiusa) > 0 &&
+                                unseq_no_opening_radiusb == 0   || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, unseq_no_opening_radiusb) > 0 &&
+                                unseq_no_telecentric == 0       || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1,     unseq_no_telecentric) > 0 &&
+                                unseq_no_3d_line_scan == 0      || xInspection.Check_Receip_Ack_Complete(xInspection_Data.teINSPECTION_MODULE.TD_SCAN1,    unseq_no_3d_line_scan) > 0)
                             {
                                 nstep += xDefine.tsSEQ_STEP.OK;
                             }

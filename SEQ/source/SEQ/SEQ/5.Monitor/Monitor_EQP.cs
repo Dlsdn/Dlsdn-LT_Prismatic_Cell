@@ -276,17 +276,17 @@ namespace SEQ
 
                     #region HLG2 Sensor Status
 
-                    Check_Alarm(gi.me.dDisplacement_Communication, gd.me.dDisplacement_Communication.Offline,
-                                xDefine.teALARM_NO.MON_HLG2_SENSOR_OFFLINE, tsRECOVERY.MODULE_ALL);
+                    Check_Alarm(gi.me.dmeasurement_Communication_long_a, gd.me.dmeasurement_Communication_long_a.Offline,
+                                xDefine.teALARM_NO.MON_LONGA_SENSOR_OFFLINE, tsRECOVERY.MODULE_ALL);
+
+                    Check_Alarm(gi.me.dmeasurement_Communication_long_b, gd.me.dmeasurement_Communication_long_b.Offline,
+                                xDefine.teALARM_NO.MON_LONGB_SENSOR_OFFLINE, tsRECOVERY.MODULE_ALL);
                     
-                    if (m_io._Equal(gi.me.dDisplacement_Alarm, gd.me.dDisplacement_Alarm.On) > 0)
-                    {
-                        if (m_alarm._Is_Alarm((int)xDefine.teALARM_NO.MON_HLG2_SENSOR_ALARM) < 0)
-                        {                            
-                            m_alarm._Set_Post((int)xDefine.teALARM_NO.MON_HLG2_SENSOR_ALARM, "HLG2 변위 센서에서 자체 알람이 발생.");
-                            Call_Recovery(tsRECOVERY.MODULE_ALL);
-                        }
-                    }
+                    Check_Alarm(gi.me.dmeasurement_Communication_short_a, gd.me.dmeasurement_Communication_short_a.Offline,
+                                xDefine.teALARM_NO.MON_SHORTA_SENSOR_OFFLINE, tsRECOVERY.MODULE_ALL);
+                    
+                    Check_Alarm(gi.me.dmeasurement_Communication_short_b, gd.me.dmeasurement_Communication_short_b.Offline,
+                                xDefine.teALARM_NO.MON_SHORTB_SENSOR_OFFLINE, tsRECOVERY.MODULE_ALL);
                     #endregion
 
 
@@ -328,7 +328,7 @@ namespace SEQ
                     {
                         if (m_alarm._Is_Alarm((int)xDefine.teALARM_NO.MON_MC_OFF_STATUS) < 0)
                         {
-                            if (Check_Alarm(string.Format(gi.me.diIO_MC_On_X, nindex), gd.me.diIO_MC_On_X.Off, xDefine.teALARM_NO.MON_MC_OFF_STATUS, tsRECOVERY.MODULE_ALL) > 0) bdoor_emo_popup_show = true;
+                            if (Check_Alarm(string.Format(gi.me.diIO_MC_On_1, nindex), gd.me.diIO_MC_On_1.Off, xDefine.teALARM_NO.MON_MC_OFF_STATUS, tsRECOVERY.MODULE_ALL) > 0) bdoor_emo_popup_show = true;
                         }
 
                     }
@@ -820,7 +820,7 @@ namespace SEQ
         }
 
         #region vision interface
-        private void Thread_Vision_Interface_Test()
+        private void        Thread_Vision_Interface_Test()
         {
             string strcmd;
 
@@ -838,12 +838,12 @@ namespace SEQ
                         Make_Vision_Interface_Test_Data();
                     }
 
-                    List<string> ltcan_info = new List<string>();
+                    string strcan_info = "";
 
                     switch (m_io._Get(gi.me.dOEM_Vision_Interface_Make_Pos))
                     {
-                        case gd.me.dOEM_Vision_Interface_Make_Pos.INS_StageA: ltcan_info = m_io._Get_List(gi.me.sSCH_CAN_Info_INS_StageA); break;
-                        case gd.me.dOEM_Vision_Interface_Make_Pos.INS_StageB: ltcan_info = m_io._Get_List(gi.me.sSCH_CAN_Info_INS_StageB); break;
+                        case gd.me.dOEM_Vision_Interface_Make_Pos.INS_StageA: strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA); break;
+                        case gd.me.dOEM_Vision_Interface_Make_Pos.INS_StageB: strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageB); break;
                     }
 
                     #region Openr_a
@@ -854,9 +854,9 @@ namespace SEQ
 
                         switch (strcmd)
                         {
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA); break;
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, "No"); break;
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, ltcan_info[0], 1, xInspection_Data.Data_Get_ID(ltcan_info[0]));                                
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1); break;
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, "No"); break;
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, strcan_info, 1, xInspection_Data.Data_Get_ID(strcan_info));                                
                                 break;
                         }
                     }
@@ -870,9 +870,9 @@ namespace SEQ
 
                         switch (strcmd)
                         {
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusB.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB); break;
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusB.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, "No"); break;
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, ltcan_info[0], 1, xInspection_Data.Data_Get_ID(ltcan_info[0]));
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusB.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1); break;
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusB.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, "No"); break;
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, strcan_info, 1, xInspection_Data.Data_Get_ID(strcan_info));
                                 break;
                         }
                     }
@@ -886,9 +886,9 @@ namespace SEQ
 
                         switch (strcmd)
                         {
-                            case gd.me.dOEM_Vision_Interface_Telecentric.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC); break;
-                            case gd.me.dOEM_Vision_Interface_Telecentric.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, "No"); break;
-                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:  xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, ltcan_info[0], 1, xInspection_Data.Data_Get_ID(ltcan_info[0]));                               
+                            case gd.me.dOEM_Vision_Interface_Telecentric.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1); break;
+                            case gd.me.dOEM_Vision_Interface_Telecentric.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, "No"); break;
+                            case gd.me.dOEM_Vision_Interface_Opening_RadiusA.Grab:  xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, strcan_info, 1, xInspection_Data.Data_Get_ID(strcan_info));                               
                                 break;
                         }
                     }
@@ -902,9 +902,9 @@ namespace SEQ
 
                         switch (strcmd)
                         {
-                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN); break;
-                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN, "No"); break;
-                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN, ltcan_info[0], 1, xInspection_Data.Data_Get_ID(ltcan_info[0]));
+                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.HeartBeat: xInspection.Send_HeartBeat(xInspection_Data.teINSPECTION_MODULE.TD_SCAN1); break;
+                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.Recipe:    xInspection.Send_Recipe(m_io._Get(gi.me.sOEM_Vision_Interface_Recipe), xInspection_Data.teINSPECTION_MODULE.TD_SCAN1, "No"); break;
+                            case gd.me.dOEM_Vision_Interface_3D_Line_Scan.Grab:      xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TD_SCAN1, strcan_info, 1, xInspection_Data.Data_Get_ID(strcan_info));
 
                                 break;
                         }

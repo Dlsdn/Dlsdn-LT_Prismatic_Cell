@@ -74,6 +74,9 @@
       <HintPath>..\..\..\SystemDLL\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="NModbus4, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\NModbus4.2.1.0\lib\net40\NModbus4.dll</HintPath>
+    </Reference>
     <Reference Include="SourceLibrary">
       <HintPath>..\..\..\SystemDLL\SourceLibrary.dll</HintPath>
       <Private>False</Private>
@@ -102,12 +105,6 @@
     <Compile Include="1.Main\Operation_DB_Sync.designer.cs">
       <DependentUpon>Operation_DB_Sync.cs</DependentUpon>
     </Compile>
-    <Compile Include="1.Main\Operation_Image_Monitor.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="1.Main\Operation_Image_Monitor.Designer.cs">
-      <DependentUpon>Operation_Image_Monitor.cs</DependentUpon>
-    </Compile>
     <Compile Include="1.Main\Operation_Main.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -119,18 +116,6 @@
     </Compile>
     <Compile Include="1.Main\Popup\Popup_DB_Syne_1x1.designer.cs">
       <DependentUpon>Popup_DB_Syne_1x1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x1.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x1.designer.cs">
-      <DependentUpon>Popup_DB_Syne_4x1.cs</DependentUpon>
-    </Compile>
-    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x2.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="1.Main\Popup\Popup_DB_Syne_4x2.designer.cs">
-      <DependentUpon>Popup_DB_Syne_4x2.cs</DependentUpon>
     </Compile>
     <Compile Include="1.Main\Popup\Popup_Door.cs">
       <SubType>Form</SubType>
@@ -233,16 +218,16 @@
     <Compile Include="5.Common\xDB.cs" />
     <Compile Include="5.Common\xDefine.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
     <Compile Include="0.Top\Top.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="0.Top\Top.Designer.cs">
       <DependentUpon>Top.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
   </ItemGroup>
   <ItemGroup>
@@ -252,20 +237,11 @@
     <EmbeddedResource Include="1.Main\Operation_DB_Sync.resx">
       <DependentUpon>Operation_DB_Sync.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="1.Main\Operation_Image_Monitor.resx">
-      <DependentUpon>Operation_Image_Monitor.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="1.Main\Operation_Main.resx">
       <DependentUpon>Operation_Main.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_1x1.resx">
       <DependentUpon>Popup_DB_Syne_1x1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_4x1.resx">
-      <DependentUpon>Popup_DB_Syne_4x1.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="1.Main\Popup\Popup_DB_Syne_4x2.resx">
-      <DependentUpon>Popup_DB_Syne_4x2.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="1.Main\Popup\Popup_Door.resx">
       <DependentUpon>Popup_Door.cs</DependentUpon>
@@ -314,8 +290,8 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
     <EmbeddedResource Include="0.Top\Top.resx">
       <DependentUpon>Top.cs</DependentUpon>
@@ -323,6 +299,7 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
+    <None Include="packages.config" />
     <None Include="Resources\home.png" />
   </ItemGroup>
   <ItemGroup>
@@ -422,6 +399,9 @@
     <None Include="Resources\enscape.png" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\TEST1.bmp" />
+    <Content Include="Resources\TEST1.png" />
+    <Content Include="Resources\TEST2.png" />
     <None Include="Resources\door.png" />
     <None Include="Resources\door1.png" />
     <None Include="Resources\door2.png" />

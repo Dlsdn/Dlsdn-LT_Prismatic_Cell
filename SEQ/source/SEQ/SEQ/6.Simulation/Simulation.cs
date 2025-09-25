@@ -146,7 +146,6 @@ namespace SEQ
 			{
 				m_io._Set(gi.me.diIO_Main_Air_Check, gd.me.diIO_Main_Air_Check.On);
 				m_io._Set(gi.me.diIO_MC_On_1, gd.me.diIO_MC_On_1.On);
-				m_io._Set(gi.me.diIO_MC_On_2, gd.me.diIO_MC_On_2.On);
 				m_io._Set(gi.me.diIO_Servo_Motor_EMG_NotDetect, gd.me.diIO_Servo_Motor_EMG_NotDetect.On);
 
 				
@@ -339,21 +338,37 @@ namespace SEQ
 			m_io._Set(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.Off);
 			m_io._Set(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.On);
 
-			string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
+			m_io._Set(gi.me.diIO_INS_StageA_Vacuum_1, gd.me.diIO_INS_StageA_Vacuum_1.Off);
+			m_io._Set(gi.me.diIO_INS_StageA_Vacuum_2, gd.me.diIO_INS_StageA_Vacuum_2.Off);
+			m_io._Set(gi.me.diIO_INS_StageB_Vacuum_1, gd.me.diIO_INS_StageB_Vacuum_1.Off);
+			m_io._Set(gi.me.diIO_INS_StageB_Vacuum_2, gd.me.diIO_INS_StageB_Vacuum_2.Off);
 
-			if (strcan_info != "0") m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On);
-                else m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off	);
+			string strlonga_value = "110", strlongb_value = "180", strshorta_value = "130", strshortb_value = "150";
 
-
+			m_io._Set(gi.me.aiMeasurement_Long_a_Value, strlonga_value);
+			m_io._Set(gi.me.aiMeasurement_Long_b_Value, strlongb_value);
+			m_io._Set(gi.me.aiMeasurement_Short_a_Value, strshorta_value);
+			m_io._Set(gi.me.aiMeasurement_Short_b_Value, strshortb_value);
 
 			while (true)
 			{
 				Thread.Sleep(100);
 
-				strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
-
 				try
 				{
+					if(m_io._Equal(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Loading) > 0)
+                    {
+						m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On);
+					}
+					else
+                    {
+						if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
+						{
+							m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On);
+						}
+						else m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off);
+					}
+
 					switch (m_io._Get(gi.me.doIO_INS_StageA_Align_FWD) + m_io._Get(gi.me.doIO_INS_StageA_Align_BWD))
 					{
 						case gd.me.doIO_INS_StageA_Align_FWD.On + gd.me.doIO_INS_StageA_Align_BWD.Off:
@@ -374,7 +389,24 @@ namespace SEQ
 							break;
 					}
 
-		
+					switch (m_io._Get(gi.me.doIO_INS_StageA_Vacuum_1) + m_io._Get(gi.me.doIO_INS_StageA_Vacuum_2))
+					{
+						case gd.me.doIO_INS_StageA_Vacuum_1.On + gd.me.doIO_INS_StageA_Vacuum_2.On:
+							m_io._Set(gi.me.diIO_INS_StageA_Vacuum_1, gd.me.diIO_INS_StageA_Vacuum_1.On);
+							m_io._Set(gi.me.diIO_INS_StageA_Vacuum_2, gd.me.diIO_INS_StageA_Vacuum_2.On);
+
+							break;
+						case gd.me.doIO_INS_StageA_Vacuum_1.Off + gd.me.doIO_INS_StageA_Vacuum_2.Off:
+
+							m_io._Set(gi.me.diIO_INS_StageA_Vacuum_1, gd.me.diIO_INS_StageA_Vacuum_1.Off);
+							m_io._Set(gi.me.diIO_INS_StageA_Vacuum_2, gd.me.diIO_INS_StageA_Vacuum_2.Off);
+
+							break;
+					}
+
+				
+
+
 				}
 				catch (Exception ex)
 				{
@@ -389,16 +421,7 @@ namespace SEQ
 		{
 			m_io._Set(gi.me.dMNG_INS_StageB_Current_Position, gd.me.dMNG_INS_StageB_Current_Position.Wait);
 
-			m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_1, gd.me.diIO_INS_StageB_Align_FWD_1.Off);
-			m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_1, gd.me.diIO_INS_StageB_Align_BWD_1.On);
-			m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_2, gd.me.diIO_INS_StageB_Align_FWD_2.Off);
-			m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_2, gd.me.diIO_INS_StageB_Align_BWD_2.On);
-
 			string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageB);
-
-			if (strcan_info != "0") m_io._Set(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageB_Mat_Detect.On);
-			else m_io._Set(gi.me.diIO_INS_StageB_Mat_Detect, gd.me.diIO_INS_StageB_Mat_Detect.Off);
-
 
 
 			while (true)
@@ -409,26 +432,20 @@ namespace SEQ
 
 				try
 				{
-					switch (m_io._Get(gi.me.doIO_INS_StageB_Align_FWD) + m_io._Get(gi.me.doIO_INS_StageB_Align_BWD))
+					switch (m_io._Get(gi.me.doIO_INS_StageB_Vacuum_1) + m_io._Get(gi.me.doIO_INS_StageB_Vacuum_2))
 					{
-						case gd.me.doIO_INS_StageB_Align_FWD.On + gd.me.doIO_INS_StageB_Align_BWD.Off:
-
-							m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_1, gd.me.diIO_INS_StageB_Align_FWD_1.On);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_1, gd.me.diIO_INS_StageB_Align_BWD_1.Off);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_2, gd.me.diIO_INS_StageB_Align_FWD_2.On);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_2, gd.me.diIO_INS_StageB_Align_BWD_2.Off);
+						case gd.me.doIO_INS_StageB_Vacuum_1.On + gd.me.doIO_INS_StageB_Vacuum_2.On:
+							m_io._Set(gi.me.diIO_INS_StageB_Vacuum_1, gd.me.diIO_INS_StageB_Vacuum_1.On);
+							m_io._Set(gi.me.diIO_INS_StageB_Vacuum_2, gd.me.diIO_INS_StageB_Vacuum_2.On);
 
 							break;
-						case gd.me.doIO_INS_StageB_Align_FWD.Off + gd.me.doIO_INS_StageB_Align_BWD.On:
+						case gd.me.doIO_INS_StageB_Vacuum_1.Off + gd.me.doIO_INS_StageB_Vacuum_2.Off:
 
-							m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_1, gd.me.diIO_INS_StageB_Align_FWD_1.Off);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_1, gd.me.diIO_INS_StageB_Align_BWD_1.On);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_FWD_2, gd.me.diIO_INS_StageB_Align_FWD_2.Off);
-							m_io._Set(gi.me.diIO_INS_StageB_Align_BWD_2, gd.me.diIO_INS_StageB_Align_BWD_2.On);
+							m_io._Set(gi.me.diIO_INS_StageB_Vacuum_1, gd.me.diIO_INS_StageB_Vacuum_1.Off);
+							m_io._Set(gi.me.diIO_INS_StageB_Vacuum_2, gd.me.diIO_INS_StageB_Vacuum_2.Off);
 
 							break;
 					}
-
 
 				}
 				catch (Exception ex)

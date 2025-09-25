@@ -131,13 +131,14 @@ namespace GUI
 
 			return -1;
 		}
-		public static void Update_CAN_Info(EF.Controls.Grid pGrid, string strIO)
+		public static void		Update_CAN_Info(EF.Controls.Grid pGrid, string strIO)
 		{
 			try
 			{
+				string strcan_info = m_io._Get(gm.SEQ, strIO);
 				pGrid._grid_redraw(false);
-
-				if (string.IsNullOrWhiteSpace(strIO) != true && strIO != "0")
+				
+				if (string.IsNullOrWhiteSpace(strcan_info) != true && int.Parse(strcan_info) > 0)
 				{
 					pGrid._set_cell_color_back(0, 0, xDefine.cCOLOR_DB_CAN_ID_EXIST);
 				}

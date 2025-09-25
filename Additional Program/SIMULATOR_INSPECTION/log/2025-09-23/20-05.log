@@ -1,0 +1,277 @@
+﻿20:53:13.798	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58813]) Start
+20:53:13.799	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58815]) Start
+20:53:13.799	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58814]) Start
+20:53:13.800	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58816]) Start
+20:53:25.287	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58852]) Start
+20:53:25.289	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58853]) Start
+20:53:25.290	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58854]) Start
+20:53:25.291	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58855]) Start
+20:53:51.819	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:53:51.825	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+20:53:51.825	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:53:51.826	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:53:51.826	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:53:51.826	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+20:53:51.827	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+20:53:51.828	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+20:54:00.887	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 5,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250923",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250923205344",
+  "type": "opening_radiusa1",
+  "unique_id": [
+    "20250923205344_052"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    52
+  ],
+  "section": 0
+}
+20:54:00.915	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 5,
+  "type": "opening_radiusa1"
+}
+20:54:00.943	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "judge": "OK"
+}
+20:54:00.961	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "unit_pos": 1,
+  "unit_no": 52,
+  "judge": "opening_radiusa1",
+  "lot_id": "TB_20250923",
+  "tray_id": "TRAY_20250923205344",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 52,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250923205344_052",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+20:54:01.050	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 6,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250923",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250923205344",
+  "type": "telecentric1",
+  "unique_id": [
+    "20250923205344_052"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    52
+  ],
+  "section": 0
+}
+20:54:01.067	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 6,
+  "type": "telecentric1"
+}
+20:54:01.084	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "judge": "OK"
+}
+20:54:01.099	TELECENTRIC1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "unit_pos": 1,
+  "unit_no": 52,
+  "judge": "telecentric1",
+  "lot_id": "TB_20250923",
+  "tray_id": "TRAY_20250923205344",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 52,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250923205344_052",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+20:54:07.593	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 7,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250923",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250923205344",
+  "type": "opening_radiusb1",
+  "unique_id": [
+    "20250923205344_052"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    52
+  ],
+  "section": 0
+}
+20:54:07.611	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 7,
+  "type": "opening_radiusb1"
+}
+20:54:07.626	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "judge": "OK"
+}
+20:54:07.678	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "unit_pos": 1,
+  "unit_no": 52,
+  "judge": "opening_radiusb1",
+  "lot_id": "TB_20250923",
+  "tray_id": "TRAY_20250923205344",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 52,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250923205344_052",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+20:57:22.673	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58852]) Start
+20:57:22.674	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58853]) Start
+20:57:22.674	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58854]) Start
+20:57:22.674	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58855]) Start
+20:57:27.417	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58879]) Start
+20:57:27.418	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58880]) Start
+20:57:27.424	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58882]) Start
+20:57:27.425	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58881]) Start
+20:57:37.600	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:57:37.607	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:57:37.607	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:57:37.608	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:57:37.612	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+20:57:37.612	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+20:57:37.613	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+20:57:37.614	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}

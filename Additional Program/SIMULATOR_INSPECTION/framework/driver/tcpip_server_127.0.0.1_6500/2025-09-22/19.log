@@ -1,0 +1,30 @@
+﻿19:01:39.520	xTCPIP_Server._Bind(127.0.0.1, 6500) Start
+19:01:39.520	xTCPIP_Server._Bind(127.0.0.1, 6500) End
+19:01:39.520	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+19:01:39.520	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+19:01:41.089	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49971]) Start
+19:01:41.089	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49971]) End
+19:07:40.602	xTCPIP_Server._Bind(127.0.0.1, 6500) Start
+19:07:40.603	xTCPIP_Server._Bind(127.0.0.1, 6500) End
+19:07:40.603	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+19:07:40.603	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+19:07:42.159	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50115]) Start
+19:07:42.160	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50115]) End
+19:15:53.925	xTCPIP_Server._Client_Disconnection() Start
+19:15:53.925	_Client_Disconnection Info(IP : 127.0.0.1, Port : 50115)
+19:15:53.928	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 50115) End
+19:15:53.939	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+19:15:57.559	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50161]) Start
+19:15:57.559	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50161]) End
+19:30:41.562	xTCPIP_Server._Client_Disconnection() Start
+19:30:41.562	_Client_Disconnection Info(IP : 127.0.0.1, Port : 50161)
+19:30:41.563	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 50161) End
+19:30:41.563	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+19:30:44.760	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50271]) Start
+19:30:44.761	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 50271]) End

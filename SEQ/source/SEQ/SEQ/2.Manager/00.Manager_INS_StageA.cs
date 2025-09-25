@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using System.Threading;
 using EF.Factory;
 using EF.Utility;
@@ -103,13 +104,13 @@ namespace SEQ
 				switch (strMode)
 				{
 					case gd.me.dMNG_INS_StageA_Mode.MoveWait:								nresult = Manager_MoveWait(strMode);							break;
-					case gd.me.dMNG_INS_StageA_Mode.ManualInit:								nresult = Manager_ManualInit(strMode);							break;
+					case gd.me.dMNG_INS_StageA_Mode.ManualLoad:								nresult = Manager_ManualLoad(strMode);							break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveLongDisplacementA:					nresult = Manager_MoveLongDisplacementA(strMode);				break;
 					case gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementA:			nresult = Manager_MeasurementLongDisplacementA(strMode);		break;
-					case gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementAHeight:	nresult = Manager_MeasurementLongDisplacementA_Height(strMode);	break;
+					case gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementAHeight:		nresult = Manager_MeasurementLongDisplacementA_Height(strMode);	break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveShortDisplacementA:					nresult = Manager_MoveShortDisplacementA(strMode);				break;
 					case gd.me.dMNG_INS_StageA_Mode.MeasurementShortDisplacementA:			nresult = Manager_MeasurementShortDisplacementA(strMode);		break;
-					case gd.me.dMNG_INS_StageA_Mode.MeasurementShortDisplacementAHeight:		nresult = Manager_MeasurementShortDisplacement_Height(strMode); break;						
+					case gd.me.dMNG_INS_StageA_Mode.MeasurementShortDisplacementAHeight:	nresult = Manager_MeasurementShortDisplacement_Height(strMode); break;						
 					case gd.me.dMNG_INS_StageA_Mode.MoveOpeningRadiusA:						nresult = Manager_Move_OpeningRadiusA(strMode);					break;
 					case gd.me.dMNG_INS_StageA_Mode.InspectionOpeningRadiusA:				nresult = Manager_Inspection_OpeningRadiusA(strMode);			break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveOpeningRadiusB:						nresult = Manager_Move_OpeningRadiusB(strMode);					break;
@@ -117,7 +118,7 @@ namespace SEQ
 					case gd.me.dMNG_INS_StageA_Mode.MoveTelecentric:						nresult = Manager_Move_Telecentric(strMode);					break;
 					case gd.me.dMNG_INS_StageA_Mode.InspectionTelecentric:					nresult = Manager_Inspection_Telecentric(strMode);				break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveLongDisplacementB:					nresult = Manager_MoveLongDisplacementB(strMode);				break;
-					case gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementBHeight:	nresult = Manager_MeasurementLongDisplacementB_Height(strMode); break;
+					case gd.me.dMNG_INS_StageA_Mode.MeasurementLongDisplacementBHeight:		nresult = Manager_MeasurementLongDisplacementB_Height(strMode); break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveUnloadPos:							nresult = Manager_Move_UnloadPos(strMode); break;
 				}
 
@@ -137,15 +138,15 @@ namespace SEQ
 			return 1;
 		}
 
-
-		private int			Manager_ManualInit(string strMode) 
+		private int			Manager_ManualLoad(string strMode) 
 		{
 			// 수동으로 자재 얹고 DB 생성
+			string strstatusz, strstatusx;
 			int nstep = 0;
 			int ndelay_time = 0;
 			try
 			{
-				m_log._Write("Manager_INS_StageA.Manager_ManualInit() Start");
+				m_log._Write("Manager_INS_StageA.Manager_ManualLoad() Start");
 
 				if (Check_Condition(strMode) < 0) return -1;				
 
@@ -162,23 +163,75 @@ namespace SEQ
 					switch (nstep)
 					{
 						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Loading);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Load_Target_X));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Load_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 							nstep += 10;
 							break;
 
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On) > 0)
+							{
+								m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
+								m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+
+								nstep += 10;
+							}
+							break;
+						case 20:
+							 if(m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-                            {
+							 {
 								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
 								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
 
-								Create_Can_Data();
-								nstep += xDefine.tsSEQ_STEP.OK;
+								m_io._Set(gi.me.doIO_INS_StageA_Vacuum_1, gd.me.doIO_INS_StageA_Vacuum_1.On);
+								m_io._Set(gi.me.doIO_INS_StageA_Vacuum_2, gd.me.doIO_INS_StageA_Vacuum_2.On);
+
+								nstep += 10;
+							 }
+							 break;
+						case 30:
+							if(m_io._Equal(gi.me.diIO_INS_StageA_Vacuum_1, gd.me.diIO_INS_StageA_Vacuum_1.On) > 0 &&
+							   m_io._Equal(gi.me.diIO_INS_StageA_Vacuum_2, gd.me.diIO_INS_StageA_Vacuum_2.On) > 0)
+                            {
+								m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.Off);
+								m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.On);
+
+								nstep += 10;
+                            }
+							break;
+						case 40:
+							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.Off) > 0 &&
+								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.On) > 0 &&
+								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.Off) > 0 &&
+								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.On) > 0)
+							{
+								
+								if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
+                                {
+									m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Load);
+									nstep += xDefine.tsSEQ_STEP.OK;
+								}else
+                                {
+									Create_Can_Data();
+									m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Load);
+									nstep += xDefine.tsSEQ_STEP.OK;
+								}																
 							}
 								break;
 					}
@@ -188,15 +241,15 @@ namespace SEQ
 					Thread.Sleep(m_nsleep_main);
 				}
 
-				m_log._Write("Manager_INS_StageA.Manager_ManualInit() End");
+				m_log._Write("Manager_INS_StageA.Manager_ManualLoad() End");
 			}
 			catch (Exception ex)
 			{
 				Call_Recovery(strMode);
 
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_ManualInit()");
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_ManualLoad()");
 
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_ManualInit(Step[{0}]) Fail", nstep);
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_ManualLoad(Step[{0}]) Fail", nstep);
 
 				return -1;
 			}
@@ -216,7 +269,7 @@ namespace SEQ
 
 				if (Check_Condition(strMode) < 0) return -1;
 
-				string strstatus, strstatus1, strstatus2;
+				string strstatus, strstatusz, strstatusx;
 				int nsvm_no;
 				List<bool> ltsvmcheck = new List<bool>();
 				List<bool> ltsvmhome  = new List<bool>();
@@ -232,7 +285,7 @@ namespace SEQ
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
@@ -408,8 +461,8 @@ namespace SEQ
 
 							break;
 						case 60:
-							strstatus1 = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strstatus1 == gd.me.dSEQ_SVM_Status_X.Idle)
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_X));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
@@ -419,7 +472,7 @@ namespace SEQ
 
 								nstep += 10;
 							}
-							else if (strstatus1 == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -430,14 +483,14 @@ namespace SEQ
 
 							break;
 						case 70:
-							strstatus2 = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 
-							if (strstatus2 == gd.me.dSEQ_SVM_Status_X.Idle)
+							if (strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Wait);
 								nstep += xDefine.tsSEQ_STEP.OK;
 							}
-							else if (strstatus2 == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -473,7 +526,6 @@ namespace SEQ
 		private int			Manager_MoveLongDisplacementA(string strMode)
 		{
 			int nstep = 0;
-			int ndelay_time = 0;
 			m_xtime_tact._Set_Start();
 
 			try
@@ -498,22 +550,17 @@ namespace SEQ
 					switch (nstep)
 					{
 						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 							nstep += 10;
-
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On)  > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On)  > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{							
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
 
 								string strinspection_posz = string.Format("aCFG_MNG_INS_StageA_{0}_Target_Z", strinspection_pos);
@@ -592,9 +639,8 @@ namespace SEQ
 				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
 
 				double dl1 = 0.0, dl2 = 0.0, dl3 = 0.0, dl4 = 0.0;
-				string strstatus;
+				string strstatusx, strstatusz;
 				string strjudge= "";
-
 				int ndelay_time = 0;
 
 				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
@@ -603,7 +649,7 @@ namespace SEQ
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
@@ -612,47 +658,47 @@ namespace SEQ
 					switch (nstep)
 					{
 						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 							nstep += 10;
 							break;
-
-
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On)  > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On)  > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{								
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
 
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
 							}
 							nstep += 10;
 							break;
 
 						case 20:
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
+							if (strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
 							{								
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.L4);
+
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L4_Target_X));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-								
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L4_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 								nstep += 10;
 							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -664,38 +710,26 @@ namespace SEQ
 							break;
 
 						case 30:
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));							
-
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));							
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.L4);
+								tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
 
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L4_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_longa) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA, gd.me.dSCH_Complete_Long_DisplacementA.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_MeasurementLongtDisplacementA : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
 
-								nstep += 10;
-							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
+									break;
+								}
 
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongtDisplacementA() Fail. Step[{0}]", nstep);
+								dl4 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_a_Value);
 
-								return -1;
-							}
-
-							break;
-						
-						case 40:
-
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dl4 = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-								m_io._Set(dl4.ToString(), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L4_Value));
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_L4_Measurement, dl4.ToString(xDefine.cSTRING_DECIMAL_PLACE));
 
 								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Target_Value) - dl4) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Tolerance))
 								{
@@ -706,9 +740,8 @@ namespace SEQ
 									strjudge += "0";
 								}
 								nstep += 10;
-
 							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -716,9 +749,10 @@ namespace SEQ
 
 								return -1;
 							}
-							break;
-						case 50:
-							if (dl4 != 0.0)
+
+							break;							
+						case 40:
+							if (dl4 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
 							{
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.L3);
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L3_Target_Z));
@@ -729,13 +763,17 @@ namespace SEQ
 								nstep += 10;
 							}							
 							break;
-						case 60:
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+						case 50:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								dl3 = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-								m_io._Set(dl3.ToString(), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L3_Value));
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dl3 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_a_Value);
+
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_L3_Measurement, dl3.ToString(xDefine.cSTRING_DECIMAL_PLACE));
 
 								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Target_Value) - dl3) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Tolerance))
 								{
@@ -748,7 +786,7 @@ namespace SEQ
 								nstep += 10;
 
 							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -757,8 +795,8 @@ namespace SEQ
 								return -1;
 							}
 							break;
-						case 70:
-							if (dl3 != 0.0)
+						case 60:
+							if (dl3 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
 							{
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.L2);
 
@@ -771,13 +809,16 @@ namespace SEQ
 							}
 							break;
 						
-						case 80:
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
+						case 70:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								dl2 = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-								m_io._Set(dl2.ToString(), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L2_Value));
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dl2 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_a_Value);
+
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_L2_Measurement, dl2.ToString(xDefine.cSTRING_DECIMAL_PLACE));
 
 								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Target_Value) - dl2) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Tolerance))
 								{
@@ -789,7 +830,7 @@ namespace SEQ
 								}
 								nstep += 10;
 							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -798,8 +839,8 @@ namespace SEQ
 								return -1;
 							}
 							break;
-						case 90:
-							if (dl2 != 0.0)
+						case 80:
+							if (dl2 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
 							{
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.L1);
 
@@ -812,13 +853,16 @@ namespace SEQ
 							}
 							break;
 
-						case 100:
-							strstatus = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-							if (strstatus == gd.me.dSEQ_SVM_Status_X.Idle)
+						case 90:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								dl1 = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-								m_io._Set(dl1.ToString(), m_io._Get(gi.me.aCFG_MNG_INS_StageA_L1_Value));
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+								
+								dl1 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_a_Value);
+
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_L1_Measurement, dl1.ToString(xDefine.cSTRING_DECIMAL_PLACE));
 
 								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Target_Value) - dl1) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Tolerance))
 								{
@@ -830,7 +874,7 @@ namespace SEQ
 								}
 								nstep += 10;
 							}
-							else if (strstatus == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
 
@@ -839,8 +883,8 @@ namespace SEQ
 								return -1;
 							}
 							break;
-						case 110:
-							if (dl1 != 0.0)
+						case 100:
+							if (dl1 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
 							{
 								m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA, gd.me.dSCH_Complete_Long_DisplacementA.Yes);
 
@@ -848,13 +892,17 @@ namespace SEQ
                                 {
 									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
 									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.L1, xDB.teDB_FIELD.L2, xDB.teDB_FIELD.L3, xDB.teDB_FIELD.L4 }, 
-										new List<string> { "OK", dl1.ToString("F2"), dl2.ToString("F2"), dl3.ToString("F2"), dl4.ToString("F2") });
+										new List<string> { "OK", dl1.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl2.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl3.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl4.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+
+									tsdata.strjudge_longa = "OK";
 								}
 								else
                                 {
 									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
 									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.L1, xDB.teDB_FIELD.L2, xDB.teDB_FIELD.L3, xDB.teDB_FIELD.L4 },
-										new List<string> { "NG", dl1.ToString("F2"), dl2.ToString("F2"), dl3.ToString("F2"), dl4.ToString("F2") });
+										new List<string> { "NG", dl1.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl2.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl3.ToString(xDefine.cSTRING_DECIMAL_PLACE), dl4.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+
+									tsdata.strjudge_longa = "NG";
 								}
 
 								nstep += xDefine.tsSEQ_STEP.OK;								
@@ -883,12 +931,13 @@ namespace SEQ
 		private int			Manager_MeasurementLongDisplacementA_Height(string strMode)
 		{
 			int nstep = 0;
+			int ndelay_time = 0;
+
 			m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementA_Height() Start");
 
 			try
 			{
 				string strStatus_XX, strstatus_z = "";
-				double dstart_displacement = 0.0;
 				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
 
 				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
@@ -908,33 +957,11 @@ namespace SEQ
 					switch (nstep)
 					{
 						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-							break;
-
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								int ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
-
-							if (m_io._Equal(m_io._Get(gi.me.aCFG_MNG_INS_StageA_L1_Target_X), m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X))) > 0 &&
-							    m_io._Equal(m_io._Get(gi.me.aCFG_MNG_INS_StageA_L1_Target_Z), m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z))) > 0)
-
+							if (m_io._Equal(gi.me.aCFG_MNG_INS_StageA_L1_Target_X, m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X))) > 0 &&
+							    m_io._Equal(gi.me.aCFG_MNG_INS_StageA_L1_Target_Z, m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z))) > 0)
 							{
 								m_log._Write("Already at L1 position. Skipping move wait sequence.");
-								nstep += 30;
+								nstep = 30;
 							}
 							else
 							{
@@ -942,8 +969,7 @@ namespace SEQ
 								nstep += 10;
 							}
 							break;
-
-						case 30:
+						case 10:
 							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
 							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
 							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
@@ -952,7 +978,7 @@ namespace SEQ
 							nstep += 10;
 							break;
 
-						case 40:
+						case 20:
 							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
@@ -975,17 +1001,24 @@ namespace SEQ
 								return -1;
 							}
 							break;
-
-						case 50:
+						case 30:
 							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								dstart_displacement = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_longa_height) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA_Height, gd.me.dSCH_Complete_Long_DisplacementA_Height.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_MeasurementLongtDisplacementA_Height : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
+
+									break;
+								}
+
 								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z + m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Up_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
@@ -999,28 +1032,13 @@ namespace SEQ
 								return -1;
 							}
 							break;
-						case 60:
-							double dcurrent_displacement = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-
-							if (Math.Abs(dcurrent_displacement - dstart_displacement) > 0.01)
-							{
-								xCommon.SEQ_Run(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.Stop);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementA_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 70:
+						case 40:							
 							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
 							{
 								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z - m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Down_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
@@ -1033,27 +1051,33 @@ namespace SEQ
 								return -1;
 							}
 							break;
-						case 80:						
+						case 50:						
 							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
 							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
 								m_io._Set(gi.me.dSCH_Complete_Long_DisplacementA_Height, gd.me.dSCH_Complete_Long_DisplacementA_Height.Yes);
-
-								string strfinal_displacementa = m_io._Get(gi.me.aiIO_Long_DisplacementA_MeasureValue);
-
+								double ddisplacementa = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_a_Value);
+								
+								m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Measurement, ddisplacementa.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+								
 								double ddisplacement_height_target	  = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Target_Value);
 								double ddisplacement_height_tolerance = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Tolerance);
 
-								if (Math.Abs(ddisplacement_height_target - double.Parse(strfinal_displacementa)) <= ddisplacement_height_tolerance)
+								if (Math.Abs(ddisplacement_height_target - ddisplacementa) <= ddisplacement_height_tolerance)
 								{
 									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
 									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTA_HEIGHT},
-										new List<string> { "OK", strfinal_displacementa });
+										new List<string> { "OK", m_io._Get(gi.me.aCFG_MNG_Long_DisplacementA_Height_Measurement) });
+									tsdata.strjudge_longa_height = "OK";
 								}
 								else
 								{
 									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
 									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTA_HEIGHT },
-										new List<string> { "NG", strfinal_displacementa });
+										new List<string> { "NG", m_io._Get(gi.me.aCFG_MNG_Long_DisplacementA_Height_Measurement) });
+									tsdata.strjudge_longa_height = "NG";
 								}
 
 								nstep += xDefine.tsSEQ_STEP.OK;
@@ -1082,988 +1106,9 @@ namespace SEQ
 			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
 		}
 
-		private int			Manager_MoveShortDisplacementA(string strMode)
-		{
-			int nstep = 0;
-			int ndelay_time = 0;
-			m_xtime_tact._Set_Start();
-
-			try
-			{
-				m_log._Write("Manager_INS_StageA.Manager_MoveShortDisplacementA() Start");
-
-				if (Check_Condition(strMode) < 0) return -1;
-
-				string strstatusz, strstatusx;
-				string strinspection_pos = m_io._Get(gi.me.dMNG_INS_StageA_Short_DisplacementA_Position);
-				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-
-				while (true)
-				{
-					switch (Check_Interlock(strMode, nstep, false))
-					{
-						case 0: continue;
-						case -1: return -1;
-					}
-
-					switch (nstep)
-					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-
-							break;
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								string strinspection_posx = string.Format("aCFG_MNG_INS_StageA_{0}_Target_X", strinspection_pos);
-								string strinspection_posz = string.Format("aCFG_MNG_INS_StageA_{0}_Target_Z", strinspection_pos);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(strinspection_posz));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(strinspection_posx));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-
-							break;
-						case 20:
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, strinspection_pos);
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MoveShortDisplacementA() Step[{0}] Fail.", nstep);
-
-								return -1;
-							}
-
-							break;
-					}
-
-					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
-					Thread.Sleep(m_nsleep_main);
-				}
-
-			}
-			catch (Exception ex)
-			{
-				Call_Recovery(strMode);
-
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MoveLongDisplacementA()");
-
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MoveLongDisplacementA(Step[{0}]) Fail", nstep);
-
-				return -1;
-			}
-
-			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
-		}
-
-		private int			Manager_MeasurementShortDisplacementA(string strMode)
-		{
-			int nstep = 0;
-
-			m_xtime_tact._Set_Start();
-
-			try
-			{
-				m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Start");
-
-				if (Check_Condition(strMode) < 0) return -1;
-
-				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-				double dt1 = 0.0, dt2 = 0.0, dt3 = 0.0, dt4 = 0.0, dt5 = 0.0;
-				string strStatus_XX, strstatus_z;
-				string strjudge = "";
-
-				int ndelay_time = 0;
-
-				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
-
-				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
-
-				while (true)
-				{
-					switch (Check_Interlock(strMode, nstep, false))
-					{
-						case 0: continue;
-						case -1: return -1;
-					}
-
-					switch (nstep)
-					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-							break;
-
-							// Z : Wait
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-							}
-							nstep += 10;
-							break;
-							// X : T1
-						case 20:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-							if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T1_Target_X));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								nstep += 10;
-							}
-							else if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-							// Z : T1
-						case 30:
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-							
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T1);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T1_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-							
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-
-							break;
-							// T1 검출
-						case 40:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));							
-							if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dt1 = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-
-								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt1) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
-								{
-									strjudge += "1";
-								}
-								else
-								{
-									strjudge += "0";
-								}
-								nstep += 10;
-
-							}
-							else if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-							// X,Z : T5
-						case 50:
-							if (dt1 != 0.0)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T5);
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T5_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T5_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								nstep += 10;
-							}
-							break;
-							// T5 검출
-						case 60:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dt5 = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-
-								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt5) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
-								{
-									strjudge += "1";
-								}
-								else
-								{
-									strjudge += "0";
-								}
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted && strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-							// X,Z : T2
-						case 70:
-							if (dt5 != 0.0)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T2);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T2_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T2_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-							// T2 검출
-						case 80:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dt2 = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-
-								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt2) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
-								{
-									strjudge += "1";
-								}
-								else
-								{
-									strjudge += "0";
-								}
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted && strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-							// X,Z : T4
-						case 90:
-							if (dt2 != 0.0)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T4);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T4_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T4_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-							// T4 검출
-						case 100:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dt4 = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-
-								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt4) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
-								{
-									strjudge += "1";
-								}
-								else
-								{
-									strjudge += "0";
-								}
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted && strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-							// X,Z : T3
-						case 110:
-							if (dt4 != 0.0)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T3);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-							//T3 검출
-						case 120:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dt3 = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-
-								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt4) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
-								{
-									strjudge += "1";
-								}
-								else
-								{
-									strjudge += "0";
-								}
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted && strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-							break;
-						case 130:
-							if (dt3 != 0.0)
-							{
-								m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.Yes);
-
-								if (strjudge == xDefine.cSHORT_DISPLACEMENTA_JUDGE_OK)
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.T1, xDB.teDB_FIELD.T2, xDB.teDB_FIELD.T3, xDB.teDB_FIELD.T4, xDB.teDB_FIELD.T5 },
-										new List<string> { "OK", dt1.ToString("F2"), dt2.ToString("F2"), dt3.ToString("F2"), dt4.ToString("F2"), dt5.ToString("F2") });
-								}
-								else
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.T1, xDB.teDB_FIELD.T2, xDB.teDB_FIELD.T3, xDB.teDB_FIELD.T4, xDB.teDB_FIELD.T5 },
-										new List<string> { "OK", dt1.ToString("F2"), dt2.ToString("F2"), dt3.ToString("F2"), dt4.ToString("F2"), dt5.ToString("F2") });
-								}
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							break;
-					}
-					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
-					Thread.Sleep(m_nsleep_main);
-				}
-			}
-			catch (Exception ex)
-			{
-				Call_Recovery(strMode);
-
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementShortDisplacementA()");
-
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementShortDisplacementA(Step[{0}]) Fail", nstep);
-
-				return -1;
-			}
-
-			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
-		}
-
-		private int			Manager_MeasurementShortDisplacement_Height(string strMode)
-		{
-			int nstep = 0;
-			m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Start");
-
-			try
-			{
-				string strStatus_XX, strstatus_z = "";
-				double dstart_displacementa = 0.0;
-				double dstart_displacementb = 0.0;
-				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
-
-				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
-
-				if (Check_Condition(strMode) < 0) return -1;
-
-				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-				while (true)
-				{
-					switch (Check_Interlock(strMode, nstep, true))
-					{
-						case 0: continue;
-						case -1: return -1;
-					}
-
-					switch (nstep)
-					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-							break;
-
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								int ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
-
-							if (m_io._Equal(m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_X), m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X))) > 0 &&
-								m_io._Equal(m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z), m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z))) > 0)
-
-							{
-								m_log._Write("Already at T3 position. Skipping move wait sequence.");
-								nstep = 50;
-							}
-							else
-							{
-								m_log._Write("Not at T3 position. Starting move wait sequence.");
-								nstep += 10;
-							}
-							break;
-
-						case 30:
-							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-							nstep += 10;
-							break;
-
-						case 40:
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_X));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-
-						case 50:
-							strStatus_XX = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-							strstatus_z = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Idle && strstatus_z == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dstart_displacementa = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-								dstart_displacementb = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementB_MeasureValue);
-								
-								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z + m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_Displacement_Height_Up_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_Short_Displacement_Speed_Slow_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							else if (strStatus_XX == gd.me.dSEQ_SVM_Status_X.Aborted || strstatus_z == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 60:
-							double dcurrent_displacementa = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-							double dcurrent_displacementb = m_io._Get_Analog_Double(gi.me.aiIO_Short_DisplacementB_MeasureValue);
-
-							if (Math.Abs(dcurrent_displacementa - dstart_displacementa) > 0.01 || 
-								Math.Abs(dcurrent_displacementb - dstart_displacementb) > 0.01)
-							{
-								xCommon.SEQ_Run(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.Stop);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}] Failed", nstep);
-								return -1;
-							}
-							break;
-						case 70:
-							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
-							{
-								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z - m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_Displacement_Height_Down_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 80:
-							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
-							{
-								m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.Yes);
-
-								string strfinal_displacementa = m_io._Get(gi.me.aiIO_Short_DisplacementA_MeasureValue);
-								string strfinal_displacementb = m_io._Get(gi.me.aiIO_Short_DisplacementB_MeasureValue);
-
-								double dshort_displacement_height_target	 = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Height_Target_Value);
-								double dshort_displacement_height_tolerance = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Height_Tolerance);
-
-								
-								if (Math.Abs(dshort_displacement_height_target - double.Parse(strfinal_displacementa)) <= dshort_displacement_height_tolerance &&
-									Math.Abs(dshort_displacement_height_target - double.Parse(strfinal_displacementb)) <= dshort_displacement_height_tolerance)
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT, xDB.teDB_FIELD.SHORT_DISPLACEMENTB_HEIGHT },
-										new List<string> { "OK", strfinal_displacementa, strfinal_displacementb });
-								}
-								else
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT, xDB.teDB_FIELD.SHORT_DISPLACEMENTB_HEIGHT },
-										new List<string> { "NG", strfinal_displacementa, strfinal_displacementb });
-								}
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-					}
-					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
-					Thread.Sleep(m_nsleep_main);
-				}
-			}
-			catch (Exception ex)
-			{
-				Call_Recovery(strMode);
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height()");
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height(Step[{0}]) Fail", nstep);
-				return -1;
-			}
-
-			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
-		}
-
-		private int			Manager_MoveLongDisplacementB(string strMode)
-		{
-			int nstep = 0;
-			
-			m_xtime_tact._Set_Start();
-
-			try
-			{
-				m_log._Write("Manager_INS_StageA.Manager_MoveLongDisplacementB() Start");
-
-				if (Check_Condition(strMode) < 0) return -1;
-
-				int ndelay_time = 0;
-				string strstatusz, strstatusx;
-				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-
-				while (true)
-				{
-					switch (Check_Interlock(strMode, nstep, false))
-					{
-						case 0: continue;
-						case -1: return -1;
-					}
-
-					switch (nstep)
-					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-							break;
-
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_X));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 30:
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetLongDisplacementB);
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_MoveLongDisplacementB() Fail. Step[{0}]", nstep);
-
-								return -1;
-							}
-
-							break;
-					}
-
-					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
-					Thread.Sleep(m_nsleep_main);
-				}
-
-			}
-			catch (Exception ex)
-			{
-				Call_Recovery(strMode);
-
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MoveLongDisplacementB()");
-
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MoveLongDisplacementB(Step[{0}]) Fail", nstep);
-
-				return -1;
-			}
-
-			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
-		}
-
-		private int			Manager_MeasurementLongDisplacementB_Height(string strMode)
-		{
-			int nstep = 0;
-			m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Start");
-
-			try
-			{
-				string strstatusx, strstatusz;
-				double dstart_displacement = 0.0;
-				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
-
-				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
-
-				if (Check_Condition(strMode) < 0) return -1;
-
-				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-				while (true)
-				{
-					switch (Check_Interlock(strMode, nstep, true))
-					{
-						case 0: continue;
-						case -1: return -1;
-					}
-
-					switch (nstep)
-					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-
-							nstep += 10;
-							break;
-
-						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								int ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_X));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-
-						case 30:
-							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							if (strstatusx == gd.me.dSEQ_SVM_Status_X.Idle && strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
-							{
-								dstart_displacement = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementB_MeasureValue);
-								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z + m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Up_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-
-								nstep += 10;
-							}
-							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 40:
-							double dcurrent_displacement = m_io._Get_Analog_Double(gi.me.aiIO_Long_DisplacementB_MeasureValue);
-
-							if (Math.Abs(dcurrent_displacement - dstart_displacement) > 0.01)
-							{
-								xCommon.SEQ_Run(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.Stop);
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 50:
-							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
-							{
-								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z - m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Down_Offset)).ToString());
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-						case 60:
-							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
-							{
-								m_io._Set(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.Yes);
-
-								string strfinal_displacementb = m_io._Get(gi.me.aiIO_Long_DisplacementB_MeasureValue);
-
-								double ddisplacement_height_target = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Target_Value);
-								double ddisplacement_height_tolerance = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Tolerance);
-
-								if (Math.Abs(ddisplacement_height_target - double.Parse(strfinal_displacementb)) <= ddisplacement_height_tolerance)
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT },
-										new List<string> { "OK", strfinal_displacementb });
-								}
-								else
-								{
-									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
-									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT },
-										new List<string> { "NG", strfinal_displacementb });
-								}
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
-							{
-								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
-								return -1;
-							}
-							break;
-					}
-					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
-					Thread.Sleep(m_nsleep_main);
-				}
-			}
-			catch (Exception ex)
-			{
-				Call_Recovery(strMode);
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height()");
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height(Step[{0}]) Fail", nstep);
-				return -1;
-			}
-
-			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
-		}
-
 		private int			Manager_Move_OpeningRadiusA(string strMode)
 		{
 			int nstep = 0;
-			int ndelay_time = 0;
 			m_xtime_tact._Set_Start();
 
 			try
@@ -2078,7 +1123,7 @@ namespace SEQ
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
@@ -2086,34 +1131,17 @@ namespace SEQ
 
 					switch (nstep)
 					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+						case 0:							
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);								
 
-							nstep += 10;
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
+							nstep += 10;							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);								
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-
-							break;
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
@@ -2127,7 +1155,6 @@ namespace SEQ
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
-
 								nstep += 10;
 							}
 							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
@@ -2138,9 +1165,8 @@ namespace SEQ
 
 								return -1;
 							}
-
 							break;
-						case 30:
+						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 
@@ -2158,16 +1184,11 @@ namespace SEQ
 
 								return -1;
 							}
-
 							break;
-
 					}
-
 					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
 					Thread.Sleep(m_nsleep_main);
 				}
-
 			}
 			catch (Exception ex)
 			{
@@ -2212,32 +1233,18 @@ namespace SEQ
 
 					switch (nstep)
 					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+						case 0:							
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
 							nstep += 10;
+							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
@@ -2251,7 +1258,6 @@ namespace SEQ
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
-
 								nstep += 10;
 							}
 							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
@@ -2264,7 +1270,7 @@ namespace SEQ
 							}
 							break;
 
-						case 30:
+						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 
@@ -2281,8 +1287,7 @@ namespace SEQ
 								return -1;
 							}
                             break;
-
-                        case 40:
+                        case 30:
 							if (int.Parse(strcan_info) < 1)
                             {
 								m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusA : Skip Not Can");								
@@ -2298,6 +1303,7 @@ namespace SEQ
 
 								if (string.IsNullOrWhiteSpace(tsdata.strjudge_opening_radiusa) != true)
 								{
+									m_io._Set(gi.me.dSCH_Complete_OpeningRadiusA, gd.me.dSCH_Complete_OpeningRadiusA.Yes);									
 									m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusA : Already Done");
 									nstep += xDefine.tsSEQ_STEP.OK;
 
@@ -2309,7 +1315,7 @@ namespace SEQ
 
 							if (xCommon.m_tsrecipe.bskip_opening_radiusa == false)
 							{
-								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, strcan_info, 1, tsdata);
+								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, strcan_info, 1, tsdata);
 							}
 
 							m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusA() Step[{0}] , [unseq_no : {1}, can_info : {2}]", nstep, unseq_no, strcan_info);
@@ -2317,11 +1323,13 @@ namespace SEQ
 							nstep += 10;
 							break;
 							
-						case 50:
-							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, unseq_no) > 0)
+						case 40:
+							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, unseq_no) > 0)
 							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Target_OK_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+								
 								m_io._Set(gi.me.dSCH_Complete_OpeningRadiusA, gd.me.dSCH_Complete_OpeningRadiusA.Yes);
-
 								nstep += xDefine.tsSEQ_STEP.OK;
 							}
 							break;
@@ -2342,10 +1350,893 @@ namespace SEQ
 			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
 		}
 
-		private int			Manager_Move_OpeningRadiusB(string strMode)
+		private int			Manager_Move_Telecentric(string strMode)
+		{
+			int nstep = 0;
+			m_xtime_tact._Set_Start();
+
+			try
+			{
+				m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Start");
+
+				if (Check_Condition(strMode) < 0) return -1;
+
+				string strstatusz, strstatusx;
+				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
+
+
+				while (true)
+				{
+					switch (Check_Interlock(strMode, nstep, true))
+					{
+						case 0: continue;
+						case -1: return -1;
+					}
+
+					switch (nstep)
+					{
+						case 0:							
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+							nstep += 10;							
+							break;
+						case 10:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						case 20:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetTelecentric);
+
+								nstep += xDefine.tsSEQ_STEP.OK;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+					}
+					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+					Thread.Sleep(m_nsleep_main);
+				}
+			}
+			catch (Exception ex)
+			{
+				Call_Recovery(strMode);
+
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_Move_Telecentric()");
+
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_Move_Telecentric(Step[{0}]) Fail", nstep);
+
+				return -1;
+			}
+			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
+		}
+		private int			Manager_Inspection_Telecentric(string strMode)
+		{
+
+			m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Start");
+
+			int nstep = 0;
+			try
+			{
+				if (Check_Condition(strMode) < 0) return -1;
+
+				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
+
+				uint unseq_no = 0;
+				string strstatusx, strstatusz;
+				int ndelay_time = 0;
+
+				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
+				xInspection_Data.tsDATA tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+
+				while (true)
+				{
+					switch (Check_Interlock(strMode, nstep, true))
+					{
+						case 0: continue;
+						case -1: return -1;
+					}
+
+					switch (nstep)
+					{
+						case 0:							
+
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+							nstep += 10;
+							
+							break;
+						case 10:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+
+						case 20:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetTelecentric);
+
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Fail. Step[{0}]", nstep);
+								return -1;
+							}
+							break;
+
+						case 30:
+							if (int.Parse(strcan_info) < 1)
+							{
+								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric : Skip Not Can");
+								unseq_no = 0;
+								nstep = 50;
+
+								Thread.Sleep(10);
+								continue;
+							}
+							else
+							{
+								tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_telecentric) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
+
+									break;
+								}
+							}
+							unseq_no = 0;
+
+							if (xCommon.m_tsrecipe.bskip_telecentric == false)
+							{
+								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, strcan_info, 1, tsdata);
+							}
+
+							m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Step[{0}] , [unseq_no : {1}, can_info : {2}]", nstep, unseq_no, strcan_info);
+
+							nstep += 10;
+							break;
+
+						case 40:
+							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, unseq_no) > 0)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Target_OK_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+								m_io._Set(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.Yes);
+
+								nstep += xDefine.tsSEQ_STEP.OK;
+							}
+							break;
+					}
+
+					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+					Thread.Sleep(m_nsleep_main);
+				}
+			}
+			catch (Exception ex)
+			{
+				Call_Recovery(strMode);
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_Inspection_Telecentric()");
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_Inspection_Telecentric(Step[{0}]) Fail", nstep);
+				return -1;
+			}
+
+			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
+		}
+
+		private int			Manager_MoveShortDisplacementA(string strMode)
+		{
+			int nstep = 0;
+			m_xtime_tact._Set_Start();
+
+			try
+			{
+				m_log._Write("Manager_INS_StageA.Manager_MoveShortDisplacementA() Start");
+
+				if (Check_Condition(strMode) < 0) return -1;
+
+				string strstatusz, strstatusx;
+				string strinspection_pos = m_io._Get(gi.me.dMNG_INS_StageA_Short_DisplacementA_Position);
+				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
+
+
+				while (true)
+				{
+					switch (Check_Interlock(strMode, nstep, true))
+					{
+						case 0: continue;
+						case -1: return -1;
+					}
+
+					switch (nstep)
+					{
+						case 0:
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+							nstep += 10;
+							break;
+
+						case 10:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								string strinspection_posx = string.Format("aCFG_MNG_INS_StageA_{0}_Target_X", strinspection_pos);
+								string strinspection_posz = string.Format("aCFG_MNG_INS_StageA_{0}_Target_Z", strinspection_pos);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(strinspection_posz));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(strinspection_posx));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MoveShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;							
+						case 20:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, strinspection_pos);
+
+								nstep += xDefine.tsSEQ_STEP.OK;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MoveShortDisplacementA() Step[{0}] Fail.", nstep);
+
+								return -1;
+							}
+
+							break;
+					}
+
+					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+
+					Thread.Sleep(m_nsleep_main);
+				}
+			}
+			catch (Exception ex)
+			{
+				Call_Recovery(strMode);
+
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MoveLongDisplacementA()");
+
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MoveLongDisplacementA(Step[{0}]) Fail", nstep);
+
+				return -1;
+			}
+
+			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
+		}
+
+		private int			Manager_MeasurementShortDisplacementA(string strMode)
 		{
 			int nstep = 0;
 			int ndelay_time = 0;
+			m_xtime_tact._Set_Start();
+
+			try
+			{
+				m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Start");
+
+				if (Check_Condition(strMode) < 0) return -1;
+
+				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
+
+				double dt1 = 0.0, dt2 = 0.0, dt3 = 0.0, dt4 = 0.0, dt5 = 0.0;
+				string strstatusz, strstatusx;
+				string strjudge = "";
+
+				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
+
+				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
+
+				while (true)
+				{
+					switch (Check_Interlock(strMode, nstep, true))
+					{
+						case 0: continue;
+						case -1: return -1;
+					}
+
+					switch (nstep)
+					{
+						// Z : Wait
+						case 0:
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+							
+							nstep += 10;
+							break;
+						// X : T1, Z : T1
+						case 10:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T1);
+								
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T1_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T1_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						// T1 검출
+						case 20:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_shorta) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
+
+									break;
+								}
+
+								dt1 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_T1_Measurement, dt1.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt1) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
+								{
+									strjudge += "1";
+								}
+								else
+								{
+									strjudge += "0";
+								}
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;												
+						// X,Z : T5
+						case 30:
+							if (dt1 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T5);
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T5_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T5_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							break;
+						// T5 검출
+						case 40:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dt5 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_T5_Measurement, dt5.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+
+								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt5) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
+								{
+									strjudge += "1";
+								}
+								else
+								{
+									strjudge += "0";
+								}
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted && strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						// X,Z : T2
+						case 50:
+							if (dt5 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T2);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T2_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T2_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							break;
+						// T2 검출
+						case 60:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dt2 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_T2_Measurement, dt2.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+
+								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt2) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
+								{
+									strjudge += "1";
+								}
+								else
+								{
+									strjudge += "0";
+								}
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted && strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						// X,Z : T4
+						case 70:
+							if (dt2 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T4);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T4_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T4_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							break;
+						// T4 검출
+						case 80:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dt4 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_T4_Measurement, dt4.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+
+								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt4) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
+								{
+									strjudge += "1";
+								}
+								else
+								{
+									strjudge += "0";
+								}
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted && strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						// X,Z : T3
+						case 90:
+							if (dt4 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
+							{
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.T3);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							break;
+						//T3 검출
+						case 100:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{								
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								dt3 = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								m_io._Set(gi.me.aCFG_MNG_INS_StageA_T3_Measurement, dt3.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+
+								if (Math.Abs(m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Target_Value) - dt3) <= m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance))
+								{
+									strjudge += "1";
+								}
+								else
+								{
+									strjudge += "0";
+								}
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted && strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacementA() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+						case 110:
+							if (dt3 != xDefine.cDOUBLE_SENSOR_READ_FAIL)
+							{
+								m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA, gd.me.dSCH_Complete_Short_DisplacementA.Yes);
+
+								if (strjudge == xDefine.cSHORT_DISPLACEMENTA_JUDGE_OK)
+								{
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.T1, xDB.teDB_FIELD.T2, xDB.teDB_FIELD.T3, xDB.teDB_FIELD.T4, xDB.teDB_FIELD.T5 },
+										new List<string> { "OK", dt1.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt2.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt3.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt4.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt5.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+									tsdata.strjudge_shorta = "OK";
+								}
+								else
+								{
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_JUDGE, xDB.teDB_FIELD.T1, xDB.teDB_FIELD.T2, xDB.teDB_FIELD.T3, xDB.teDB_FIELD.T4, xDB.teDB_FIELD.T5 },
+										new List<string> { "NG", dt1.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt2.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt3.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt4.ToString(xDefine.cSTRING_DECIMAL_PLACE), dt5.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+									tsdata.strjudge_shorta = "NG";
+								}
+
+								nstep += xDefine.tsSEQ_STEP.OK;
+							}
+							break;
+					}
+					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+
+					Thread.Sleep(m_nsleep_main);
+				}
+			}
+			catch (Exception ex)
+			{
+				Call_Recovery(strMode);
+
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementShortDisplacementA()");
+
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementShortDisplacementA(Step[{0}]) Fail", nstep);
+
+				return -1;
+			}
+
+			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
+		}
+
+		private int			Manager_MeasurementShortDisplacement_Height(string strMode)
+		{
+			int nstep = 0;
+			m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Start");
+
+			try
+			{
+				string strstatusx, strstatusz = "";
+
+				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
+				int ndelay_time = 0;
+				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
+
+				if (Check_Condition(strMode) < 0) return -1;
+
+				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
+
+				while (true)
+				{
+					switch (Check_Interlock(strMode, nstep, true))
+					{
+						case 0: continue;
+						case -1: return -1;
+					}
+
+					switch (nstep)
+					{													
+						case 0:
+							if (m_io._Equal(gi.me.aCFG_MNG_INS_StageA_T3_Target_X, m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X))) > 0 &&
+								m_io._Equal(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z, m_io._Get(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z))) > 0)
+
+							{
+								m_log._Write("Already at T3 position. Skipping move wait sequence.");
+								nstep = 30;
+							}
+							else
+							{
+								m_log._Write("Not at T3 position. Starting move wait sequence.");
+								nstep += 10;
+							}
+							break;
+						case 10:
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+							nstep += 10;
+							break;
+
+						case 20:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
+
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_T3_Target_Z));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+								nstep += 10;
+							}
+							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
+
+								return -1;
+							}
+							break;
+
+						case 30:
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_shorta_height) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
+
+									break;
+								}
+
+								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z + m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_Displacement_Height_Up_Offset)).ToString());
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
+								return -1;
+							}
+							break;
+						case 40:
+							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
+							{
+								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z - m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_Displacement_Height_Down_Offset)).ToString());
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+								nstep += 10;
+							}
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
+								return -1;
+							}
+							break;
+						case 50:
+							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
+							{
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
+
+								m_io._Set(gi.me.dSCH_Complete_Short_DisplacementA_Height, gd.me.dSCH_Complete_Short_DisplacementA_Height.Yes);
+
+								double ddisplacementa = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_a_Value);
+								double ddisplacementb = m_io._Get_Analog_Double(gi.me.aiMeasurement_Short_b_Value);
+
+								m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Height_Measurement, ddisplacementa.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+								m_io._Set(gi.me.aCFG_MNG_Short_DisplacementB_Height_Measurement, ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+
+								double dshort_displacement_height_target = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Height_Target_Value);
+								double dshort_displacement_height_tolerance = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Short_DisplacementA_Height_Tolerance);
+
+
+								if (Math.Abs(dshort_displacement_height_target - ddisplacementa) <= dshort_displacement_height_tolerance &&
+									Math.Abs(dshort_displacement_height_target - ddisplacementb) <= dshort_displacement_height_tolerance)
+								{
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT, xDB.teDB_FIELD.SHORT_DISPLACEMENTB_HEIGHT },
+										new List<string> { "OK", ddisplacementa.ToString(xDefine.cSTRING_DECIMAL_PLACE), ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+								}
+								else
+								{
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT_JUDGE, xDB.teDB_FIELD.SHORT_DISPLACEMENTA_HEIGHT, xDB.teDB_FIELD.SHORT_DISPLACEMENTB_HEIGHT },
+										new List<string> { "NG", ddisplacementa.ToString(xDefine.cSTRING_DECIMAL_PLACE), ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+								}
+
+								nstep += xDefine.tsSEQ_STEP.OK;
+							}
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height() Fail. Step[{0}]", nstep);
+								return -1;
+							}
+							break;
+					}
+					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+
+					Thread.Sleep(m_nsleep_main);
+				}
+			}
+			catch (Exception ex)
+			{
+				Call_Recovery(strMode);
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height()");
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementShortDisplacement_Height(Step[{0}]) Fail", nstep);
+				return -1;
+			}
+
+			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
+		}
+
+		private int			Manager_Move_OpeningRadiusB(string strMode)
+		{
+			int nstep = 0;
 			m_xtime_tact._Set_Start();
 
 			try
@@ -2360,7 +2251,7 @@ namespace SEQ
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
@@ -2369,32 +2260,16 @@ namespace SEQ
 					switch (nstep)
 					{
 						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
 
-							nstep += 10;
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+							nstep += 10;							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-
-							break;
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
@@ -2408,7 +2283,6 @@ namespace SEQ
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
-
 								nstep += 10;
 							}
 							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
@@ -2421,7 +2295,7 @@ namespace SEQ
 							}
 
 							break;
-						case 30:
+						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
 
@@ -2466,7 +2340,6 @@ namespace SEQ
 
 		private int			Manager_Inspection_OpeningRadiusB(string strMode)
 		{
-
 			m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusB() Start");
 
 			int nstep = 0;
@@ -2478,7 +2351,6 @@ namespace SEQ
 
 				uint unseq_no = 0;
 				string strstatusx, strstatusz;
-				int ndelay_time = 0;
 
 				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
 				xInspection_Data.tsDATA tsdata = xInspection_Data.Data_Get_ID(strcan_info);
@@ -2493,32 +2365,18 @@ namespace SEQ
 
 					switch (nstep)
 					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+						case 0:							
+							m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
+
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
 							nstep += 10;
+							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
@@ -2545,10 +2403,9 @@ namespace SEQ
 							}
 							break;
 
-						case 30:
+						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetOpeningRadiusB);
@@ -2562,8 +2419,7 @@ namespace SEQ
 								return -1;
 							}
 							break;
-
-						case 40:
+						case 30:
 							if (int.Parse(strcan_info) < 1)
 							{
 								m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusB : Skip Not Can");
@@ -2579,6 +2435,8 @@ namespace SEQ
 
 								if (string.IsNullOrWhiteSpace(tsdata.strjudge_opening_radiusb) != true)
 								{
+									m_io._Set(gi.me.dSCH_Complete_OpeningRadiusB, gd.me.dSCH_Complete_OpeningRadiusB.Yes);
+
 									m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusB : Already Done");
 									nstep += xDefine.tsSEQ_STEP.OK;
 
@@ -2590,17 +2448,19 @@ namespace SEQ
 
 							if (xCommon.m_tsrecipe.bskip_opening_radiusb == false)
 							{
-								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, strcan_info, 1, tsdata);
+								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, strcan_info, 1, tsdata);
+
+								m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusB() Step[{0}] , [unseq_no : {1}, can_info : {2}]", nstep, unseq_no, strcan_info);
+
 							}
-
-							m_log._Write("Manager_INS_StageA.Manager_Inspection_OpeningRadiusB() Step[{0}] , [unseq_no : {1}, can_info : {2}]", nstep, unseq_no, strcan_info);
-
 							nstep += 10;
 							break;
 
-						case 50:
-							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, unseq_no) > 0)
+						case 40:
+							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, unseq_no) > 0)
 							{
+								int ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Target_OK_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
 								m_io._Set(gi.me.dSCH_Complete_OpeningRadiusB, gd.me.dSCH_Complete_OpeningRadiusB.Yes);
 
 								nstep += xDefine.tsSEQ_STEP.OK;
@@ -2623,93 +2483,71 @@ namespace SEQ
 			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
 		}
 
-		private int			Manager_Move_Telecentric (string strMode)
+		private int			Manager_MoveLongDisplacementB(string strMode)
 		{
 			int nstep = 0;
-			int ndelay_time = 0;
+
 			m_xtime_tact._Set_Start();
 
 			try
 			{
-				m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Start");
+				m_log._Write("Manager_INS_StageA.Manager_MoveLongDisplacementB() Start");
 
 				if (Check_Condition(strMode) < 0) return -1;
-
+				
 				string strstatusz, strstatusx;
 				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
 
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
 					}
-
 					switch (nstep)
 					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
+						case 0:							
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 							nstep += 10;
-
+							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-
-							break;
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_X));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
 
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
-
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetLongDisplacementB);
 								nstep += 10;
 							}
-							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
 							{
 								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Fail. Step[{0}]", nstep);
-
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
 								return -1;
 							}
-
 							break;
-						case 30:
+						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetTelecentric);
+								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetLongDisplacementB);
 
 								nstep += xDefine.tsSEQ_STEP.OK;
 							}
@@ -2717,13 +2555,11 @@ namespace SEQ
 							{
 								Call_Recovery(strMode);
 
-								m_log._Write("Manager_INS_StageA.Manager_Move_Telecentric() Fail. Step[{0}]", nstep);
+								m_log._Write("Manager_INS_StageA.Manager_MoveLongDisplacementB() Fail. Step[{0}]", nstep);
 
 								return -1;
 							}
-
 							break;
-
 					}
 
 					if (nstep >= xDefine.tsSEQ_STEP.END) break;
@@ -2736,9 +2572,9 @@ namespace SEQ
 			{
 				Call_Recovery(strMode);
 
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_Move_Telecentric()");
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MoveLongDisplacementB()");
 
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_Move_Telecentric(Step[{0}]) Fail", nstep);
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MoveLongDisplacementB(Step[{0}]) Fail", nstep);
 
 				return -1;
 			}
@@ -2746,24 +2582,21 @@ namespace SEQ
 			return nstep >= xDefine.tsSEQ_STEP.OK ? 1 : -1;
 		}
 
-		private int			Manager_Inspection_Telecentric(string strMode)
+		private int			Manager_MeasurementLongDisplacementB_Height(string strMode)
 		{
-
-			m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Start");
-
 			int nstep = 0;
+			m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Start");
+
 			try
 			{
+				int ndelay_time = 0;
+				string strstatusx, strstatusz;
+				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
+				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
+
 				if (Check_Condition(strMode) < 0) return -1;
 
 				m_xtime._Set_Start(m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Action_TimeOut) * 1000);
-
-				uint unseq_no = 0;
-				string strstatusx, strstatusz;
-				int ndelay_time = 0;
-
-				string strcan_info = m_io._Get(gi.me.sSCH_CAN_Info_INS_StageA);
-				xInspection_Data.tsDATA tsdata = xInspection_Data.Data_Get_ID(strcan_info);
 
 				while (true)
 				{
@@ -2775,130 +2608,136 @@ namespace SEQ
 
 					switch (nstep)
 					{
-						case 0:
-							m_io._Set(gi.me.doIO_INS_StageA_Align_BWD, gd.me.doIO_INS_StageA_Align_BWD.Off);
-							m_io._Set(gi.me.doIO_INS_StageA_Align_FWD, gd.me.doIO_INS_StageA_Align_FWD.On);
-							nstep += 10;
+						case 0:							
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
+							m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+							m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+
+							nstep += 10;							
 							break;
 						case 10:
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_1, gd.me.diIO_INS_StageA_Align_FWD_1.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.Off) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.On) > 0 &&
-								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.Off) > 0)
-							{
-								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Align_OK_Delay_Time);
-								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
-
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Moving);
-
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z));
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
-								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
-
-								nstep += 10;
-							}
-							break;
-
-						case 20:
 							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
 							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
 							{
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X));
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_X));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_X), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X), gd.me.dSEQ_SVM_Status_X.Run);
 
-								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z));
 								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
+								nstep += 10;
+							}
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
+								return -1;
+							}
+							break;
+
+						case 20:
+							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
+							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+							if (strstatusx == gd.me.dSEQ_SVM_Status_X.Idle && strstatusz == gd.me.dSEQ_SVM_Status_X.Idle)
+							{
+								if (string.IsNullOrWhiteSpace(tsdata.strjudge_longb_height) != true)
+								{
+									m_io._Set(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.Yes);
+									m_log._Write("Manager_INS_StageA.Manager_MeasurementLongtDisplacementB_Height : Already Done");
+									nstep += xDefine.tsSEQ_STEP.OK;
+
+									break;
+								}
+
+								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z + m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Up_Offset)).ToString());
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
 								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 
 								nstep += 10;
 							}
-							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted)
 							{
 								Call_Recovery(strMode);
-
-								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Fail. Step[{0}]", nstep);
-
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
 								return -1;
 							}
 							break;
-
 						case 30:
-							strstatusz = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
-							strstatusx = m_io._Get(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_X));
-
-							if (strstatusz == gd.me.dSEQ_SVM_Status_X.Idle && strstatusx == gd.me.dSEQ_SVM_Status_X.Idle)
+							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
 							{
-								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.TargetTelecentric);
+								double dcurrent_z = m_io._Get_Analog_Double(string.Format(gi.me.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z));
+
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z), (dcurrent_z - m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementA_Height_Down_Offset)).ToString());
+								m_io._Set(string.Format(gi.me.aSEQ_SVM_Move_Vel_X, (int)xDefine.teAxis_NO.INS_Stage_Z), m_io._Get(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z));
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Mode_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Mode_X.MoveAbs);
+								m_io._Set(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Run);
 
 								nstep += 10;
 							}
-							else if (strstatusz == gd.me.dSEQ_SVM_Status_X.Aborted || strstatusx == gd.me.dSEQ_SVM_Status_X.Aborted)
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
 							{
 								Call_Recovery(strMode);
-								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Fail. Step[{0}]", nstep);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
 								return -1;
 							}
 							break;
-
 						case 40:
-							if (int.Parse(strcan_info) < 1)
+							if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Idle) > 0)
 							{
-								m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric : Skip Not Can");
-								unseq_no = 0;
-								nstep = 50;
+								ndelay_time = m_io._Get_Analog_Integer(gi.me.aCFG_MNG_INS_StageA_Measurement_Delay_Time);
+								if (ndelay_time > 0) Thread.Sleep(ndelay_time);
 
-								Thread.Sleep(10);
-								continue;
-							}
-							else
-							{
-								tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+								m_io._Set(gi.me.dSCH_Complete_Long_DisplacementB_Height, gd.me.dSCH_Complete_Long_DisplacementB_Height.Yes);
 
-								if (string.IsNullOrWhiteSpace(tsdata.strjudge_telecentric) != true)
+								double ddisplacementb = m_io._Get_Analog_Double(gi.me.aiMeasurement_Long_b_Value);
+								m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Measurement, ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE));
+								double ddisplacement_height_target = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Target_Value);
+								double ddisplacement_height_tolerance = m_io._Get_Analog_Double(gi.me.aCFG_MNG_Long_DisplacementB_Height_Tolerance);
+
+								if (Math.Abs(ddisplacement_height_target - ddisplacementb) <= ddisplacement_height_tolerance)
 								{
-									m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric : Already Done");
-									nstep += xDefine.tsSEQ_STEP.OK;
-
-									break;
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT },
+										new List<string> { "OK", ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+									tsdata.strjudge_longb_height = "OK";
 								}
-							}
-
-							unseq_no = 0;
-
-							if (xCommon.m_tsrecipe.bskip_telecentric == false)
-							{
-								unseq_no = xInspection.Send_Grab(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, strcan_info, 1, tsdata);
-							}
-
-							m_log._Write("Manager_INS_StageA.Manager_Inspection_Telecentric() Step[{0}] , [unseq_no : {1}, can_info : {2}]", nstep, unseq_no, strcan_info);
-
-							nstep += 10;
-							break;
-
-						case 50:
-							if (unseq_no == 0 || xInspection.Check_Grab_Done_Complete(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, unseq_no) > 0)
-							{
-								m_io._Set(gi.me.dSCH_Complete_Telecentric, gd.me.dSCH_Complete_Telecentric.Yes);
+								else
+								{
+									tsdata = xInspection_Data.Data_Get_ID(strcan_info);
+									xDB.Queue_Enqueue_Update(tsdata.strtable, strcan_info, new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT_JUDGE, xDB.teDB_FIELD.LONG_DISPLACEMENTB_HEIGHT },
+										new List<string> { "NG", ddisplacementb.ToString(xDefine.cSTRING_DECIMAL_PLACE) });
+									tsdata.strjudge_longb_height = "NG";
+								}
 
 								nstep += xDefine.tsSEQ_STEP.OK;
 							}
+							else if (m_io._Equal(string.Format(gi.me.dSEQ_SVM_Status_X, (int)xDefine.teAxis_NO.INS_Stage_Z), gd.me.dSEQ_SVM_Status_X.Aborted) > 0)
+							{
+								Call_Recovery(strMode);
+								m_log._Write("Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height() Fail. Step[{0}]", nstep);
+								return -1;
+							}
 							break;
 					}
-
 					if (nstep >= xDefine.tsSEQ_STEP.END) break;
+
 					Thread.Sleep(m_nsleep_main);
 				}
 			}
 			catch (Exception ex)
 			{
 				Call_Recovery(strMode);
-				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_Inspection_Telecentric()");
-				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_Inspection_Telecentric(Step[{0}]) Fail", nstep);
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SOFTWARE_EXCEPTION_OCCUR, "Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height()");
+				xUtility_Ex_Log._Write(m_log, ex, "Manager_INS_StageA.Manager_MeasurementLongDisplacementB_Height(Step[{0}]) Fail", nstep);
 				return -1;
 			}
 
@@ -2923,7 +2762,7 @@ namespace SEQ
 
 				while (true)
 				{
-					switch (Check_Interlock(strMode, nstep, false))
+					switch (Check_Interlock(strMode, nstep, true))
 					{
 						case 0: continue;
 						case -1: return -1;
@@ -3005,23 +2844,15 @@ namespace SEQ
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_1, gd.me.diIO_INS_StageA_Align_BWD_1.On) > 0 &&
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_FWD_2, gd.me.diIO_INS_StageA_Align_FWD_2.Off) > 0 &&
 								m_io._Equal(gi.me.diIO_INS_StageA_Align_BWD_2, gd.me.diIO_INS_StageA_Align_BWD_2.On) > 0)
-							{
+							{								
 								m_io._Set(gi.me.dMNG_INS_StageA_Current_Position, gd.me.dMNG_INS_StageA_Current_Position.Wait);
-
-								nstep += xDefine.tsSEQ_STEP.OK;
-							}
-							
-
-
+								nstep += xDefine.tsSEQ_STEP.OK;                                
+							}						
 							break;
-
 					}
-
 					if (nstep >= xDefine.tsSEQ_STEP.END) break;
-
 					Thread.Sleep(m_nsleep_main);
 				}
-
 			}
 			catch (Exception ex)
 			{
@@ -3046,12 +2877,12 @@ namespace SEQ
 				
 				switch (strMode)
 				{
-					case gd.me.dMNG_INS_StageA_Mode.ManualInit:
+					case gd.me.dMNG_INS_StageA_Mode.ManualLoad:
 						if (xCommon.Current_Position_Unknown(gi.me.dMNG_INS_StageA_Current_Position) > 0) xCommon.Check_Condition("[INS StageA] 상태 Unknown, 대기 위치 이동 후 재 진행", ref strerror_msg);
-						if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0) xCommon.Check_Condition("[INS StageA] 검사 할 자재(DB) 존재", ref strerror_msg);
-						if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On) > 0 && xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) < 0 ||
-							m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off) > 0 && xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
-							xCommon.Check_Condition("[INS StageA] 자재(DB) 센서 불일치", ref strerror_msg);
+						if (xCommon.Current_Position_Wait(gi.me.dMNG_INS_StageA_Current_Position) < 0) xCommon.Check_Condition("[INS StageA] 상태 Wait이 아님, 대기 위치 이동 후 재 진행", ref strerror_msg);
+						if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageB) > 0) xCommon.Check_Condition("[INS StageA] INS StageB에 자재 확인.", ref strerror_msg);
+						if (m_io._Equal(gi.me.diIO_INS_StageB_Vacuum_1, gd.me.diIO_INS_StageB_Vacuum_1.On) > 0 || m_io._Equal(gi.me.diIO_INS_StageB_Vacuum_2, gd.me.diIO_INS_StageB_Vacuum_2.On) > 0)
+							xCommon.Check_Condition("[INS StageA] INS StageB 진공 감지됨", ref strerror_msg);
 						break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveWait:									break;
 					case gd.me.dMNG_INS_StageA_Mode.MoveLongDisplacementA:
@@ -3074,15 +2905,17 @@ namespace SEQ
 						if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) < 0) xCommon.Check_Condition("[INS StageA] 검사 할 자재(DB) 없음", ref strerror_msg);
 						if (xCommon.ptSYSTEM_OPERATION_MODE != xCommon.teOPERATION_MODE.DRY_RUN)
 						{
-							if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off) > 0) 
-								xCommon.Check_Condition("[INS StageA] 검사 할 자재[Sensor] 없음", ref strerror_msg);
-						}
-						if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On) > 0 && xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) < 0 ||
+							if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.On) > 0 && xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) < 0 ||
 							m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off) > 0 && xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
-							xCommon.Check_Condition("[INS StageA] 자재(DB) 센서 불일치", ref strerror_msg);
-						break;
-						
+								xCommon.Check_Condition("[INS StageA] 자재(DB) 센서 불일치", ref strerror_msg);
 
+							if (m_io._Equal(gi.me.diIO_INS_StageA_Vacuum_1, gd.me.diIO_INS_StageA_Vacuum_1.On) < 0 || m_io._Equal(gi.me.diIO_INS_StageA_Vacuum_2, gd.me.diIO_INS_StageA_Vacuum_2.On) < 0)
+								xCommon.Check_Condition("[INS StageA] 진공 확인 필요", ref strerror_msg);
+
+							if (m_io._Equal(gi.me.diIO_INS_StageA_Mat_Detect, gd.me.diIO_INS_StageA_Mat_Detect.Off) > 0)
+								xCommon.Check_Condition("[INS StageA] 자재 없음[Sensor]", ref strerror_msg);
+						}
+						break;						
 				}
 
 				if (string.IsNullOrWhiteSpace(strerror_msg) == true) return 1;
@@ -3120,12 +2953,11 @@ namespace SEQ
 
 					string strdata = "";
 
-					if (strMode == gd.me.dMNG_INS_StageA_Mode.ManualInit)
+					if (strMode == gd.me.dMNG_INS_StageA_Mode.ManualLoad)
 					{
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 								
 						}
@@ -3135,7 +2967,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 							
 						}
@@ -3145,7 +2976,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;							
 						}
 					}
@@ -3154,7 +2984,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3163,7 +2992,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3172,7 +3000,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3180,8 +3007,11 @@ namespace SEQ
 					{
 						switch (nStep)
 						{
-							case 10:
+							case 20:
 								strdata = "\n얼라인 전진 상태 및 센서 확인";
+								break;
+							case 30:
+								strdata = "\nVacuum 상태 확인";
 								break;
 						}
 					}
@@ -3190,7 +3020,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3199,7 +3028,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3208,7 +3036,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3217,7 +3044,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3226,7 +3052,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3235,7 +3060,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3244,7 +3068,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3253,7 +3076,6 @@ namespace SEQ
 						switch (nStep)
 						{
 							case 10:
-								strdata = "\n얼라인 전진 상태 및 센서 확인";
 								break;
 						}
 					}
@@ -3304,12 +3126,13 @@ namespace SEQ
 		{
 			try
 			{
+				m_log._Write("Manager_INS_StageA.Create_Can_Data() Start");
 				DateTime dt = DateTime.Now;
 
 				string strinner_id_date_and_time = dt.ToString("yyyyMMddHHmmss");
-				string strtray_id = string.Format("TRAY_{0}", strinner_id_date_and_time);
+				string strtrayid = string.Format("TRAY_{0}", strinner_id_date_and_time);
 
-				m_io._Set(gi.me.sLOT_TrayID, strtray_id);
+				m_io._Set(gi.me.sLOT_TrayID, strtrayid);
 
 				string strtablename = string.Format("TB_{0}", dt.ToString("yyyyMMdd"));
 				string strlot_id = string.Format("TB_{0}", dt.ToString("yyyyMMdd"));
@@ -3322,38 +3145,43 @@ namespace SEQ
 				}
 
 				int ncan_id = m_io._Get_Analog_Integer(gi.me.aSCH_CAN_ID);
+				int unit_no;
 
-				List<string> ltlotid = new List<string>();
+				string strlotid = string.Format("TB_{0}", dt.ToString("yyyyMMdd"));
+			
+				m_io._Set(gi.me.sLOT_LotID, strlotid);
 
-				ltlotid.Add(strlot_id);
+				unit_no = ncan_id + 1;
 
-				int unit_no = 1;				
 				xInspection_Data.tsDATA tsdata = new xInspection_Data.tsDATA();
-
 				tsdata.strtable = strtablename;
-				tsdata.strcan_id = ncan_id.ToString();
+				tsdata.strcan_id = (ncan_id + 1).ToString();
+
 				tsdata.strunique_id = string.Format("{0}_{1:000}", strinner_id_date_and_time, unit_no);
 				tsdata.strrecipe_id = strrecipe;
-				tsdata.strlot_id = strlot_id;
-				tsdata.strtray_id = strtray_id;
+				tsdata.strlot_id = strlotid;
+				tsdata.strtray_id = strtrayid;
 				tsdata.strunit_no = unit_no.ToString();
 
-				tsdata.nreason_opening_radiusa = 0;
-				tsdata.nreason_opening_radiusb = 0;
-				tsdata.nreason_telecentric = 0;
-				tsdata.nreason_3d_line_scan = 0;
 				tsdata.nfinal_reason = 0;
 				tsdata.strfinal_type = "";
+				tsdata.strcell_id = "";
 
+				m_io._Set(gi.me.sSCH_CAN_Info_INS_StageA, tsdata.strcan_id);
+				xDB.Queue_Enqueue_Insert(strtablename, dt.ToString("yyyy-MM-dd HH:mm:ss"), ncan_id + 1, xDefine.cCAN_HANDLING_COUNT_IN, strinner_id_date_and_time, strlotid, strtrayid, strrecipe, "Auto");
 
-				m_io._Set(gi.me.sSCH_CAN_Info_INS_StageA, strlot_id);
-
-				xDB.Queue_Enqueue_Insert(strtablename, dt.ToString("yyyy-MM-dd HH:mm:ss"), ncan_id + 1, xDefine.cCAN_HANDLING_COUNT_IN, strinner_id_date_and_time, strlot_id, strtray_id, strrecipe, "Auto");
-
-				if (xInspection_Data.Data_Insert(strtablename, ncan_id.ToString(),tsdata.strunique_id,strlot_id,strtray_id, unit_no.ToString()) < 0)
-					throw new Exception(string.Format("xInspection_Data.Data_Insert(LotID : {0}, CANID Start No : {1}) Fail", strlot_id, ncan_id.ToString()));
+				xInspection_Data.Data_Insert(tsdata.strtable, tsdata.strcan_id, tsdata.strunique_id,tsdata.strlot_id,tsdata.strtray_id,tsdata.strunit_no);
 
 				m_io._Set(gi.me.aSCH_CAN_ID, (ncan_id + xDefine.cCAN_HANDLING_COUNT_IN).ToString());
+
+				m_io._Set(gi.me.sSCH_Open_RA_Image_Path, xDefine.cIMAGE_PATH_CLEAR);
+				m_io._Set(gi.me.sSCH_Open_RB_Image_Path, xDefine.cIMAGE_PATH_CLEAR);
+				m_io._Set(gi.me.sSCH_Telecentric_Image_Path, xDefine.cIMAGE_PATH_CLEAR);
+
+				List<string> lttable;
+				xInspection_Data.Get_Table_Name(out lttable);
+				for (int nindex = lttable.Count; nindex < 7; nindex++) lttable.Add("");
+				m_io._Set_List(gi.me.lSCH_CAN_Info_DB_Sync_Table, lttable);
 
 
 			}

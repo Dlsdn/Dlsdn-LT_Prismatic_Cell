@@ -1,0 +1,38 @@
+﻿13:23:41.467	[INSPECTION_SIMULATOR]Main.Main_Load() Fail
+Error Message : Path file : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\config.ini
+Section : 'TD_SCAN11', Key : 'LOCAL_IP'
+Data empty
+Stack Trace :    위치: INSPECTION_SIMULATOR.Main.Main_Load(Object sender, EventArgs e) 파일 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\INSPECTION_SIMULATOR\Main.cs:줄 75
+13:23:45.309	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 62981]) Start
+13:25:10.714	[INSPECTION_SIMULATOR]Main.Main_Load() Fail
+Error Message : Path file : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\config.ini
+Section : 'TD_SCAN11', Key : 'LOCAL_IP'
+Data empty
+Stack Trace :    위치: INSPECTION_SIMULATOR.Main.Main_Load(Object sender, EventArgs e) 파일 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\INSPECTION_SIMULATOR\Main.cs:줄 75
+13:25:14.281	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 62993]) Start
+13:25:48.549	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63015]) Start
+13:25:48.550	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 63016]) Start
+13:25:59.661	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+13:25:59.674	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+13:25:59.849	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "telecentric",
+  "judge": "OK"
+}
+13:25:59.849	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "td_scan",
+  "judge": "OK"
+}

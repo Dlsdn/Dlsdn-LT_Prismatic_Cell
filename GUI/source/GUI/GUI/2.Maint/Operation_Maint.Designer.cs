@@ -85,8 +85,6 @@ namespace GUI
             this.label60 = new System.Windows.Forms.Label();
             this.lb_title_ins_stageb = new System.Windows.Forms.Label();
             this.led_ins_stageb = new EF.Controls.LED();
-            this.panel28 = new System.Windows.Forms.Panel();
-            this.panel29 = new System.Windows.Forms.Panel();
             this.grid_ins_stageb = new EF.Controls.Grid();
             this.panel23 = new System.Windows.Forms.Panel();
             this.pictureBox11 = new System.Windows.Forms.PictureBox();
@@ -780,8 +778,6 @@ namespace GUI
             this.pn_ins_stageb.Controls.Add(this.label60);
             this.pn_ins_stageb.Controls.Add(this.lb_title_ins_stageb);
             this.pn_ins_stageb.Controls.Add(this.led_ins_stageb);
-            this.pn_ins_stageb.Controls.Add(this.panel28);
-            this.pn_ins_stageb.Controls.Add(this.panel29);
             this.pn_ins_stageb.Controls.Add(this.grid_ins_stageb);
             this.pn_ins_stageb.Location = new System.Drawing.Point(4, 78);
             this.pn_ins_stageb.Name = "pn_ins_stageb";
@@ -841,22 +837,6 @@ namespace GUI
             this.led_ins_stageb.On = true;
             this.led_ins_stageb.Size = new System.Drawing.Size(15, 16);
             this.led_ins_stageb.TabIndex = 2288;
-            // 
-            // panel28
-            // 
-            this.panel28.BackColor = System.Drawing.Color.Blue;
-            this.panel28.Location = new System.Drawing.Point(3, 32);
-            this.panel28.Name = "panel28";
-            this.panel28.Size = new System.Drawing.Size(42, 5);
-            this.panel28.TabIndex = 2287;
-            // 
-            // panel29
-            // 
-            this.panel29.BackColor = System.Drawing.Color.Blue;
-            this.panel29.Location = new System.Drawing.Point(3, 5);
-            this.panel29.Name = "panel29";
-            this.panel29.Size = new System.Drawing.Size(42, 5);
-            this.panel29.TabIndex = 2287;
             // 
             // grid_ins_stageb
             // 
@@ -1550,8 +1530,6 @@ namespace GUI
         private System.Windows.Forms.Label label60;
         private System.Windows.Forms.Label lb_title_ins_stageb;
         private EF.Controls.LED led_ins_stageb;
-        private System.Windows.Forms.Panel panel28;
-        private System.Windows.Forms.Panel panel29;
         private EF.Controls.Grid grid_ins_stageb;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label7;

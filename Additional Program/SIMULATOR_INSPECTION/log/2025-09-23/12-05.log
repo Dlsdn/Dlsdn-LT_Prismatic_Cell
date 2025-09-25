@@ -1,0 +1,8 @@
+﻿12:51:28.109	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 53905]) Start
+12:51:28.110	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 53906]) Start
+12:51:28.110	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 53908]) Start
+12:51:28.110	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 53907]) Start
+12:51:32.106	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 53974]) Start
+12:51:32.108	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 53975]) Start
+12:51:32.109	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 53976]) Start
+12:51:32.111	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 53977]) Start

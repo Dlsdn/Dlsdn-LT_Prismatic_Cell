@@ -1,0 +1,108 @@
+﻿19:50:19.712	xSocket.OnDisconnection(Client Info[IP : 127.0.0.1, Port : 58102]) Start
+19:55:39.870	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58141]) Start
+19:55:39.871	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58143]) Start
+19:55:39.871	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58142]) Start
+19:55:39.873	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58144]) Start
+19:55:50.139	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+19:55:50.140	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+19:55:50.140	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+19:55:50.140	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+19:55:50.240	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+19:55:50.240	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+19:55:50.240	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+19:55:50.240	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+19:57:43.724	TD_SCAN1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 6,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250923",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250923195710",
+  "type": "td_scan1",
+  "unique_id": [
+    "20250923195710_042"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    42
+  ],
+  "section": 0
+}
+19:57:43.776	TD_SCAN1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 6,
+  "type": "td_scan1"
+}
+19:57:43.797	TD_SCAN1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 6,
+  "type": "td_scan1",
+  "judge": "OK"
+}
+19:57:43.829	TD_SCAN1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 6,
+  "type": "td_scan1",
+  "unit_pos": 1,
+  "unit_no": 42,
+  "judge": "td_scan1",
+  "lot_id": "TB_20250923",
+  "tray_id": "TRAY_20250923195710",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 42,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250923195710_042",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}

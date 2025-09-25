@@ -1,0 +1,462 @@
+﻿##### Module : SEQ, Alarm No : -4
+Sub Module   : 
+Type         : L
+Popup        : X
+Title        : EF DRIVER BLOCK ERROR
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : -3
+Sub Module   : 
+Type         : L
+Popup        : X
+Title        : EF ASYNC THREAD ERROR
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : -2
+Sub Module   : 
+Type         : L
+Popup        : X
+Title        : EF PC DEVICE ERROR
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : -1
+Sub Module   : 
+Type         : L
+Popup        : X
+Title        : EF IO SERVER ERROR
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-X-00] 모터 구동 조건 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 2
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-X-00] 설정한 시간 내 명령 미 완료
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 3
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-X-00] OEM Page 설정값 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 4
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-X-00] 소프트에서 설정한 Limit 값 범위 벗어남
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 6
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-Z-01] 모터 구동 조건 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 7
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-Z-01] 설정한 시간 내 명령 미 완료
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 8
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-Z-01] OEM Page 설정값 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 9
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE-Z-01] 소프트에서 설정한 Limit 값 범위 벗어남
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 101
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE] 구동 명령 조건 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 102
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE] 설정한 시간 내 명령 미 완료
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 103
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE] 레시피 세팅 응답 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 104
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [INS-STAGE] 검사 완료 응답 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 201
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [CTL-Mode] 구동 명령 조건 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 301
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] EMS 버튼 누름 감지
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 302
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] Door 열림 감지
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 303
+Sub Module   : 
+Type         : L
+Popup        : 0
+Title        : [MON-IO] 전장박스 FAN 알람 감지
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 304
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] Main Air#1 압력 낮음(공장단 압력 확인)
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 305
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 메인(MC) 전원 Down
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 306
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] ServoMotor EMG 전원 Down
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 307
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 모터 구동 차단 버튼 활성화 상태
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 308
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] IO 보드 통신 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 309
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] IO 보드 노드 통신 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 310
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 서보모터 노드오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 311
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 서보모터 내부 알람 발생
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 312
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 서보모터 Limit(+) 범위 벗어남
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 313
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] 서보모터 Limit(-) 범위 벗어남
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 314
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] EC FAN Alarm SEOSNR 감지 됨
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 315
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO] EC TEMP SEOSNR 감지 됨
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 701
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO]LONGA 센서 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 702
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO]LONGB 센서 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 703
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO]SHORTA 센서 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 704
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-IO]SHORTB 센서 오프라인
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1001
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [MON-DB] NAS 마리아DB 통신 연결 실패
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1002
+Sub Module   : 
+Type         : L
+Popup        : 0
+Title        : [MON-DB] DB Data 업데이트 오류
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1003
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [SCH] 설정한 시간 내 프로그램 무언정지(이동X) 감지
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1004
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [SCH] Recipe 설정파일 오픈 에러
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 1005
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : [SCH] DB VS 내부정보 CAN ID 불일치
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 
+##### Module : SEQ, Alarm No : 9999
+Sub Module   : 
+Type         : H
+Popup        : 0
+Title        : 소프트웨어 예외처리 알람 발생
+Recovery     : CHECK
+Both I/O     : 
+Message      : 
+Auto Clear   : X
+Condition Or : X
+Condition    : 

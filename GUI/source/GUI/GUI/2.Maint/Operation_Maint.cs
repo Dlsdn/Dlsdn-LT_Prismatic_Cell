@@ -58,7 +58,7 @@ namespace GUI
 
 				#endregion
 				# region Stage Init, Wait, Unload
-				xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.ManualInit, btn_ins_stagea_manual_init, btn_ins_stagea_manual_init.Text);
+				xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.ManualLoad, btn_ins_stagea_manual_init, btn_ins_stagea_manual_init.Text);
 				xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.MoveWait,	btn_ins_stagea_move_wait,	btn_ins_stagea_move_wait.Text);
 				xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.MoveUnloadPos, btn_ins_stagea_move_unload,		btn_ins_stagea_move_unload.Text);
 				#endregion
@@ -189,7 +189,7 @@ namespace GUI
 				switch (strcurrent_pos)
 				{
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.Wait: pn_ins_stagea.Location = m_pt_ins_stagea; break;
-					case gd.SEQ.dMNG_INS_StageA_Current_Position.UnLoad: pn_ins_stagea.Location = m_pt_ins_stagea; break;
+					case gd.SEQ.dMNG_INS_StageA_Current_Position.Unload: pn_ins_stagea.Location = m_pt_ins_stagea; break;
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.Load: pn_ins_stagea.Location = m_pt_ins_stagea; break;
 
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.L4: pn_ins_stagea.Location = new Point(m_pt_ins_stagea.X + 50, m_pt_ins_stagea.Y); break;

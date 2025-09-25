@@ -1,0 +1,102 @@
+﻿18:00:26.123	xTCPIP_Server._Client_Disconnection() Start
+18:00:26.124	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49425)
+18:00:26.125	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49425) End
+18:00:26.125	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:02:10.484	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49450]) Start
+18:02:10.484	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49450]) End
+18:02:57.417	xTCPIP_Server._Client_Disconnection() Start
+18:02:57.417	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49450)
+18:02:57.417	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49450) End
+18:02:57.417	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:03:21.106	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49468]) Start
+18:03:21.106	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49468]) End
+18:03:38.863	xTCPIP_Server._Client_Disconnection() Start
+18:03:38.863	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49468)
+18:03:38.863	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49468) End
+18:03:38.863	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:04:19.109	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49483]) Start
+18:04:19.109	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49483]) End
+18:04:56.496	xTCPIP_Server._Client_Disconnection() Start
+18:04:56.496	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49483)
+18:04:56.496	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49483) End
+18:04:56.496	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:07:26.349	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49520]) Start
+18:07:26.349	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49520]) End
+18:07:46.071	xTCPIP_Server._Client_Disconnection() Start
+18:07:46.071	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49520)
+18:07:46.071	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49520) End
+18:07:46.071	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:08:07.162	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49530]) Start
+18:08:07.162	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49530]) End
+18:09:25.973	xTCPIP_Server._Client_Disconnection() Start
+18:09:25.973	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49530)
+18:09:25.973	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49530) End
+18:09:25.973	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:09:29.513	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49542]) Start
+18:09:29.513	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49542]) End
+18:39:15.118	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:39:15.119	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:39:15.119	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:39:15.119	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:39:16.656	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49758]) Start
+18:39:16.657	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49758]) End
+18:40:01.282	xTCPIP_Server._Client_Disconnection() Start
+18:40:01.283	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49758)
+18:40:01.287	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49758) End
+18:40:01.303	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:40:12.584	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49769]) Start
+18:40:12.584	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49769]) End
+18:44:52.963	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:44:52.965	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:44:52.965	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:44:52.965	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:45:02.071	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49852]) Start
+18:45:02.078	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49852]) End
+18:47:19.198	xTCPIP_Server._Client_Disconnection() Start
+18:47:19.199	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49852)
+18:47:19.204	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49852) End
+18:47:19.231	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:47:23.775	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49868]) Start
+18:47:23.775	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49868]) End
+18:56:09.064	xTCPIP_Server._Client_Disconnection() Start
+18:56:09.064	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49868)
+18:56:09.065	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49868) End
+18:56:09.065	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:56:12.541	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49919]) Start
+18:56:12.542	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49919]) End
+18:59:11.266	xTCPIP_Server._Client_Disconnection() Start
+18:59:11.266	_Client_Disconnection Info(IP : 127.0.0.1, Port : 49919)
+18:59:11.266	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 49919) End
+18:59:11.266	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+18:59:14.713	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49953]) Start
+18:59:14.714	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49953]) End

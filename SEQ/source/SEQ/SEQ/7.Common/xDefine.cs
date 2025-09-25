@@ -15,16 +15,20 @@
         public const int    cIO_DOOR_COUNT                          = 9;
         public const int    cIO_FAN_COUNT                           = 4;
 
+        public const double cDOUBLE_SENSOR_READ_FAIL                = -9999.0;
+
         public const string cLONG_DISPLACEMENTA_JUDGE_OK            = "1111";
         public const string cSHORT_DISPLACEMENTA_JUDGE_OK           = "11111";
+        
+        public const string cSTRING_DECIMAL_PLACE                   = "F3";
 
         public const string cDB_CAN_ID_EXIST						= "1";
         public const string cDB_CAN_ID_NOT_EXIST					= "0";
         public const string cDB_CAN_JUDGE_OK						= "0";
         public const string cDB_CAN_JUDGE_NG						= "1";
-        public const string cDB_CAN_INFO_CLEAR						= "0";
+        public const string cDB_CAN_INFO_CLEAR						= "";
 
-
+        public const string cIMAGE_PATH_CLEAR                       = "";
 
         public const string cJUDGE_NOT_PROCESS_DONE					= "NOT_PROCESS_DONE";        
         public const string cJUDGE_UNKNOWN                          = "UNKNOWN";
@@ -76,8 +80,10 @@
             MON_EC_FAN_ALARM,
             MON_EC_TEMP_ALARM,
             
-            MON_HLG2_SENSOR_OFFLINE = 701,
-            MON_HLG2_SENSOR_ALARM,
+            MON_LONGA_SENSOR_OFFLINE = 701,
+            MON_LONGB_SENSOR_OFFLINE,
+            MON_SHORTA_SENSOR_OFFLINE,
+            MON_SHORTB_SENSOR_OFFLINE,
 
 
             SCH_DB_DISCONNECT = 1001,

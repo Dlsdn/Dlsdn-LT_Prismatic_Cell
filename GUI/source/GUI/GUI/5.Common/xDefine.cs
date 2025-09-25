@@ -27,8 +27,9 @@ namespace GUI
         public const string cDB_CAN_ID_NOT_EXIST            = "0";
         public const string cDB_CAN_JUDGE_OK                = "0";
         public const string cDB_CAN_JUDGE_NG                = "1";
-        public const string cDB_CAN_INFO_CLEAR              = "0";
-       
+        public const string cDB_CAN_INFO_CLEAR              = "";
+        
+
 
         public const string cJUDGE_NOT_PROCESS_DONE         = "NOT_PROCESS_DONE";
 

@@ -1,0 +1,12 @@
+﻿09:40:19.392	xLanguage.Get_Text(Limit_Time) Fail
+Error Message : Key name : Limit_Time
+Key not exist
+Stack Trace :    위치: PRODUCTION_YIELD_MONITORING.xLanguage.Get_Text(String strKey) 파일 D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\PRODUCTION_YIELD_MONITORING\PRODUCTION_YIELD_MONITORING\xLanguage.cs:줄 123
+09:57:56.658	xLanguage.Get_Text(Limit_Time) Fail
+Error Message : Key name : Limit_Time
+Key not exist
+Stack Trace :    위치: PRODUCTION_YIELD_MONITORING.xLanguage.Get_Text(String strKey) 파일 D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\PRODUCTION_YIELD_MONITORING\PRODUCTION_YIELD_MONITORING\xLanguage.cs:줄 123
+09:57:56.688	xLanguage.Get_Text(id) Fail
+Error Message : Key name : id
+Key not exist
+Stack Trace :    위치: PRODUCTION_YIELD_MONITORING.xLanguage.Get_Text(String strKey) 파일 D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\PRODUCTION_YIELD_MONITORING\PRODUCTION_YIELD_MONITORING\xLanguage.cs:줄 123

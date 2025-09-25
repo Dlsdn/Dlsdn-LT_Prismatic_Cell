@@ -1,0 +1,35 @@
+﻿20:14:28.321	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageA) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageA
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:28.917	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageA) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageA
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:30.263	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageB) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageB
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:30.592	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageB) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageB
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:30.920	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageB) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageB
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:31.718	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageA) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageA
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)
+20:14:32.036	xIO._Get_List(SEQ+sSCH_CAN_Info_INS_StageA) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageA
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO._Get_List(String strName)

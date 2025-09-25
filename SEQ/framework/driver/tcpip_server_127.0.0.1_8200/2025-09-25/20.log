@@ -1,0 +1,39 @@
+﻿20:03:42.008	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:03:42.012	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:06:07.062	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:06:07.065	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:06:07.099	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60258]) Start
+20:06:07.103	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60258]) End
+20:07:39.667	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:07:39.669	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:07:39.704	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60270]) Start
+20:07:39.707	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60270]) End
+20:10:09.792	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:10:09.795	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:10:09.819	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60287]) Start
+20:10:09.821	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60287]) End
+20:10:55.164	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:10:55.167	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:10:55.205	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60299]) Start
+20:10:55.210	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60299]) End
+20:11:00.279	xTCPIP_Server._Client_Disconnection() Start
+20:11:00.279	_Client_Disconnection Info(IP : 127.0.0.1, Port : 60299)
+20:11:00.283	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 60299) End
+20:11:00.283	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+20:11:12.604	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60309]) Start
+20:11:12.604	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60309]) End
+20:14:19.449	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:14:19.452	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:14:19.464	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60325]) Start
+20:14:19.466	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60325]) End
+20:24:02.570	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:24:02.573	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:24:03.059	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60462]) Start
+20:24:03.061	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60462]) End
+20:25:31.793	xTCPIP_Server._Bind(127.0.0.1, 8200) Start
+20:25:31.796	xTCPIP_Server._Bind(127.0.0.1, 8200) End
+20:25:31.832	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60476]) Start
+20:25:31.834	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60476]) End

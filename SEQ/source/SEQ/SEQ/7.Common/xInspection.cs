@@ -81,10 +81,10 @@ namespace SEQ
 					xInspection_Data.Set_Start(piFactory);
 
 					m_brun_mode = piFactory._Get_Handle_Start()._Get_Module_Run_Mode();
-					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA,	OnTCP_Receive_Opening_RadiusA);
-					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB,	OnTCP_Receive_Opening_RadiusB);
-					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC,		OnTCP_Receive_Telecentric);
-					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN,		OnTCP_Receive_3D_LINE_SCAN); 
+					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1,	OnTCP_Receive_Opening_RadiusA);
+					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1,	OnTCP_Receive_Opening_RadiusB);
+					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1,		OnTCP_Receive_Telecentric);
+					Connection(m_brun_mode, xInspection_Data.teINSPECTION_MODULE.TD_SCAN1,		OnTCP_Receive_3D_LINE_SCAN); 
 					
 					Config_Parameter_Update();
 
@@ -186,10 +186,10 @@ namespace SEQ
 		{
 			switch ((xInspection_Data.teINSPECTION_MODULE)Enum.Parse(typeof(xInspection_Data.teINSPECTION_MODULE), strTitle))
 			{
-				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:		m_io._Set(gi.me.dMNG_Opening_RadiusA_Communication,	gd.me.dMNG_Opening_RadiusA_Communication.Online);	break;
-				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:		m_io._Set(gi.me.dMNG_Opening_RadiusB_Communication,	gd.me.dMNG_Opening_RadiusB_Communication.Online);	break;
-				case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:			m_io._Set(gi.me.dMNG_Telecentric_Communication,		gd.me.dMNG_Telecentric_Communication.Online);		break;
-				case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:			m_io._Set(gi.me.dMNG_3D_Line_Scan_Communication,	gd.me.dMNG_3D_Line_Scan_Communication.Online);		break;
+				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:		m_io._Set(gi.me.dMNG_INS_StageA_Communication,	gd.me.dMNG_INS_StageA_Communication.Online);	break;
+				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:		m_io._Set(gi.me.dMNG_INS_StageA_Communication,	gd.me.dMNG_INS_StageA_Communication.Online);	break;
+				case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:			m_io._Set(gi.me.dMNG_INS_StageA_Communication,	gd.me.dMNG_INS_StageA_Communication.Online);	break;
+				case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:		m_io._Set(gi.me.dMNG_INS_StageB_Communication,	gd.me.dMNG_INS_StageB_Communication.Online);	break;
 				
 			}
 		}
@@ -198,10 +198,10 @@ namespace SEQ
 		{
 			switch ((xInspection_Data.teINSPECTION_MODULE)Enum.Parse(typeof(xInspection_Data.teINSPECTION_MODULE), strTitle))
 			{
-				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:		m_io._Set(gi.me.dMNG_Opening_RadiusA_Communication,		gd.me.dMNG_Opening_RadiusA_Communication.Offline);	break;
-				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:		m_io._Set(gi.me.dMNG_Opening_RadiusB_Communication,		gd.me.dMNG_Opening_RadiusB_Communication.Offline);	break;
-				case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:			m_io._Set(gi.me.dMNG_Telecentric_Communication,			gd.me.dMNG_Telecentric_Communication.Offline);		break;
-				case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:			m_io._Set(gi.me.dMNG_3D_Line_Scan_Communication,		gd.me.dMNG_3D_Line_Scan_Communication.Online);		break;
+				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:		m_io._Set(gi.me.dMNG_INS_StageA_Communication,		gd.me.dMNG_INS_StageA_Communication.Offline);	break;
+				case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:		m_io._Set(gi.me.dMNG_INS_StageA_Communication,		gd.me.dMNG_INS_StageA_Communication.Offline);	break;
+				case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:			m_io._Set(gi.me.dMNG_INS_StageA_Communication,		gd.me.dMNG_INS_StageA_Communication.Offline);	break;
+				case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:		m_io._Set(gi.me.dMNG_INS_StageB_Communication,		gd.me.dMNG_INS_StageB_Communication.Online);	break;
 			}
 		}
 
@@ -466,7 +466,7 @@ namespace SEQ
 		{
 			try
 			{
-				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA);
+				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1);
 			}
 			catch (Exception ex)
 			{
@@ -478,7 +478,7 @@ namespace SEQ
 		{
 			try
 			{
-				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB);
+				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1);
 			}
 			catch (Exception ex)
 			{
@@ -490,7 +490,7 @@ namespace SEQ
 		{
 			try
 			{
-				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC);
+				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1);
 			}
 			catch (Exception ex)
 			{
@@ -502,7 +502,7 @@ namespace SEQ
 		{
 			try
 			{
-				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN);
+				Parsing_TCP_Receive_Data(abyData, xInspection_Data.teINSPECTION_MODULE.TD_SCAN1);
 			}
 			catch (Exception ex)
 			{
@@ -585,9 +585,9 @@ namespace SEQ
 
 								switch (teModule)
 								{
-									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:
+									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:
 										{
-                                            #region SIDE1
+                                            #region OPEN_RA
                                             JSON_SECTION_PROCESS_DONE json = (JSON_SECTION_PROCESS_DONE)oresult;
 
 											tsTIMEOUT_KEY tstimeout = new tsTIMEOUT_KEY();
@@ -603,7 +603,7 @@ namespace SEQ
 												if (insp_judge.unit_no == 0 ||
 													insp_judge.unique_id.IndexOf("empty", StringComparison.CurrentCultureIgnoreCase) >= 0) continue;
 
-												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, insp_judge.reason.ToUpper(), out strreason_conversion);
+												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, insp_judge.reason.ToUpper(), out strreason_conversion);
 												else strreason_conversion = "OK";
 
 												tsinspection_data = xInspection_Data.Data_Get_UniqueID(insp_judge.unique_id);
@@ -611,13 +611,16 @@ namespace SEQ
 												xDB.Queue_Enqueue_Update(tsinspection_data.strtable, tsinspection_data.strcan_id,
 																			 new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.JUDGE_OPENING_RADIUS_A, xDB.teDB_FIELD.REASON_OPENING_RADIUS_A, xDB.teDB_FIELD.REASON_OPENING_RADIUS_A_DETAIL },
 																			 new List<string> { insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason.ToUpper() });
+												
+												m_io._Set(gi.me.sSCH_Open_RA_Image_Path, insp_judge.image_path ?? "");
+												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason, insp_judge.image_path);
 											}
 											#endregion
 										}
 										break;
-									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:
+									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:
 										{
-											#region SIDE2
+											#region OPEN_RB
 											JSON_SECTION_PROCESS_DONE json = (JSON_SECTION_PROCESS_DONE)oresult;
 
 											tsTIMEOUT_KEY tstimeout = new tsTIMEOUT_KEY();
@@ -633,7 +636,7 @@ namespace SEQ
 												if (insp_judge.unit_no == 0 ||
 													insp_judge.unique_id.IndexOf("empty", StringComparison.CurrentCultureIgnoreCase) >= 0) continue;
 
-												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, insp_judge.reason.ToUpper(), out strreason_conversion);
+												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, insp_judge.reason.ToUpper(), out strreason_conversion);
 												else strreason_conversion = "OK";
 
 												tsinspection_data = xInspection_Data.Data_Get_UniqueID(insp_judge.unique_id);
@@ -641,13 +644,16 @@ namespace SEQ
 												xDB.Queue_Enqueue_Update(tsinspection_data.strtable, tsinspection_data.strcan_id,
 																			 new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.JUDGE_OPENING_RADIUS_B, xDB.teDB_FIELD.REASON_OPENING_RADIUS_B, xDB.teDB_FIELD.REASON_OPENING_RADIUS_B_DETAIL },
 																			 new List<string> { insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason.ToUpper() });
+
+												m_io._Set(gi.me.sSCH_Open_RB_Image_Path, insp_judge.image_path ?? "");
+												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason, insp_judge.image_path);
 											}
 											#endregion
 										}
 										break;
-									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:
+									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:
 										{
-                                            #region BOTTOM
+                                            #region TELECENTRIC
                                             JSON_SECTION_PROCESS_DONE json = (JSON_SECTION_PROCESS_DONE)oresult;
 
 											tsTIMEOUT_KEY tstimeout = new tsTIMEOUT_KEY();
@@ -664,7 +670,7 @@ namespace SEQ
 											{
 												npos++;
 
-												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, insp_judge.reason.ToUpper(), out strreason_conversion);
+												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, insp_judge.reason.ToUpper(), out strreason_conversion);
 												else strreason_conversion = "OK";
 
 												tsinspection_data = xInspection_Data.Data_Get_UniqueID(insp_judge.unique_id);
@@ -674,16 +680,16 @@ namespace SEQ
 																			 new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.JUDGE_TELECENTRIC, xDB.teDB_FIELD.REASON_TELECENTRIC, xDB.teDB_FIELD.REASON_TELECENTRIC_DETAIL },
 																			 new List<string> { insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason.ToUpper() });
 
-
-												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason);
+												m_io._Set(gi.me.sSCH_Telecentric_Image_Path, insp_judge.image_path ?? "");
+												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason, insp_judge.image_path);
 
 											}
 											#endregion
 										}
 										break;
-									case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:
+									case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:
 										{
-											#region TOP
+											#region 3D LINE SCAN
 											JSON_SECTION_PROCESS_DONE json = (JSON_SECTION_PROCESS_DONE)oresult;
 
 											tsTIMEOUT_KEY tstimeout = new tsTIMEOUT_KEY();
@@ -700,7 +706,7 @@ namespace SEQ
 											{
 												ncount++;
 
-												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN, insp_judge.reason.ToUpper(), out strreason_conversion);
+												if (insp_judge.reason.ToUpper() != "OK") Reason_Name_To_Count_Update(xInspection_Data.teINSPECTION_MODULE.TD_SCAN1, insp_judge.reason.ToUpper(), out strreason_conversion);
 												else strreason_conversion = "OK";
 
 												tsinspection_data = xInspection_Data.Data_Get_UniqueID(insp_judge.unique_id);
@@ -709,7 +715,7 @@ namespace SEQ
 																			 new List<xDB.teDB_FIELD> { xDB.teDB_FIELD.JUDGE_3D_LINE_SCAN, xDB.teDB_FIELD.REASON_3D_LINE_SCAN, xDB.teDB_FIELD.REASON_3D_LINE_SCAN_DETAIL },
 																			 new List<string> { insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason.ToUpper()});
 
-												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason);
+												xInspection_Data.Data_Update_UniqueID_To_Judge1(insp_judge.unique_id, teModule, insp_judge.judge, strreason_conversion.ToUpper(), insp_judge.reason, insp_judge.image_path);
 
 											}
 											#endregion
@@ -790,10 +796,10 @@ namespace SEQ
 								
 								switch (key_value.Key.temodule)
 								{
-                                    case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:
-									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:
-									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:
-                                    case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:
+                                    case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:
+									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:
+									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:
+                                    case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:
 										m_alarm._Set_Post((int)xDefine.teALARM_NO.MNG_INS_STAGE_TIMEOUT_GRAB_DONE, string.Format("{0} : _seq[{1}]", key_value.Key.temodule, key_value.Key.unseq_no));
                                         xCommon.SEQ_Abort(gi.me.dMNG_INS_StageA_Status);
 
@@ -835,10 +841,10 @@ namespace SEQ
 								
 								switch (key_value.Key.temodule)
 								{
-									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:
-									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:			
-									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:			
-									case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:				
+									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:
+									case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:			
+									case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:			
+									case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:				
 										m_alarm._Set_Post((int)xDefine.teALARM_NO.MNG_INS_STAGE_TIMEOUT_RECIPE_ACK,	string.Format("{0} : _seq[{1}]", key_value.Key.temodule, key_value.Key.unseq_no)); break;									
 								}
 
@@ -939,10 +945,10 @@ namespace SEQ
 					m_xpath._Is_File(m_strpath_file_reason_register) > 0)
 				{
 					List<xInspection_Data.teINSPECTION_MODULE> ltinspection_module = new List<xInspection_Data.teINSPECTION_MODULE>();
-					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA);
-					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB);
-					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC);
-					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN);
+					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1);
+					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1);
+					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1);
+					ltinspection_module.Add(xInspection_Data.teINSPECTION_MODULE.TD_SCAN1);
 					
 					List<int> ltsection_no = new List<int>();
 					ltsection_no.Add(-1);
@@ -1064,12 +1070,12 @@ namespace SEQ
 						return;
 					}
 
-					xInspection_Data.teINSPECTION_MODULE temodule_name = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC;
+					xInspection_Data.teINSPECTION_MODULE temodule_name = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1;
 
-					if		(teModule == xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA)		temodule_name = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA;
-					else if (teModule == xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB)		temodule_name = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB;
-					else if (teModule == xInspection_Data.teINSPECTION_MODULE.TELECENTRIC)			temodule_name = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC;
-					else if (teModule == xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN)			temodule_name = xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN;
+					if		(teModule == xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1)		temodule_name = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1;
+					else if (teModule == xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1)		temodule_name = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1;
+					else if (teModule == xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1)			temodule_name = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1;
+					else if (teModule == xInspection_Data.teINSPECTION_MODULE.TD_SCAN1)			temodule_name = xInspection_Data.teINSPECTION_MODULE.TD_SCAN1;
 
 					if (m_dtid_to_io_count_index.ContainsKey(temodule_name.ToString()) == true)
 					{
@@ -1087,10 +1093,10 @@ namespace SEQ
 						List<string> ltcount = new List<string>();
 						switch (temodule_name)
 						{
-							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:	ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Opening_RadiusA);	break;
-							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:	ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Opening_RadiusB);	break;
-							case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:		ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Telecentric);		break;
-							case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:		ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_3D_Line_Scan);		break;
+							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:	ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Opening_RadiusA);	break;
+							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:	ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Opening_RadiusB);	break;
+							case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:		ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_Telecentric);		break;
+							case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:		ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_3D_Line_Scan);		break;
 							default: ltcount = m_io._Get_List(gi.me.lINS_Reason_Count_3D_Line_Scan); break;
 						}
 
@@ -1102,10 +1108,10 @@ namespace SEQ
 
 						switch (temodule_name)
 						{
-							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:	m_io._Set_List(gi.me.lINS_Reason_Count_Opening_RadiusA,		nio_count_index, ncount.ToString()); break;
-							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:	m_io._Set_List(gi.me.lINS_Reason_Count_Opening_RadiusB,		nio_count_index, ncount.ToString()); break;
-							case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:		m_io._Set_List(gi.me.lINS_Reason_Count_Telecentric,			nio_count_index, ncount.ToString()); break;
-							case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:		m_io._Set_List(gi.me.lINS_Reason_Count_3D_Line_Scan,		nio_count_index, ncount.ToString()); break;
+							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:	m_io._Set_List(gi.me.lINS_Reason_Count_Opening_RadiusA,		nio_count_index, ncount.ToString()); break;
+							case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:	m_io._Set_List(gi.me.lINS_Reason_Count_Opening_RadiusB,		nio_count_index, ncount.ToString()); break;
+							case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:		m_io._Set_List(gi.me.lINS_Reason_Count_Telecentric,			nio_count_index, ncount.ToString()); break;
+							case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:		m_io._Set_List(gi.me.lINS_Reason_Count_3D_Line_Scan,		nio_count_index, ncount.ToString()); break;
 							default: m_io._Set_List(gi.me.lINS_Reason_Count_3D_Line_Scan, nio_count_index, ncount.ToString()); break;
 						}
 					}

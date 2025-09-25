@@ -43,17 +43,17 @@
 	
 																															<!-- Option : 1st[Add], 2nd[Bit No] -->
 	<real		type="di"	name="diIO_MC_On_1"								online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,00"/>
-	<real		type="di"	name="diIO_MC_On_2"								online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,01"/>
+	<real		type="di"	name="diIO_Spare_001"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,01"/>
 	<real		type="di"	name="diIO_EC1_Temp_Alarm"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,02"/>
 	<real		type="di"	name="diIO_EC1_Fan_Alarm_1"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,03"/>
 	<real		type="di"	name="diIO_EC1_Fan_Alarm_2"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,04"/>
-	<real		type="di"	name="diIO_EC1_Fan_Alarm_3"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,05"/>
-	<real		type="di"	name="diIO_EC1_Fan_Alarm_4"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,06"/>
+	<real		type="di"	name="diIO_Spare_005"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,05"/>
+	<real		type="di"	name="diIO_Spare_006"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,06"/>
 	<real		type="di"	name="diIO_Spare_007"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,07"/>
-	<real		type="di"	name="diIO_Spare_008"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,08"/>
-	<real		type="di"	name="diIO_Switch_Start"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,09"/>
+	<real		type="di"	name="diIO_Switch_Start1"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,08"/>
+	<real		type="di"	name="diIO_Switch_Start2"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,09"/>
 	<real		type="di"	name="diIO_Switch_Stop"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,10"/>
-	<real		type="di"	name="diIO_Switch_Reset"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,11"/>
+	<real		type="di"	name="diIO_Spare_011"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,11"/>
 	<real		type="di"	name="diIO_Spare_012"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,12"/>
 	<real		type="di"	name="diIO_Safety_Teach_Mode"					online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,13"/>
 	<real		type="di"	name="diIO_Safety_Key_Control_Enable"			online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="00,14"/>
@@ -82,8 +82,8 @@
 	<real		type="di"	name="diIO_INS_StageA_Align_FWD_2"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,02"/>
 	<real		type="di"	name="diIO_INS_StageA_Align_BWD_2"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,03"/>
 	<real		type="di"	name="diIO_INS_StageA_Mat_Detect"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,04"/>
-	<real		type="di"	name="diIO_Spare_037"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,05"/>
-	<real		type="di"	name="diIO_Spare_038"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,06"/>
+	<real		type="di"	name="diIO_INS_StageA_Vacuum_1"					online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,05"/>
+	<real		type="di"	name="diIO_INS_StageA_Vacuum_2"					online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,06"/>
 	<real		type="di"	name="diIO_Spare_039"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,07"/>
 	<real		type="di"	name="diIO_Spare_040"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,08"/>
 	<real		type="di"	name="diIO_Spare_041"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,09"/>
@@ -94,13 +94,13 @@
 	<real		type="di"	name="diIO_Spare_046"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,14"/>
 	<real		type="di"	name="diIO_Spare_047"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="02,15"/>
 	
-	<real		type="di"	name="diIO_INS_StageB_Align_FWD_1"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,00"/>
-	<real		type="di"	name="diIO_INS_StageB_Align_BWD_1"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,01"/>
-	<real		type="di"	name="diIO_INS_StageB_Align_FWD_2"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,02"/>
-	<real		type="di"	name="diIO_INS_StageB_Align_BWD_2"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,03"/>
-	<real		type="di"	name="diIO_INS_StageB_Mat_Detect"				online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,04"/>
-	<real		type="di"	name="diIO_Spare_053"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,05"/>
-	<real		type="di"	name="diIO_Spare_054"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,06"/>
+	<real		type="di"	name="diIO_Spare_048"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,00"/>
+	<real		type="di"	name="diIO_Spare_049"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,01"/>
+	<real		type="di"	name="diIO_Spare_050"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,02"/>
+	<real		type="di"	name="diIO_Spare_051"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,03"/>
+	<real		type="di"	name="diIO_Spare_052"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,04"/>
+	<real		type="di"	name="diIO_INS_StageB_Vacuum_1"					online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,05"/>
+	<real		type="di"	name="diIO_INS_StageB_Vacuum_2"					online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,06"/>
 	<real		type="di"	name="diIO_Spare_055"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,07"/>
 	<real		type="di"	name="diIO_Spare_056"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,08"/>
 	<real		type="di"	name="diIO_Spare_057"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="03,09"/>
@@ -244,8 +244,8 @@
 	<real		type="di"	name="diIO_EC2_Temp_Alarm"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,11"/>
 	<real		type="di"	name="diIO_EC2_Fan_Alarm_1"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,12"/>
 	<real		type="di"	name="diIO_EC2_Fan_Alarm_2"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,13"/>
-	<real		type="di"	name="diIO_EC2_Fan_Alarm_3"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,14"/>
-	<real		type="di"	name="diIO_EC2_Fan_Alarm_4"						online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,15"/>
+	<real		type="di"	name="diIO_Spare_190"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,14"/>
+	<real		type="di"	name="diIO_Spare_191"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="16,15"/>
 	
 	<real		type="di"	name="diIO_Spare_192"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="22,00"/>
 	<real		type="di"	name="diIO_Spare_193"							online_identifier=""	descriptor="Off_On"				unit=""										log_list=""		option="22,01"/>
@@ -370,8 +370,8 @@
 	<real		type="do"	name="doIO_INS_StageA_Align_BWD"				online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,00"/>
 	<real		type="do"	name="doIO_INS_StageA_Align_FWD"				online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,01"/>
 	<real		type="do"	name="doIO_Spare_018"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,02"/>
-	<real		type="do"	name="doIO_Spare_019"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,03"/>
-	<real		type="do"	name="doIO_Spare_020"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,04"/>
+	<real		type="do"	name="doIO_INS_StageA_Vacuum_1"					online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,03"/>
+	<real		type="do"	name="doIO_INS_StageA_Vacuum_2"					online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,04"/>
 	<real		type="do"	name="doIO_Spare_021"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,05"/>
 	<real		type="do"	name="doIO_Spare_022"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,06"/>
 	<real		type="do"	name="doIO_Spare_023"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,07"/>
@@ -384,11 +384,11 @@
 	<real		type="do"	name="doIO_Spare_030"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,14"/>
 	<real		type="do"	name="doIO_Spare_031"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="06,15"/>
 				
-	<real		type="do"	name="doIO_INS_StageB_Align_BWD"				online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,00"/>
-	<real		type="do"	name="doIO_INS_StageB_Align_FWD"				online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,01"/>
+	<real		type="do"	name="doIO_Spare_032"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,00"/>
+	<real		type="do"	name="doIO_Spare_033"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,01"/>
 	<real		type="do"	name="doIO_Spare_034"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,02"/>
-	<real		type="do"	name="doIO_Spare_035"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,03"/>
-	<real		type="do"	name="doIO_Spare_036"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,04"/>
+	<real		type="do"	name="doIO_INS_StageB_Vacuum_1"					online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,03"/>
+	<real		type="do"	name="doIO_INS_StageB_Vacuum_2"					online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,04"/>
 	<real		type="do"	name="doIO_Spare_037"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,05"/>
 	<real		type="do"	name="doIO_Spare_038"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,06"/>
 	<real		type="do"	name="doIO_Spare_039"							online_identifier=""	descriptor="Off_On"				unit=""		record=""	record_folder=""	log_list=""		option="07,07"/>

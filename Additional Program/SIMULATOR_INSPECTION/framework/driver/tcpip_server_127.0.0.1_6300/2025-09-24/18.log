@@ -1,0 +1,114 @@
+﻿18:25:27.948	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:25:27.949	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:25:27.949	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:25:27.949	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:25:29.583	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49210]) Start
+18:25:29.585	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49210]) End
+18:28:46.629	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:28:46.630	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:28:46.630	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:28:46.630	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:28:48.165	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49230]) Start
+18:28:48.167	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49230]) End
+18:29:50.185	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:29:50.185	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:29:50.185	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:29:50.185	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:29:51.919	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49242]) Start
+18:29:51.921	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49242]) End
+18:30:16.264	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:30:16.264	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:30:16.264	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:30:16.264	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:30:17.990	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49255]) Start
+18:30:17.991	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49255]) End
+18:33:50.099	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:33:50.099	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:33:50.099	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:33:50.099	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:33:51.709	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49280]) Start
+18:33:51.711	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49280]) End
+18:34:37.627	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:34:37.627	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:34:37.627	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:34:37.627	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:34:39.225	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49291]) Start
+18:34:39.227	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49291]) End
+18:35:53.916	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:35:53.917	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:35:53.917	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:35:53.917	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:35:55.496	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49355]) Start
+18:35:55.499	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49355]) End
+18:36:52.554	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:36:52.555	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:36:52.555	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:36:52.555	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:36:54.067	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49364]) Start
+18:36:54.069	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49364]) End
+18:37:34.278	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:37:34.278	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:37:34.278	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:37:34.278	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:37:35.849	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49382]) Start
+18:37:35.851	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49382]) End
+18:39:03.180	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:39:03.181	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:39:03.181	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:39:03.181	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:39:04.898	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49395]) Start
+18:39:04.900	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49395]) End
+18:40:42.066	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:40:42.067	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:40:42.067	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:40:42.067	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:40:43.668	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49411]) Start
+18:40:43.670	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49411]) End
+18:41:42.091	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:41:42.092	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:41:42.092	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:41:42.092	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:41:43.617	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49423]) Start
+18:41:43.619	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49423]) End
+18:42:35.577	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:42:35.577	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:42:35.577	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:42:35.577	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:42:37.208	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49434]) Start
+18:42:37.210	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49434]) End
+18:43:26.481	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:43:26.482	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:43:26.482	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:43:26.482	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:43:28.023	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49448]) Start
+18:43:28.026	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49448]) End
+18:45:30.394	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:45:30.394	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:45:30.394	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:45:30.394	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:45:32.147	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49462]) Start
+18:45:32.149	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49462]) End
+18:45:55.521	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:45:55.522	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:45:55.522	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:45:55.522	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:45:57.056	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49471]) Start
+18:45:57.058	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49471]) End
+18:46:45.633	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:46:45.633	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:46:45.633	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:46:45.633	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:46:47.160	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49480]) Start
+18:46:47.163	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49480]) End
+18:47:54.645	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:47:54.646	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:47:54.646	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:47:54.646	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:47:56.285	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49496]) Start
+18:47:56.287	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49496]) End
+18:50:39.580	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+18:50:39.581	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+18:50:39.581	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+18:50:39.581	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+18:50:41.334	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49513]) Start
+18:50:41.336	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 49513]) End

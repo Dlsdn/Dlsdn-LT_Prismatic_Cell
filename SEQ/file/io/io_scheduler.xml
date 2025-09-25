@@ -51,7 +51,7 @@
 	<virtual	type="d"	name="dSCH_Complete_Telecentric"								default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
 	<virtual	type="d"	name="dSCH_Complete_3D_Scan"									default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
 	
-	<virtual	type="l"	name="lSCH_CAN_Info_DB_Sync_Table"								default_value=""				size="2"														record="Yes"	record_folder="sch"						option=""/>
+	<virtual	type="l"	name="lSCH_CAN_Info_DB_Sync_Table"								default_value=""				size="7"														record="Yes"	record_folder="sch"						option=""/>
 	<virtual	type="d"	name="dSCH_DB_Sync_Data_Update"									default_value="No"				descriptor="No_Yes"							unit=""				record=""		record_folder=""		log_list=""		option=""/>
 	<virtual	type="l"	name="lSCH_DB_Sync_Data"										default_value="0"				size="60"														record=""		record_folder=""						option=""/>
 	<virtual	type="d"	name="dCFG_SCH_BCR_Scan"										default_value=""				descriptor="No_Yes"							unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
@@ -69,7 +69,10 @@
 	<virtual	type="d"	name="dSCH_Manual_DB_Move_Source"								default_value=""				descriptor="DB_MOVE"						unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
 	<virtual	type="d"	name="dSCH_Manual_DB_Move_Target"								default_value=""				descriptor="DB_MOVE"						unit=""				record=""		record_folder="sch"		log_list=""		option=""/>
 	
-	
+	<!-- Save Image -->
+	<virtual	type="s"	name="sSCH_Open_RA_Image_Path"									default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sSCH_Telecentric_Image_Path"								default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
+	<virtual	type="s"	name="sSCH_Open_RB_Image_Path"									default_value=""				length="0"									unit=""				record="Yes"	record_folder="sch"		log_list=""		option=""/>
 	
 	<!-- TACT -->
 	<virtual	type="a"	name="aSCH_INS_Stage_TACT_StartMeasurement_LongA"				default_value=""				min="0"		max="99999999"		decimal="3"		unit="msec"			record=""		record_folder=""		log_list=""		option=""/>

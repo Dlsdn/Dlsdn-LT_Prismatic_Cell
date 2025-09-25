@@ -19,6 +19,10 @@
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml"/>
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_r2405_rtex.xml"/>
 
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_measurement_long_a.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_measurement_long_b.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_measurement_short_a.xml"/>
+	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_driver_measurement_short_b.xml"/>
 	
 
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_sequence_svm.xml"/>
@@ -29,7 +33,6 @@
 	
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_control_mode.xml"/>
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_monitor_eqp.xml"/>
-	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_monitor_reason.xml"/>
 	
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_scheduler.xml"/>
 	<file_module_link_io			module="SEQ"				file="..\SEQ\file\io\io_simulation.xml"/>
@@ -48,7 +51,7 @@
 		
 	<screen				load="Yes"	name="Side_Main"			module="SEQ"	x="1770"	y="80"		level="0"	interlock=""	navi="dNavi_Top,Main"							dll="bin\GUI"				namespace="GUI"					class="Side_Main"					option=""/>
 	<screen				load="Yes"	name="OP_Main"				module="SEQ"	x="0"		y="80"		level="0"	interlock=""	navi="dNavi_Top,Main,dNavi_Side_Main,Main"		dll="bin\GUI"				namespace="GUI"					class="Operation_Main"				option="..\SEQ\file\cfg\reason_register.ini,..\SEQ\file\cfg\reason_priority.cfg"/>
-	<screen				load="No"	name="OP_Main_DB_Sync"		module="SEQ"	x="0"		y="80"		level="2"	interlock=""	navi="dNavi_Top,Main,dNavi_Side_Main,DBSync"	dll="bin\GUI"				namespace="GUI"					class="Operation_DB_Sync"			option=""/>
+	<screen				load="Yes"	name="OP_Main_DB_Sync"		module="SEQ"	x="0"		y="80"		level="2"	interlock=""	navi="dNavi_Top,Main,dNavi_Side_Main,DBSync"	dll="bin\GUI"				namespace="GUI"					class="Operation_DB_Sync"			option=""/>
 	<screen				load="No"	name="OP_Image_Monitor"		module="SEQ"	x="1920"	y="0"		level="0"	interlock=""	navi="dPopup_Image_Monitor,Show"				dll="bin\GUI"				namespace="GUI"					class="Operation_Image_Monitor"		option="E:\VisionSys\INSPECT,..\SEQ\file\cfg\inspection_data.json"/>
 		
 		

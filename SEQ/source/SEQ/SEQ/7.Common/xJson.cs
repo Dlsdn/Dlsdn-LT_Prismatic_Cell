@@ -87,6 +87,7 @@ namespace SEQ
 		public double can_beading_length				{ get; set; }      
 		public string can_length						{ get; set; }
 		public string datacode_datacode					{ get; set; }
+		public string image_path						{ get; set; }
 	}
 
 	public class JSON_SECTION_PROCESS_DONE
@@ -99,7 +100,7 @@ namespace SEQ
 		public string judge						{ get; set; }
 		public string lot_id					{ get; set; }
 		public string tray_id					{ get; set; }
-		public int section						{ get; set; }
+		public int section						{ get; set; }	
 		public List<INSPECTION_JUDGE> judges	{ get; set; }
 	}
 

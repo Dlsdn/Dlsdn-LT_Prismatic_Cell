@@ -37,7 +37,6 @@ namespace GUI
             this.tmr_reason = new System.Windows.Forms.Timer(this.components);
             this.btn_cylinder = new System.Windows.Forms.Button();
             this.btn_setting = new System.Windows.Forms.Button();
-            this.grid_yield = new EF.Controls.Grid();
             this.btn_yield_reset = new System.Windows.Forms.Button();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.pictureBox_model = new System.Windows.Forms.PictureBox();
@@ -79,25 +78,17 @@ namespace GUI
             this.lb_total_ng_box = new System.Windows.Forms.Label();
             this.lb_total_ok_box = new System.Windows.Forms.Label();
             this.gb_yield = new System.Windows.Forms.GroupBox();
-            this.btn_popup_tact = new System.Windows.Forms.Button();
             this.btn_door_status = new System.Windows.Forms.Button();
-            this.button24 = new System.Windows.Forms.Button();
-            this.bufferedImageViewer2 = new GUI.BufferedImageViewer();
-            this.bufferedImageViewer1 = new GUI.BufferedImageViewer();
-            this.button23 = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.panel22 = new System.Windows.Forms.Panel();
             this.pn_3d_scan_inspection = new System.Windows.Forms.Panel();
             this.pictureBox4 = new System.Windows.Forms.PictureBox();
             this.pn_ins_stageb = new System.Windows.Forms.Panel();
-            this.label57 = new System.Windows.Forms.Label();
-            this.label58 = new System.Windows.Forms.Label();
-            this.label60 = new System.Windows.Forms.Label();
+            this.lb_ins_stageb_motor = new System.Windows.Forms.Label();
+            this.lb_ins_stageb_pos = new System.Windows.Forms.Label();
             this.lb_title_ins_stageb = new System.Windows.Forms.Label();
             this.led_ins_stageb = new EF.Controls.LED();
-            this.panel28 = new System.Windows.Forms.Panel();
-            this.panel29 = new System.Windows.Forms.Panel();
-            this.grid1 = new EF.Controls.Grid();
+            this.grid_ins_stageb = new EF.Controls.Grid();
             this.pn_openr_a_inspection = new System.Windows.Forms.Panel();
             this.pictureBox11 = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
@@ -127,25 +118,23 @@ namespace GUI
             this.grid_ins_stagea = new EF.Controls.Grid();
             this.pictureBox3 = new System.Windows.Forms.PictureBox();
             this.led_tray_transfer_up = new EF.Controls.LED();
-            this.grid_short_displacement_result = new EF.Controls.Grid();
-            this.button26 = new System.Windows.Forms.Button();
-            this.button25 = new System.Windows.Forms.Button();
-            this.bufferedImageViewer3 = new GUI.BufferedImageViewer();
-            this.pic_side1_0_01 = new GUI.BufferedImageViewer();
-            this.grid_long_displacement_result = new EF.Controls.Grid();
-            ((System.ComponentModel.ISupportInitialize)(this.grid_yield)).BeginInit();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.btn_ins_stageb_manual_init = new System.Windows.Forms.Button();
+            this.btn_ins_stagea_manual_init = new System.Windows.Forms.Button();
+            this.pic_open_ra = new EF.Controls.PictureBox_Extend();
+            this.pic_open_rb = new EF.Controls.PictureBox_Extend();
+            this.pic_telecentric = new EF.Controls.PictureBox_Extend();
+            this.grid_measurement_result = new EF.Controls.Grid();
             this.groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_model)).BeginInit();
             this.gb_system_operation.SuspendLayout();
             this.gb_system_mode.SuspendLayout();
             this.gb_lot_control.SuspendLayout();
             this.gb_yield.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer2)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer1)).BeginInit();
             this.panel22.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
             this.pn_ins_stageb.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.grid1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.grid_ins_stageb)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -156,10 +145,8 @@ namespace GUI
             this.pn_ins_stagea.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.grid_ins_stagea)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.grid_short_displacement_result)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pic_side1_0_01)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.grid_long_displacement_result)).BeginInit();
+            this.groupBox1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.grid_measurement_result)).BeginInit();
             this.SuspendLayout();
             // 
             // tmr_update
@@ -179,7 +166,7 @@ namespace GUI
             this.btn_cylinder.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_cylinder.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_cylinder.ForeColor = System.Drawing.Color.Yellow;
-            this.btn_cylinder.Location = new System.Drawing.Point(728, 862);
+            this.btn_cylinder.Location = new System.Drawing.Point(1432, 679);
             this.btn_cylinder.Name = "btn_cylinder";
             this.btn_cylinder.Size = new System.Drawing.Size(199, 32);
             this.btn_cylinder.TabIndex = 2004;
@@ -193,7 +180,7 @@ namespace GUI
             this.btn_setting.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_setting.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_setting.ForeColor = System.Drawing.Color.Yellow;
-            this.btn_setting.Location = new System.Drawing.Point(728, 821);
+            this.btn_setting.Location = new System.Drawing.Point(1432, 641);
             this.btn_setting.Name = "btn_setting";
             this.btn_setting.Size = new System.Drawing.Size(199, 32);
             this.btn_setting.TabIndex = 2002;
@@ -202,54 +189,13 @@ namespace GUI
             this.btn_setting.UseVisualStyleBackColor = true;
             this.btn_setting.Click += new System.EventHandler(this.btn_setting_Click);
             // 
-            // grid_yield
-            // 
-            this.grid_yield._Config_File_Link = "";
-            this.grid_yield._Config_File_Open = false;
-            this.grid_yield._Count_Col = 11;
-            this.grid_yield._Count_Row = 10;
-            this.grid_yield._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid_yield._Design")));
-            this.grid_yield._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
-            this.grid_yield._Drag_Box_Color = System.Drawing.SystemColors.Control;
-            this.grid_yield._Drag_Box_Show = false;
-            this.grid_yield._Error_MessageBox_Show = false;
-            this.grid_yield._Fixed_Cols = 0;
-            this.grid_yield._Fixed_Rows = 0;
-            this.grid_yield._Scroll_Horizontal = false;
-            this.grid_yield._Scroll_Vertical = false;
-            this.grid_yield._Selection_Mode = SourceGrid2.GridSelectionMode.None;
-            this.grid_yield.AutoSizeMinHeight = 10;
-            this.grid_yield.AutoSizeMinWidth = 10;
-            this.grid_yield.AutoStretchColumnsToFitWidth = false;
-            this.grid_yield.AutoStretchRowsToFitHeight = false;
-            this.grid_yield.BackColor = System.Drawing.Color.White;
-            this.grid_yield.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.grid_yield.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
-            this.grid_yield.CustomSort = false;
-            this.grid_yield.FocusStyle = SourceGrid2.FocusStyle.None;
-            this.grid_yield.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
-            this.grid_yield.GridToolTipActive = true;
-            this.grid_yield.Location = new System.Drawing.Point(1147, 690);
-            this.grid_yield.Name = "grid_yield";
-            this.grid_yield.Size = new System.Drawing.Size(594, 204);
-            this.grid_yield.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
-            | SourceGrid2.GridSpecialKeys.Ctrl_X) 
-            | SourceGrid2.GridSpecialKeys.Delete) 
-            | SourceGrid2.GridSpecialKeys.Arrows) 
-            | SourceGrid2.GridSpecialKeys.Tab) 
-            | SourceGrid2.GridSpecialKeys.PageDownUp) 
-            | SourceGrid2.GridSpecialKeys.Enter) 
-            | SourceGrid2.GridSpecialKeys.Escape)));
-            this.grid_yield.TabIndex = 2001;
-            this.grid_yield.Visible = false;
-            // 
             // btn_yield_reset
             // 
             this.btn_yield_reset.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
             this.btn_yield_reset.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_yield_reset.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_yield_reset.ForeColor = System.Drawing.Color.White;
-            this.btn_yield_reset.Location = new System.Drawing.Point(16, 229);
+            this.btn_yield_reset.Location = new System.Drawing.Point(70, 232);
             this.btn_yield_reset.Margin = new System.Windows.Forms.Padding(3, 3, 0, 3);
             this.btn_yield_reset.Name = "btn_yield_reset";
             this.btn_yield_reset.Size = new System.Drawing.Size(209, 32);
@@ -285,7 +231,7 @@ namespace GUI
             // 
             this.pictureBox_model.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.pictureBox_model.ErrorImage = null;
-            this.pictureBox_model.InitialImage = global::GUI.Properties.Resources.WV_Rear_Housing;
+            this.pictureBox_model.InitialImage = ((System.Drawing.Image)(resources.GetObject("pictureBox_model.InitialImage")));
             this.pictureBox_model.Location = new System.Drawing.Point(193, 133);
             this.pictureBox_model.Name = "pictureBox_model";
             this.pictureBox_model.Size = new System.Drawing.Size(127, 147);
@@ -411,7 +357,7 @@ namespace GUI
             this.gb_system_operation.Controls.Add(this.btn_system_operation_mode);
             this.gb_system_operation.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.gb_system_operation.ForeColor = System.Drawing.Color.Yellow;
-            this.gb_system_operation.Location = new System.Drawing.Point(1146, 159);
+            this.gb_system_operation.Location = new System.Drawing.Point(1146, 173);
             this.gb_system_operation.Name = "gb_system_operation";
             this.gb_system_operation.Size = new System.Drawing.Size(273, 142);
             this.gb_system_operation.TabIndex = 2239;
@@ -516,7 +462,7 @@ namespace GUI
             this.gb_lot_control.ForeColor = System.Drawing.Color.Yellow;
             this.gb_lot_control.Location = new System.Drawing.Point(1146, 321);
             this.gb_lot_control.Name = "gb_lot_control";
-            this.gb_lot_control.Size = new System.Drawing.Size(227, 303);
+            this.gb_lot_control.Size = new System.Drawing.Size(273, 303);
             this.gb_lot_control.TabIndex = 2238;
             this.gb_lot_control.TabStop = false;
             this.gb_lot_control.Text = "LOT 운영 모드";
@@ -524,7 +470,7 @@ namespace GUI
             // led_eqp_initialize
             // 
             this.led_eqp_initialize.Color_Off = System.Drawing.Color.Empty;
-            this.led_eqp_initialize.Location = new System.Drawing.Point(15, 28);
+            this.led_eqp_initialize.Location = new System.Drawing.Point(36, 46);
             this.led_eqp_initialize.Name = "led_eqp_initialize";
             this.led_eqp_initialize.On = true;
             this.led_eqp_initialize.Size = new System.Drawing.Size(14, 16);
@@ -535,7 +481,7 @@ namespace GUI
             this.label19.AutoSize = true;
             this.label19.Font = new System.Drawing.Font("맑은 고딕", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.label19.ForeColor = System.Drawing.Color.White;
-            this.label19.Location = new System.Drawing.Point(44, 29);
+            this.label19.Location = new System.Drawing.Point(65, 47);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(99, 15);
             this.label19.TabIndex = 1846;
@@ -548,7 +494,7 @@ namespace GUI
             this.btn_lot_start.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_lot_start.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_lot_start.ForeColor = System.Drawing.Color.White;
-            this.btn_lot_start.Location = new System.Drawing.Point(14, 94);
+            this.btn_lot_start.Location = new System.Drawing.Point(36, 112);
             this.btn_lot_start.Name = "btn_lot_start";
             this.btn_lot_start.Size = new System.Drawing.Size(199, 33);
             this.btn_lot_start.TabIndex = 17;
@@ -562,7 +508,7 @@ namespace GUI
             this.btn_lot_pause.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_lot_pause.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_lot_pause.ForeColor = System.Drawing.Color.White;
-            this.btn_lot_pause.Location = new System.Drawing.Point(14, 174);
+            this.btn_lot_pause.Location = new System.Drawing.Point(36, 192);
             this.btn_lot_pause.Name = "btn_lot_pause";
             this.btn_lot_pause.Size = new System.Drawing.Size(199, 33);
             this.btn_lot_pause.TabIndex = 13;
@@ -576,7 +522,7 @@ namespace GUI
             this.btn_lot_end.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_lot_end.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_lot_end.ForeColor = System.Drawing.Color.White;
-            this.btn_lot_end.Location = new System.Drawing.Point(14, 134);
+            this.btn_lot_end.Location = new System.Drawing.Point(36, 152);
             this.btn_lot_end.Name = "btn_lot_end";
             this.btn_lot_end.Size = new System.Drawing.Size(199, 33);
             this.btn_lot_end.TabIndex = 16;
@@ -589,7 +535,7 @@ namespace GUI
             this.lb_lot_status.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.lb_lot_status.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lb_lot_status.ForeColor = System.Drawing.Color.White;
-            this.lb_lot_status.Location = new System.Drawing.Point(15, 53);
+            this.lb_lot_status.Location = new System.Drawing.Point(36, 71);
             this.lb_lot_status.Name = "lb_lot_status";
             this.lb_lot_status.Size = new System.Drawing.Size(199, 33);
             this.lb_lot_status.TabIndex = 14;
@@ -601,7 +547,7 @@ namespace GUI
             this.btn_lot_resume.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_lot_resume.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_lot_resume.ForeColor = System.Drawing.Color.White;
-            this.btn_lot_resume.Location = new System.Drawing.Point(14, 214);
+            this.btn_lot_resume.Location = new System.Drawing.Point(36, 232);
             this.btn_lot_resume.Name = "btn_lot_resume";
             this.btn_lot_resume.Size = new System.Drawing.Size(199, 33);
             this.btn_lot_resume.TabIndex = 14;
@@ -615,7 +561,7 @@ namespace GUI
             this.btn_lot_lotend.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_lot_lotend.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_lot_lotend.ForeColor = System.Drawing.Color.White;
-            this.btn_lot_lotend.Location = new System.Drawing.Point(14, 254);
+            this.btn_lot_lotend.Location = new System.Drawing.Point(404, 254);
             this.btn_lot_lotend.Name = "btn_lot_lotend";
             this.btn_lot_lotend.Size = new System.Drawing.Size(199, 33);
             this.btn_lot_lotend.TabIndex = 15;
@@ -635,7 +581,7 @@ namespace GUI
             this.lc_total_sum.ElementWidth = 13;
             this.lc_total_sum.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lc_total_sum.ItalicFactor = 0F;
-            this.lc_total_sum.Location = new System.Drawing.Point(138, 56);
+            this.lc_total_sum.Location = new System.Drawing.Point(228, 57);
             this.lc_total_sum.Name = "lc_total_sum";
             this.lc_total_sum.Size = new System.Drawing.Size(81, 21);
             this.lc_total_sum.TabIndex = 1522;
@@ -665,7 +611,7 @@ namespace GUI
             this.lc_total_ok.ElementWidth = 13;
             this.lc_total_ok.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lc_total_ok.ItalicFactor = 0F;
-            this.lc_total_ok.Location = new System.Drawing.Point(138, 94);
+            this.lc_total_ok.Location = new System.Drawing.Point(228, 95);
             this.lc_total_ok.Name = "lc_total_ok";
             this.lc_total_ok.Size = new System.Drawing.Size(81, 21);
             this.lc_total_ok.TabIndex = 1034;
@@ -684,7 +630,7 @@ namespace GUI
             this.lc_yield.ElementWidth = 13;
             this.lc_yield.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lc_yield.ItalicFactor = 0F;
-            this.lc_yield.Location = new System.Drawing.Point(153, 167);
+            this.lc_yield.Location = new System.Drawing.Point(243, 168);
             this.lc_yield.Name = "lc_yield";
             this.lc_yield.Size = new System.Drawing.Size(66, 21);
             this.lc_yield.TabIndex = 1043;
@@ -703,7 +649,7 @@ namespace GUI
             this.lc_total_ng.ElementWidth = 13;
             this.lc_total_ng.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lc_total_ng.ItalicFactor = 0F;
-            this.lc_total_ng.Location = new System.Drawing.Point(138, 132);
+            this.lc_total_ng.Location = new System.Drawing.Point(228, 133);
             this.lc_total_ng.Name = "lc_total_ng";
             this.lc_total_ng.Size = new System.Drawing.Size(81, 21);
             this.lc_total_ng.TabIndex = 1042;
@@ -732,7 +678,7 @@ namespace GUI
             this.lc_spm.ElementWidth = 13;
             this.lc_spm.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.lc_spm.ItalicFactor = 0F;
-            this.lc_spm.Location = new System.Drawing.Point(153, 18);
+            this.lc_spm.Location = new System.Drawing.Point(243, 19);
             this.lc_spm.Name = "lc_spm";
             this.lc_spm.Size = new System.Drawing.Size(66, 21);
             this.lc_spm.TabIndex = 1032;
@@ -790,30 +736,17 @@ namespace GUI
             this.gb_yield.ForeColor = System.Drawing.Color.White;
             this.gb_yield.Location = new System.Drawing.Point(1432, 321);
             this.gb_yield.Name = "gb_yield";
-            this.gb_yield.Size = new System.Drawing.Size(243, 301);
+            this.gb_yield.Size = new System.Drawing.Size(327, 301);
             this.gb_yield.TabIndex = 2241;
             this.gb_yield.TabStop = false;
             this.gb_yield.Visible = false;
-            // 
-            // btn_popup_tact
-            // 
-            this.btn_popup_tact.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btn_popup_tact.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.btn_popup_tact.ForeColor = System.Drawing.Color.Yellow;
-            this.btn_popup_tact.Location = new System.Drawing.Point(931, 821);
-            this.btn_popup_tact.Name = "btn_popup_tact";
-            this.btn_popup_tact.Size = new System.Drawing.Size(199, 32);
-            this.btn_popup_tact.TabIndex = 1998;
-            this.btn_popup_tact.Text = "모듈별 택타임";
-            this.btn_popup_tact.UseVisualStyleBackColor = true;
-            this.btn_popup_tact.Click += new System.EventHandler(this.btn_popup_tact_Click);
             // 
             // btn_door_status
             // 
             this.btn_door_status.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btn_door_status.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.btn_door_status.ForeColor = System.Drawing.Color.Yellow;
-            this.btn_door_status.Location = new System.Drawing.Point(931, 862);
+            this.btn_door_status.Location = new System.Drawing.Point(1432, 718);
             this.btn_door_status.Name = "btn_door_status";
             this.btn_door_status.Size = new System.Drawing.Size(199, 32);
             this.btn_door_status.TabIndex = 2229;
@@ -821,52 +754,6 @@ namespace GUI
             this.btn_door_status.Text = "DOOR 및 EMO 상태";
             this.btn_door_status.UseVisualStyleBackColor = true;
             this.btn_door_status.Click += new System.EventHandler(this.btn_door_status_Click);
-            // 
-            // button24
-            // 
-            this.button24.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.button24.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button24.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.button24.ForeColor = System.Drawing.Color.Yellow;
-            this.button24.Location = new System.Drawing.Point(729, 202);
-            this.button24.Name = "button24";
-            this.button24.Size = new System.Drawing.Size(400, 37);
-            this.button24.TabIndex = 2274;
-            this.button24.Text = "Opening RadiusB";
-            this.button24.UseVisualStyleBackColor = false;
-            // 
-            // bufferedImageViewer2
-            // 
-            this.bufferedImageViewer2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.bufferedImageViewer2.ImagePath = null;
-            this.bufferedImageViewer2.Location = new System.Drawing.Point(729, 245);
-            this.bufferedImageViewer2.Name = "bufferedImageViewer2";
-            this.bufferedImageViewer2.Size = new System.Drawing.Size(400, 250);
-            this.bufferedImageViewer2.TabIndex = 2273;
-            this.bufferedImageViewer2.TabStop = false;
-            // 
-            // bufferedImageViewer1
-            // 
-            this.bufferedImageViewer1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.bufferedImageViewer1.ImagePath = null;
-            this.bufferedImageViewer1.Location = new System.Drawing.Point(323, 245);
-            this.bufferedImageViewer1.Name = "bufferedImageViewer1";
-            this.bufferedImageViewer1.Size = new System.Drawing.Size(400, 250);
-            this.bufferedImageViewer1.TabIndex = 2272;
-            this.bufferedImageViewer1.TabStop = false;
-            // 
-            // button23
-            // 
-            this.button23.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.button23.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button23.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.button23.ForeColor = System.Drawing.Color.Yellow;
-            this.button23.Location = new System.Drawing.Point(323, 202);
-            this.button23.Name = "button23";
-            this.button23.Size = new System.Drawing.Size(400, 37);
-            this.button23.TabIndex = 2271;
-            this.button23.Text = "Opening RadiusA";
-            this.button23.UseVisualStyleBackColor = false;
             // 
             // label3
             // 
@@ -897,7 +784,7 @@ namespace GUI
             // 
             this.pn_3d_scan_inspection.BackColor = System.Drawing.Color.Lime;
             this.pn_3d_scan_inspection.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pn_3d_scan_inspection.Location = new System.Drawing.Point(195, 39);
+            this.pn_3d_scan_inspection.Location = new System.Drawing.Point(117, 35);
             this.pn_3d_scan_inspection.Name = "pn_3d_scan_inspection";
             this.pn_3d_scan_inspection.Size = new System.Drawing.Size(31, 8);
             this.pn_3d_scan_inspection.TabIndex = 2241;
@@ -906,7 +793,7 @@ namespace GUI
             // 
             this.pictureBox4.ErrorImage = global::GUI.Properties.Resources.carmera;
             this.pictureBox4.Image = global::GUI.Properties.Resources.carmera;
-            this.pictureBox4.Location = new System.Drawing.Point(195, 6);
+            this.pictureBox4.Location = new System.Drawing.Point(116, 3);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(31, 33);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -916,51 +803,37 @@ namespace GUI
             // pn_ins_stageb
             // 
             this.pn_ins_stageb.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.pn_ins_stageb.Controls.Add(this.label57);
-            this.pn_ins_stageb.Controls.Add(this.label58);
-            this.pn_ins_stageb.Controls.Add(this.label60);
+            this.pn_ins_stageb.Controls.Add(this.lb_ins_stageb_motor);
+            this.pn_ins_stageb.Controls.Add(this.lb_ins_stageb_pos);
             this.pn_ins_stageb.Controls.Add(this.lb_title_ins_stageb);
             this.pn_ins_stageb.Controls.Add(this.led_ins_stageb);
-            this.pn_ins_stageb.Controls.Add(this.panel28);
-            this.pn_ins_stageb.Controls.Add(this.panel29);
-            this.pn_ins_stageb.Controls.Add(this.grid1);
-            this.pn_ins_stageb.Location = new System.Drawing.Point(4, 78);
+            this.pn_ins_stageb.Controls.Add(this.grid_ins_stageb);
+            this.pn_ins_stageb.Location = new System.Drawing.Point(0, 70);
             this.pn_ins_stageb.Name = "pn_ins_stageb";
             this.pn_ins_stageb.Size = new System.Drawing.Size(152, 54);
             this.pn_ins_stageb.TabIndex = 2289;
             // 
-            // label57
+            // lb_ins_stageb_motor
             // 
-            this.label57.AutoSize = true;
-            this.label57.Font = new System.Drawing.Font("맑은 고딕", 5.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))));
-            this.label57.ForeColor = System.Drawing.Color.Black;
-            this.label57.Location = new System.Drawing.Point(72, 30);
-            this.label57.Name = "label57";
-            this.label57.Size = new System.Drawing.Size(61, 11);
-            this.label57.TabIndex = 2292;
-            this.label57.Text = "Z[0] : 100.000";
+            this.lb_ins_stageb_motor.AutoSize = true;
+            this.lb_ins_stageb_motor.Font = new System.Drawing.Font("맑은 고딕", 5.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))));
+            this.lb_ins_stageb_motor.ForeColor = System.Drawing.Color.Black;
+            this.lb_ins_stageb_motor.Location = new System.Drawing.Point(69, 19);
+            this.lb_ins_stageb_motor.Name = "lb_ins_stageb_motor";
+            this.lb_ins_stageb_motor.Size = new System.Drawing.Size(64, 22);
+            this.lb_ins_stageb_motor.TabIndex = 2292;
+            this.lb_ins_stageb_motor.Text = "X[0] : 100.000 \r\nZ[0] : 100.000\r\n";
             // 
-            // label58
+            // lb_ins_stageb_pos
             // 
-            this.label58.AutoSize = true;
-            this.label58.Font = new System.Drawing.Font("맑은 고딕", 5.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))));
-            this.label58.ForeColor = System.Drawing.Color.Black;
-            this.label58.Location = new System.Drawing.Point(72, 19);
-            this.label58.Name = "label58";
-            this.label58.Size = new System.Drawing.Size(61, 11);
-            this.label58.TabIndex = 2291;
-            this.label58.Text = "X[0] : 100.000";
-            // 
-            // label60
-            // 
-            this.label60.AutoSize = true;
-            this.label60.Font = new System.Drawing.Font("맑은 고딕", 5.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))));
-            this.label60.ForeColor = System.Drawing.Color.Black;
-            this.label60.Location = new System.Drawing.Point(2, 40);
-            this.label60.Name = "label60";
-            this.label60.Size = new System.Drawing.Size(84, 11);
-            this.label60.TabIndex = 2290;
-            this.label60.Text = "InspectionTelecentric";
+            this.lb_ins_stageb_pos.AutoSize = true;
+            this.lb_ins_stageb_pos.Font = new System.Drawing.Font("맑은 고딕", 5.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Underline))));
+            this.lb_ins_stageb_pos.ForeColor = System.Drawing.Color.Black;
+            this.lb_ins_stageb_pos.Location = new System.Drawing.Point(2, 40);
+            this.lb_ins_stageb_pos.Name = "lb_ins_stageb_pos";
+            this.lb_ins_stageb_pos.Size = new System.Drawing.Size(84, 11);
+            this.lb_ins_stageb_pos.TabIndex = 2290;
+            this.lb_ins_stageb_pos.Text = "InspectionTelecentric";
             // 
             // lb_title_ins_stageb
             // 
@@ -983,53 +856,37 @@ namespace GUI
             this.led_ins_stageb.Size = new System.Drawing.Size(15, 16);
             this.led_ins_stageb.TabIndex = 2288;
             // 
-            // panel28
+            // grid_ins_stageb
             // 
-            this.panel28.BackColor = System.Drawing.Color.Blue;
-            this.panel28.Location = new System.Drawing.Point(3, 32);
-            this.panel28.Name = "panel28";
-            this.panel28.Size = new System.Drawing.Size(42, 5);
-            this.panel28.TabIndex = 2287;
-            // 
-            // panel29
-            // 
-            this.panel29.BackColor = System.Drawing.Color.Blue;
-            this.panel29.Location = new System.Drawing.Point(3, 5);
-            this.panel29.Name = "panel29";
-            this.panel29.Size = new System.Drawing.Size(42, 5);
-            this.panel29.TabIndex = 2287;
-            // 
-            // grid1
-            // 
-            this.grid1._Config_File_Link = "";
-            this.grid1._Config_File_Open = false;
-            this.grid1._Count_Col = 1;
-            this.grid1._Count_Row = 1;
-            this.grid1._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid1._Design")));
-            this.grid1._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
-            this.grid1._Drag_Box_Color = System.Drawing.SystemColors.Control;
-            this.grid1._Drag_Box_Show = false;
-            this.grid1._Error_MessageBox_Show = false;
-            this.grid1._Fixed_Cols = 0;
-            this.grid1._Fixed_Rows = 0;
-            this.grid1._Scroll_Horizontal = false;
-            this.grid1._Scroll_Vertical = false;
-            this.grid1._Selection_Mode = SourceGrid2.GridSelectionMode.None;
-            this.grid1.AutoSizeMinHeight = 20;
-            this.grid1.AutoSizeMinWidth = 20;
-            this.grid1.AutoStretchColumnsToFitWidth = false;
-            this.grid1.AutoStretchRowsToFitHeight = false;
-            this.grid1.BackColor = System.Drawing.Color.White;
-            this.grid1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.grid1.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
-            this.grid1.CustomSort = false;
-            this.grid1.FocusStyle = SourceGrid2.FocusStyle.None;
-            this.grid1.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
-            this.grid1.GridToolTipActive = true;
-            this.grid1.Location = new System.Drawing.Point(3, 10);
-            this.grid1.Name = "grid1";
-            this.grid1.Size = new System.Drawing.Size(42, 22);
-            this.grid1.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
+            this.grid_ins_stageb._Config_File_Link = "";
+            this.grid_ins_stageb._Config_File_Open = false;
+            this.grid_ins_stageb._Count_Col = 1;
+            this.grid_ins_stageb._Count_Row = 1;
+            this.grid_ins_stageb._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid_ins_stageb._Design")));
+            this.grid_ins_stageb._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
+            this.grid_ins_stageb._Drag_Box_Color = System.Drawing.SystemColors.Control;
+            this.grid_ins_stageb._Drag_Box_Show = false;
+            this.grid_ins_stageb._Error_MessageBox_Show = false;
+            this.grid_ins_stageb._Fixed_Cols = 0;
+            this.grid_ins_stageb._Fixed_Rows = 0;
+            this.grid_ins_stageb._Scroll_Horizontal = false;
+            this.grid_ins_stageb._Scroll_Vertical = false;
+            this.grid_ins_stageb._Selection_Mode = SourceGrid2.GridSelectionMode.None;
+            this.grid_ins_stageb.AutoSizeMinHeight = 20;
+            this.grid_ins_stageb.AutoSizeMinWidth = 20;
+            this.grid_ins_stageb.AutoStretchColumnsToFitWidth = false;
+            this.grid_ins_stageb.AutoStretchRowsToFitHeight = false;
+            this.grid_ins_stageb.BackColor = System.Drawing.Color.White;
+            this.grid_ins_stageb.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.grid_ins_stageb.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
+            this.grid_ins_stageb.CustomSort = false;
+            this.grid_ins_stageb.FocusStyle = SourceGrid2.FocusStyle.None;
+            this.grid_ins_stageb.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
+            this.grid_ins_stageb.GridToolTipActive = true;
+            this.grid_ins_stageb.Location = new System.Drawing.Point(3, 10);
+            this.grid_ins_stageb.Name = "grid_ins_stageb";
+            this.grid_ins_stageb.Size = new System.Drawing.Size(42, 22);
+            this.grid_ins_stageb.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
             | SourceGrid2.GridSpecialKeys.Ctrl_X) 
             | SourceGrid2.GridSpecialKeys.Delete) 
             | SourceGrid2.GridSpecialKeys.Arrows) 
@@ -1037,7 +894,7 @@ namespace GUI
             | SourceGrid2.GridSpecialKeys.PageDownUp) 
             | SourceGrid2.GridSpecialKeys.Enter) 
             | SourceGrid2.GridSpecialKeys.Escape)));
-            this.grid1.TabIndex = 1264;
+            this.grid_ins_stageb.TabIndex = 1264;
             // 
             // pn_openr_a_inspection
             // 
@@ -1399,37 +1256,140 @@ namespace GUI
             this.led_tray_transfer_up.Size = new System.Drawing.Size(15, 16);
             this.led_tray_transfer_up.TabIndex = 1768;
             // 
-            // grid_short_displacement_result
+            // groupBox1
             // 
-            this.grid_short_displacement_result._Config_File_Link = "GUI\\file\\cfg\\xgu_grid_long_displacementa_result.cfg";
-            this.grid_short_displacement_result._Config_File_Open = false;
-            this.grid_short_displacement_result._Count_Col = 2;
-            this.grid_short_displacement_result._Count_Row = 9;
-            this.grid_short_displacement_result._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid_short_displacement_result._Design")));
-            this.grid_short_displacement_result._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
-            this.grid_short_displacement_result._Drag_Box_Color = System.Drawing.SystemColors.Control;
-            this.grid_short_displacement_result._Drag_Box_Show = false;
-            this.grid_short_displacement_result._Error_MessageBox_Show = false;
-            this.grid_short_displacement_result._Fixed_Cols = 0;
-            this.grid_short_displacement_result._Fixed_Rows = 1;
-            this.grid_short_displacement_result._Scroll_Horizontal = false;
-            this.grid_short_displacement_result._Scroll_Vertical = false;
-            this.grid_short_displacement_result._Selection_Mode = SourceGrid2.GridSelectionMode.None;
-            this.grid_short_displacement_result.AutoSizeMinHeight = 10;
-            this.grid_short_displacement_result.AutoSizeMinWidth = 10;
-            this.grid_short_displacement_result.AutoStretchColumnsToFitWidth = false;
-            this.grid_short_displacement_result.AutoStretchRowsToFitHeight = false;
-            this.grid_short_displacement_result.BackColor = System.Drawing.Color.White;
-            this.grid_short_displacement_result.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.grid_short_displacement_result.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
-            this.grid_short_displacement_result.CustomSort = false;
-            this.grid_short_displacement_result.FocusStyle = SourceGrid2.FocusStyle.None;
-            this.grid_short_displacement_result.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
-            this.grid_short_displacement_result.GridToolTipActive = true;
-            this.grid_short_displacement_result.Location = new System.Drawing.Point(50, 690);
-            this.grid_short_displacement_result.Name = "grid_short_displacement_result";
-            this.grid_short_displacement_result.Size = new System.Drawing.Size(192, 245);
-            this.grid_short_displacement_result.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
+            this.groupBox1.Controls.Add(this.btn_ins_stageb_manual_init);
+            this.groupBox1.Controls.Add(this.btn_ins_stagea_manual_init);
+            this.groupBox1.Font = new System.Drawing.Font("맑은 고딕", 11.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.groupBox1.ForeColor = System.Drawing.Color.Yellow;
+            this.groupBox1.Location = new System.Drawing.Point(1146, 630);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(273, 120);
+            this.groupBox1.TabIndex = 2239;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "Stage 자재 LOAD";
+            // 
+            // btn_ins_stageb_manual_init
+            // 
+            this.btn_ins_stageb_manual_init.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ins_stageb_manual_init.ForeColor = System.Drawing.Color.White;
+            this.btn_ins_stageb_manual_init.Location = new System.Drawing.Point(36, 72);
+            this.btn_ins_stageb_manual_init.Name = "btn_ins_stageb_manual_init";
+            this.btn_ins_stageb_manual_init.Size = new System.Drawing.Size(199, 33);
+            this.btn_ins_stageb_manual_init.TabIndex = 14;
+            this.btn_ins_stageb_manual_init.Tag = "";
+            this.btn_ins_stageb_manual_init.Text = "INS StageB 수동 시작";
+            this.btn_ins_stageb_manual_init.UseVisualStyleBackColor = true;
+            // 
+            // btn_ins_stagea_manual_init
+            // 
+            this.btn_ins_stagea_manual_init.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btn_ins_stagea_manual_init.ForeColor = System.Drawing.Color.White;
+            this.btn_ins_stagea_manual_init.Location = new System.Drawing.Point(36, 26);
+            this.btn_ins_stagea_manual_init.Name = "btn_ins_stagea_manual_init";
+            this.btn_ins_stagea_manual_init.Size = new System.Drawing.Size(199, 33);
+            this.btn_ins_stagea_manual_init.TabIndex = 13;
+            this.btn_ins_stagea_manual_init.Tag = "";
+            this.btn_ins_stagea_manual_init.Text = "INS StageA 수동 시작";
+            this.btn_ins_stagea_manual_init.UseVisualStyleBackColor = true;
+            // 
+            // pic_open_ra
+            // 
+            this.pic_open_ra._BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_open_ra._Height_Control_Interval = 0;
+            this.pic_open_ra._Image = null;
+            this.pic_open_ra._Image_Control = true;
+            this.pic_open_ra._Image_File = "";
+            this.pic_open_ra._Label_Font = new System.Drawing.Font("맑은 고딕", 12F, System.Drawing.FontStyle.Bold);
+            this.pic_open_ra._Label_ForeColor = System.Drawing.Color.White;
+            this.pic_open_ra._Label_Height = 25;
+            this.pic_open_ra._Label_Show = true;
+            this.pic_open_ra._Label_Title = "OPEN_RA";
+            this.pic_open_ra._Large_Popup_Size = new System.Drawing.Size(700, 700);
+            this.pic_open_ra._Large_Popup_Use = false;
+            this.pic_open_ra.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.pic_open_ra.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_open_ra.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.pic_open_ra.Location = new System.Drawing.Point(12, 575);
+            this.pic_open_ra.Name = "pic_open_ra";
+            this.pic_open_ra.Size = new System.Drawing.Size(367, 359);
+            this.pic_open_ra.TabIndex = 2281;
+            // 
+            // pic_open_rb
+            // 
+            this.pic_open_rb._BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_open_rb._Height_Control_Interval = 0;
+            this.pic_open_rb._Image = null;
+            this.pic_open_rb._Image_Control = true;
+            this.pic_open_rb._Image_File = "";
+            this.pic_open_rb._Label_Font = new System.Drawing.Font("맑은 고딕", 12F, System.Drawing.FontStyle.Bold);
+            this.pic_open_rb._Label_ForeColor = System.Drawing.Color.White;
+            this.pic_open_rb._Label_Height = 25;
+            this.pic_open_rb._Label_Show = true;
+            this.pic_open_rb._Label_Title = "OPEN_RB";
+            this.pic_open_rb._Large_Popup_Size = new System.Drawing.Size(700, 700);
+            this.pic_open_rb._Large_Popup_Use = false;
+            this.pic_open_rb.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.pic_open_rb.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_open_rb.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.pic_open_rb.Location = new System.Drawing.Point(774, 575);
+            this.pic_open_rb.Name = "pic_open_rb";
+            this.pic_open_rb.Size = new System.Drawing.Size(367, 359);
+            this.pic_open_rb.TabIndex = 2284;
+            // 
+            // pic_telecentric
+            // 
+            this.pic_telecentric._BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_telecentric._Height_Control_Interval = 0;
+            this.pic_telecentric._Image = null;
+            this.pic_telecentric._Image_Control = true;
+            this.pic_telecentric._Image_File = "";
+            this.pic_telecentric._Label_Font = new System.Drawing.Font("맑은 고딕", 12F, System.Drawing.FontStyle.Bold);
+            this.pic_telecentric._Label_ForeColor = System.Drawing.Color.White;
+            this.pic_telecentric._Label_Height = 25;
+            this.pic_telecentric._Label_Show = true;
+            this.pic_telecentric._Label_Title = "TELECENTRIC";
+            this.pic_telecentric._Large_Popup_Size = new System.Drawing.Size(700, 700);
+            this.pic_telecentric._Large_Popup_Use = false;
+            this.pic_telecentric.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
+            this.pic_telecentric.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
+            this.pic_telecentric.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
+            this.pic_telecentric.Location = new System.Drawing.Point(399, 575);
+            this.pic_telecentric.Name = "pic_telecentric";
+            this.pic_telecentric.Size = new System.Drawing.Size(367, 359);
+            this.pic_telecentric.TabIndex = 2285;
+            // 
+            // grid_measurement_result
+            // 
+            this.grid_measurement_result._Config_File_Link = "file\\cfg\\xgu_grid_measurement_result.cfg";
+            this.grid_measurement_result._Config_File_Open = false;
+            this.grid_measurement_result._Count_Col = 8;
+            this.grid_measurement_result._Count_Row = 8;
+            this.grid_measurement_result._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid_measurement_result._Design")));
+            this.grid_measurement_result._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
+            this.grid_measurement_result._Drag_Box_Color = System.Drawing.SystemColors.Control;
+            this.grid_measurement_result._Drag_Box_Show = false;
+            this.grid_measurement_result._Error_MessageBox_Show = false;
+            this.grid_measurement_result._Fixed_Cols = 0;
+            this.grid_measurement_result._Fixed_Rows = 0;
+            this.grid_measurement_result._Scroll_Horizontal = false;
+            this.grid_measurement_result._Scroll_Vertical = false;
+            this.grid_measurement_result._Selection_Mode = SourceGrid2.GridSelectionMode.None;
+            this.grid_measurement_result.AutoSizeMinHeight = 10;
+            this.grid_measurement_result.AutoSizeMinWidth = 10;
+            this.grid_measurement_result.AutoStretchColumnsToFitWidth = false;
+            this.grid_measurement_result.AutoStretchRowsToFitHeight = false;
+            this.grid_measurement_result.BackColor = System.Drawing.Color.White;
+            this.grid_measurement_result.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.grid_measurement_result.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
+            this.grid_measurement_result.CustomSort = false;
+            this.grid_measurement_result.FocusStyle = SourceGrid2.FocusStyle.None;
+            this.grid_measurement_result.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
+            this.grid_measurement_result.GridToolTipActive = true;
+            this.grid_measurement_result.Location = new System.Drawing.Point(323, 200);
+            this.grid_measurement_result.Name = "grid_measurement_result";
+            this.grid_measurement_result.Size = new System.Drawing.Size(392, 164);
+            this.grid_measurement_result.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
             | SourceGrid2.GridSpecialKeys.Ctrl_X) 
             | SourceGrid2.GridSpecialKeys.Delete) 
             | SourceGrid2.GridSpecialKeys.Arrows) 
@@ -1437,93 +1397,7 @@ namespace GUI
             | SourceGrid2.GridSpecialKeys.PageDownUp) 
             | SourceGrid2.GridSpecialKeys.Enter) 
             | SourceGrid2.GridSpecialKeys.Escape)));
-            this.grid_short_displacement_result.TabIndex = 2279;
-            // 
-            // button26
-            // 
-            this.button26.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.button26.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button26.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.button26.ForeColor = System.Drawing.Color.Yellow;
-            this.button26.Location = new System.Drawing.Point(728, 513);
-            this.button26.Name = "button26";
-            this.button26.Size = new System.Drawing.Size(400, 37);
-            this.button26.TabIndex = 2278;
-            this.button26.Text = "3D Line Scan";
-            this.button26.UseVisualStyleBackColor = false;
-            // 
-            // button25
-            // 
-            this.button25.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
-            this.button25.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button25.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
-            this.button25.ForeColor = System.Drawing.Color.Yellow;
-            this.button25.Location = new System.Drawing.Point(322, 513);
-            this.button25.Name = "button25";
-            this.button25.Size = new System.Drawing.Size(400, 37);
-            this.button25.TabIndex = 2277;
-            this.button25.Text = "Telecentric";
-            this.button25.UseVisualStyleBackColor = false;
-            // 
-            // bufferedImageViewer3
-            // 
-            this.bufferedImageViewer3.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.bufferedImageViewer3.ImagePath = null;
-            this.bufferedImageViewer3.Location = new System.Drawing.Point(728, 556);
-            this.bufferedImageViewer3.Name = "bufferedImageViewer3";
-            this.bufferedImageViewer3.Size = new System.Drawing.Size(400, 250);
-            this.bufferedImageViewer3.TabIndex = 2276;
-            this.bufferedImageViewer3.TabStop = false;
-            // 
-            // pic_side1_0_01
-            // 
-            this.pic_side1_0_01.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.pic_side1_0_01.ImagePath = null;
-            this.pic_side1_0_01.Location = new System.Drawing.Point(322, 556);
-            this.pic_side1_0_01.Name = "pic_side1_0_01";
-            this.pic_side1_0_01.Size = new System.Drawing.Size(400, 250);
-            this.pic_side1_0_01.TabIndex = 2275;
-            this.pic_side1_0_01.TabStop = false;
-            // 
-            // grid_long_displacement_result
-            // 
-            this.grid_long_displacement_result._Config_File_Link = "GUI\\file\\cfg\\xgu_grid_long_displacementa_result.cfg";
-            this.grid_long_displacement_result._Config_File_Open = false;
-            this.grid_long_displacement_result._Count_Col = 2;
-            this.grid_long_displacement_result._Count_Row = 8;
-            this.grid_long_displacement_result._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid_long_displacement_result._Design")));
-            this.grid_long_displacement_result._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
-            this.grid_long_displacement_result._Drag_Box_Color = System.Drawing.SystemColors.Control;
-            this.grid_long_displacement_result._Drag_Box_Show = false;
-            this.grid_long_displacement_result._Error_MessageBox_Show = false;
-            this.grid_long_displacement_result._Fixed_Cols = 0;
-            this.grid_long_displacement_result._Fixed_Rows = 1;
-            this.grid_long_displacement_result._Scroll_Horizontal = false;
-            this.grid_long_displacement_result._Scroll_Vertical = false;
-            this.grid_long_displacement_result._Selection_Mode = SourceGrid2.GridSelectionMode.None;
-            this.grid_long_displacement_result.AutoSizeMinHeight = 10;
-            this.grid_long_displacement_result.AutoSizeMinWidth = 10;
-            this.grid_long_displacement_result.AutoStretchColumnsToFitWidth = false;
-            this.grid_long_displacement_result.AutoStretchRowsToFitHeight = false;
-            this.grid_long_displacement_result.BackColor = System.Drawing.Color.White;
-            this.grid_long_displacement_result.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.grid_long_displacement_result.ContextMenuStyle = SourceGrid2.ContextMenuStyle.None;
-            this.grid_long_displacement_result.CustomSort = false;
-            this.grid_long_displacement_result.FocusStyle = SourceGrid2.FocusStyle.None;
-            this.grid_long_displacement_result.Font = new System.Drawing.Font("맑은 고딕", 9.75F);
-            this.grid_long_displacement_result.GridToolTipActive = true;
-            this.grid_long_displacement_result.Location = new System.Drawing.Point(50, 453);
-            this.grid_long_displacement_result.Name = "grid_long_displacement_result";
-            this.grid_long_displacement_result.Size = new System.Drawing.Size(192, 218);
-            this.grid_long_displacement_result.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
-            | SourceGrid2.GridSpecialKeys.Ctrl_X) 
-            | SourceGrid2.GridSpecialKeys.Delete) 
-            | SourceGrid2.GridSpecialKeys.Arrows) 
-            | SourceGrid2.GridSpecialKeys.Tab) 
-            | SourceGrid2.GridSpecialKeys.PageDownUp) 
-            | SourceGrid2.GridSpecialKeys.Enter) 
-            | SourceGrid2.GridSpecialKeys.Escape)));
-            this.grid_long_displacement_result.TabIndex = 2280;
+            this.grid_measurement_result.TabIndex = 2286;
             // 
             // Operation_Main
             // 
@@ -1532,16 +1406,11 @@ namespace GUI
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(50)))), ((int)(((byte)(50)))), ((int)(((byte)(50)))));
             this.ClientSize = new System.Drawing.Size(1770, 1000);
             this.ControlBox = false;
-            this.Controls.Add(this.grid_long_displacement_result);
-            this.Controls.Add(this.grid_short_displacement_result);
-            this.Controls.Add(this.button26);
-            this.Controls.Add(this.button25);
-            this.Controls.Add(this.bufferedImageViewer3);
-            this.Controls.Add(this.pic_side1_0_01);
-            this.Controls.Add(this.button24);
-            this.Controls.Add(this.bufferedImageViewer2);
-            this.Controls.Add(this.bufferedImageViewer1);
-            this.Controls.Add(this.button23);
+            this.Controls.Add(this.grid_measurement_result);
+            this.Controls.Add(this.pic_telecentric);
+            this.Controls.Add(this.pic_open_rb);
+            this.Controls.Add(this.pic_open_ra);
+            this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.panel22);
             this.Controls.Add(this.label2);
@@ -1559,8 +1428,6 @@ namespace GUI
             this.Controls.Add(this.btn_door_status);
             this.Controls.Add(this.btn_cylinder);
             this.Controls.Add(this.btn_setting);
-            this.Controls.Add(this.btn_popup_tact);
-            this.Controls.Add(this.grid_yield);
             this.Font = new System.Drawing.Font("맑은 고딕", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(129)));
             this.ForeColor = System.Drawing.Color.White;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
@@ -1573,7 +1440,6 @@ namespace GUI
             this.Text = "23";
             this.Load += new System.EventHandler(this.Operation_Main_Load);
             this.VisibleChanged += new System.EventHandler(this.Operation_Main_VisibleChanged);
-            ((System.ComponentModel.ISupportInitialize)(this.grid_yield)).EndInit();
             this.groupBox2.ResumeLayout(false);
             this.groupBox2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox_model)).EndInit();
@@ -1584,13 +1450,11 @@ namespace GUI
             this.gb_lot_control.PerformLayout();
             this.gb_yield.ResumeLayout(false);
             this.gb_yield.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer2)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer1)).EndInit();
             this.panel22.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
             this.pn_ins_stageb.ResumeLayout(false);
             this.pn_ins_stageb.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.grid1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.grid_ins_stageb)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
@@ -1602,10 +1466,8 @@ namespace GUI
             this.pn_ins_stagea.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.grid_ins_stagea)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.grid_short_displacement_result)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.bufferedImageViewer3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pic_side1_0_01)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.grid_long_displacement_result)).EndInit();
+            this.groupBox1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.grid_measurement_result)).EndInit();
             this.ResumeLayout(false);
 
 		}
@@ -1617,7 +1479,6 @@ namespace GUI
         private System.Windows.Forms.Timer tmr_reason;
         private System.Windows.Forms.Button btn_cylinder;
         private System.Windows.Forms.Button btn_setting;
-        private EF.Controls.Grid grid_yield;
         private System.Windows.Forms.Button btn_yield_reset;
         private System.Windows.Forms.GroupBox groupBox2;
         private System.Windows.Forms.Label lb_recipe_info_3d_scan;
@@ -1659,23 +1520,14 @@ namespace GUI
         private System.Windows.Forms.Label lb_total_ng_box;
         private System.Windows.Forms.Label lb_total_ok_box;
         private System.Windows.Forms.GroupBox gb_yield;
-        private System.Windows.Forms.Button btn_popup_tact;
         private System.Windows.Forms.Button btn_door_status;
-        private System.Windows.Forms.Button button24;
-        private BufferedImageViewer bufferedImageViewer2;
-        private BufferedImageViewer bufferedImageViewer1;
-        private System.Windows.Forms.Button button23;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Panel panel22;
         private System.Windows.Forms.Panel pn_ins_stageb;
-        private System.Windows.Forms.Label label57;
-        private System.Windows.Forms.Label label58;
-        private System.Windows.Forms.Label label60;
+        private System.Windows.Forms.Label lb_ins_stageb_pos;
         private System.Windows.Forms.Label lb_title_ins_stageb;
         private EF.Controls.LED led_ins_stageb;
-        private System.Windows.Forms.Panel panel28;
-        private System.Windows.Forms.Panel panel29;
-        private EF.Controls.Grid grid1;
+        private EF.Controls.Grid grid_ins_stageb;
         private System.Windows.Forms.Panel pn_openr_a_inspection;
         private System.Windows.Forms.PictureBox pictureBox11;
         private System.Windows.Forms.Label label2;
@@ -1699,12 +1551,6 @@ namespace GUI
         private EF.Controls.Grid grid_ins_stagea;
         private System.Windows.Forms.PictureBox pictureBox3;
         private EF.Controls.LED led_tray_transfer_up;
-        private EF.Controls.Grid grid_short_displacement_result;
-        private System.Windows.Forms.Button button26;
-        private System.Windows.Forms.Button button25;
-        private BufferedImageViewer bufferedImageViewer3;
-        private BufferedImageViewer pic_side1_0_01;
-        private EF.Controls.Grid grid_long_displacement_result;
         private System.Windows.Forms.PictureBox pictureBox1;
         private EF.Controls.LED led3;
         private System.Windows.Forms.Panel pn_3d_scan_inspection;
@@ -1713,5 +1559,13 @@ namespace GUI
         private System.Windows.Forms.PictureBox pictureBox6;
         private System.Windows.Forms.Panel pn_telecentric_inspection;
         private System.Windows.Forms.PictureBox pictureBox5;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.Button btn_ins_stagea_manual_init;
+        private System.Windows.Forms.Button btn_ins_stageb_manual_init;
+        private System.Windows.Forms.Label lb_ins_stageb_motor;
+        private EF.Controls.PictureBox_Extend pic_open_ra;
+        private EF.Controls.PictureBox_Extend pic_open_rb;
+        private EF.Controls.PictureBox_Extend pic_telecentric;
+        private EF.Controls.Grid grid_measurement_result;
     }
 }

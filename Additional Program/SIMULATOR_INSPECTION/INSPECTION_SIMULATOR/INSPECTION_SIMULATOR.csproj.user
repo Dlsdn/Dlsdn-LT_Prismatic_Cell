@@ -2,7 +2,7 @@
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
     <StartAction>Program</StartAction>
-    <StartProgram>D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\SIMULATOR_INSPECTION\INSPECTION_SIMULATOR.exe</StartProgram>
-    <StartWorkingDirectory>D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\SIMULATOR_INSPECTION\</StartWorkingDirectory>
+    <StartProgram>D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\INSPECTION_SIMULATOR.exe</StartProgram>
+    <StartWorkingDirectory>D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\</StartWorkingDirectory>
   </PropertyGroup>
 </Project>

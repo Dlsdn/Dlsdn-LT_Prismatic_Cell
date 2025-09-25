@@ -1,0 +1,5 @@
+﻿10:21:08.052	[INSPECTION_SIMULATOR]Main.Main_Load() Fail
+Error Message : Path file : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\Additional Program\SIMULATOR_INSPECTION\config.ini
+Section : 'OPEN_RA1', Key : 'LOCAL_IP'
+Data empty
+Stack Trace :    위치: INSPECTION_SIMULATOR.Main.Main_Load(Object sender, EventArgs e) 파일 D:\GIT_SERVER\es_202504_bat_aoi_capinspection_lt_camerahousing_3\Additional Program\SIMULATOR_INSPECTION\INSPECTION_SIMULATOR\Main.cs:줄 75

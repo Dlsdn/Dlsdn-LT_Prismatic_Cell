@@ -1,0 +1,485 @@
+﻿10:01:32.404	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:01:32.408	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:01:32.408	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:01:32.408	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:01:32.412	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+10:01:32.412	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+10:01:32.413	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+10:01:32.414	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+10:01:41.393	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 5,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100133",
+  "type": "opening_radiusa1",
+  "unique_id": [
+    "20250924100133_002"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    2
+  ],
+  "section": 0
+}
+10:01:41.440	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 5,
+  "type": "opening_radiusa1"
+}
+10:01:41.469	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "judge": "OK"
+}
+10:01:41.502	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "unit_pos": 1,
+  "unit_no": 2,
+  "judge": "opening_radiusa1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100133",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 2,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100133_002",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:01:41.574	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 6,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100133",
+  "type": "telecentric1",
+  "unique_id": [
+    "20250924100133_002"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    2
+  ],
+  "section": 0
+}
+10:01:41.602	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 6,
+  "type": "telecentric1"
+}
+10:01:41.624	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "judge": "OK"
+}
+10:01:41.641	TELECENTRIC1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "unit_pos": 1,
+  "unit_no": 2,
+  "judge": "telecentric1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100133",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 2,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100133_002",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:01:48.149	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 7,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100133",
+  "type": "opening_radiusb1",
+  "unique_id": [
+    "20250924100133_002"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    2
+  ],
+  "section": 0
+}
+10:01:48.178	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 7,
+  "type": "opening_radiusb1"
+}
+10:01:48.205	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "judge": "OK"
+}
+10:01:48.259	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "unit_pos": 1,
+  "unit_no": 2,
+  "judge": "opening_radiusb1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100133",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 2,
+      "judge": "NG",
+      "reason": "BURR",
+      "unique_id": "20250924100133_002",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:02:46.047	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 61130]) Start
+10:02:46.048	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 61131]) Start
+10:02:46.050	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 61132]) Start
+10:02:46.052	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 61133]) Start
+10:03:07.383	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:03:07.384	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:03:07.384	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:03:07.385	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+10:03:07.481	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+10:03:07.481	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+10:03:07.481	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+10:03:07.484	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+10:03:16.440	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 5,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100308",
+  "type": "opening_radiusa1",
+  "unique_id": [
+    "20250924100308_003"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    3
+  ],
+  "section": 0
+}
+10:03:16.493	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 5,
+  "type": "opening_radiusa1"
+}
+10:03:16.517	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "judge": "OK"
+}
+10:03:16.551	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 5,
+  "type": "opening_radiusa1",
+  "unit_pos": 1,
+  "unit_no": 3,
+  "judge": "opening_radiusa1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100308",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 3,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100308_003",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:03:16.604	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 6,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100308",
+  "type": "telecentric1",
+  "unique_id": [
+    "20250924100308_003"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    3
+  ],
+  "section": 0
+}
+10:03:16.631	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 6,
+  "type": "telecentric1"
+}
+10:03:16.652	TELECENTRIC1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "judge": "OK"
+}
+10:03:16.667	TELECENTRIC1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 6,
+  "type": "telecentric1",
+  "unit_pos": 1,
+  "unit_no": 3,
+  "judge": "telecentric1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100308",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 3,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100308_003",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:03:23.155	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 7,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100308",
+  "type": "opening_radiusb1",
+  "unique_id": [
+    "20250924100308_003"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    3
+  ],
+  "section": 0
+}
+10:03:23.181	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 7,
+  "type": "opening_radiusb1"
+}
+10:03:23.205	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "judge": "OK"
+}
+10:03:23.243	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 7,
+  "type": "opening_radiusb1",
+  "unit_pos": 1,
+  "unit_no": 3,
+  "judge": "opening_radiusb1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100308",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 3,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100308_003",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}
+10:03:28.721	TD_SCAN1 : RECEIVE : {
+  "_cmd": "grab",
+  "_seq": 8,
+  "cell_index": [
+    1
+  ],
+  "lot_id": "TB_20250924",
+  "run_mode": "Auto",
+  "tray_id": "TRAY_20250924100308",
+  "type": "td_scan1",
+  "unique_id": [
+    "20250924100308_003"
+  ],
+  "unit_pos": 1,
+  "unit_no": [
+    3
+  ],
+  "section": 0
+}
+10:03:28.766	TD_SCAN1 : SEND : {
+  "_cmd": "grab_ack",
+  "_seq": 8,
+  "type": "td_scan1"
+}
+10:03:28.791	TD_SCAN1 : SEND : {
+  "_cmd": "grab_done",
+  "_seq": 8,
+  "type": "td_scan1",
+  "judge": "OK"
+}
+10:03:28.828	TD_SCAN1 : SEND : {
+  "_cmd": "process_done",
+  "_seq": 8,
+  "type": "td_scan1",
+  "unit_pos": 1,
+  "unit_no": 3,
+  "judge": "td_scan1",
+  "lot_id": "TB_20250924",
+  "tray_id": "TRAY_20250924100308",
+  "section": 0,
+  "judges": [
+    {
+      "unit_no": 3,
+      "judge": "OK",
+      "reason": "OK",
+      "unique_id": "20250924100308_003",
+      "code_width": 0.0,
+      "code_height": 0.0,
+      "code_length": 0.0,
+      "can_beading_length": 0.0,
+      "can_length": null,
+      "datacode_datacode": null
+    }
+  ]
+}

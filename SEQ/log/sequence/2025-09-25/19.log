@@ -1,0 +1,237 @@
+﻿19:41:47.110	************************************************************ Sequence_SVM START : 0 ************************************************************
+19:41:47.162	************************************************************ Sequence_SVM START : 1 ************************************************************
+19:41:47.194	************************************************************ Manager_INS_StageA START ************************************************************
+19:41:47.224	************************************************************ Manager_INS_StageB START ************************************************************
+19:41:47.256	************************************************************ Control_Mode START ************************************************************
+19:41:47.351	************************************************************ Scheduler START ************************************************************
+19:41:47.422	************************************************************ Simulation START ************************************************************
+19:41:48.505	Scheduler_Recipe() Recipe File Change[->TEST1]
+19:41:48.513	*** Set_Read_Recipe_Item Start ***
+19:41:48.526	*** Set_Read_Recipe_Item : Internal DB Clear ***
+19:41:48.526	*** Set_Read_Recipe_Item : [Body] ***
+19:41:48.526	*** Set_Read_Recipe_Item : Inspection_Open_RB@Enable ***
+19:41:48.526	*** Set_Read_Recipe_Item : Inspection_Open_RA@Enable ***
+19:41:48.526	*** Set_Read_Recipe_Item : Inspection_3D_Scan@Enable ***
+19:41:48.526	*** Set_Read_Recipe_Item : Inspection_Telecentric@Enable ***
+19:41:48.526	*** Set_Read_Recipe_Item : [MotorPos] ***
+19:41:48.526	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@WAIT@INS_Stage_X_WAIT@0 ***
+19:41:48.529	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L4@INS_Stage_X_L4@0 ***
+19:41:48.530	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T4@INS_Stage_X_T4@0 ***
+19:41:48.530	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_STARTPOS@INS_Stage_X_3DScan_STARTPOS@0 ***
+19:41:48.530	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LOAD@INS_Stage_X_LOAD@0 ***
+19:41:48.530	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LongB_STARTPOS@INS_Stage_X_LongB_STARTPOS@0 ***
+19:41:48.530	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_Wait@INS_Stage_X_3DScan_Wait@10 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L2@INS_Stage_X_L2@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T2@INS_Stage_X_T2@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T5@INS_Stage_X_T5@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@Telecentric_STARTPOS@INS_Stage_X_Telecentric_STARTPOS@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L1@INS_Stage_X_L1@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T1@INS_Stage_X_T1@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRA_STARTPOS@INS_Stage_X_OpenRA_STARTPOS@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L3@INS_Stage_X_L3@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRB_STARTPOS@INS_Stage_X_OpenRB_STARTPOS@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T3@INS_Stage_X_T3@0 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@WAIT@INS_Stage_Z_WAIT@40 ***
+19:41:48.531	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L4@INS_Stage_Z_L4@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Value@INS_Stage_Z_ShortA_Value@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T4@INS_Stage_Z_T4@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightDownOffset@INS_Stage_Z_LongA_HeightDownOffset@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightDownOffset@INS_Stage_Z_LongB_HeightDownOffset@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightUpOffset@INS_Stage_Z_LongB_HeightUpOffset@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LOAD@INS_Stage_Z_LOAD@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Value@INS_Stage_Z_LongA_Value@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightValue@INS_Stage_Z_LongA_HeightValue@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_STARTPOS@INS_Stage_Z_LongB_STARTPOS@0 ***
+19:41:48.533	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L2@INS_Stage_Z_L2@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T2@INS_Stage_Z_T2@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightValue@INS_Stage_Z_Short_HeightValue@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T5@INS_Stage_Z_T5@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightUpOffset@INS_Stage_Z_LongA_HeightUpOffset@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Telecentric_STARTPOS@INS_Stage_Z_Telecentric_STARTPOS@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Tolerance@INS_Stage_Z_LongA_Tolerance@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightTolerance@INS_Stage_Z_LongA_HeightTolerance@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightDownOffset@INS_Stage_Z_Short_HeightDownOffset@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L1@INS_Stage_Z_L1@0 ***
+19:41:48.535	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightValue@INS_Stage_Z_LongB_HeightValue@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T1@INS_Stage_Z_T1@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRA_STARTPOS@INS_Stage_Z_OpenRA_STARTPOS@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightUpOffset@INS_Stage_Z_Short_HeightUpOffset@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Tolerance@INS_Stage_Z_ShortA_Tolerance@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightTolerance@INS_Stage_Z_LongB_HeightTolerance@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L3@INS_Stage_Z_L3@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRB_STARTPOS@INS_Stage_Z_OpenRB_STARTPOS@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T3@INS_Stage_Z_T3@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightTolerance@INS_Stage_Z_Short_HeightTolerance@0 ***
+19:41:48.536	*** Set_Read_Recipe_Item : [MotorVel] ***
+19:41:48.536	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@FAST@Vel_INS_Stage_X_FAST@100@1@1 ***
+19:41:48.539	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@FAST@Vel_INS_Stage_Z_FAST@1@1@1 ***
+19:41:48.539	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@SLOW@Vel_INS_Stage_Z_SLOW@1@1@1 ***
+19:41:48.542	*** Set_Recipe_Update Start ***
+19:41:48.543	*** INS Stage Load Complete ***
+19:41:48.543	*** Long Displacement A Load Complete ***
+19:41:48.543	*** Opening Radius A Load Complete ***
+19:41:48.543	*** Telecentric Load Complete ***
+19:41:48.543	*** Short Displacement Load Complete ***
+19:41:48.543	*** Opening Radius B Load Complete ***
+19:41:48.543	*** Long Displacement B Load Complete ***
+19:41:48.543	*** 3D Line Scan Load Complete ***
+19:41:48.543	*** Set_Recipe_Update End ***
+19:41:50.503	!!!!!!!!!!!!!!!  LOT Control Status Change : END → PAUSE
+19:44:38.893	************************************************************ Sequence_SVM START : 0 ************************************************************
+19:44:38.937	************************************************************ Sequence_SVM START : 1 ************************************************************
+19:44:38.969	************************************************************ Manager_INS_StageA START ************************************************************
+19:44:39.029	************************************************************ Manager_INS_StageB START ************************************************************
+19:44:39.073	************************************************************ Control_Mode START ************************************************************
+19:44:39.170	************************************************************ Scheduler START ************************************************************
+19:44:39.232	************************************************************ Simulation START ************************************************************
+19:44:40.318	Scheduler_Recipe() Recipe File Change[->TEST1]
+19:44:40.325	*** Set_Read_Recipe_Item Start ***
+19:44:40.330	*** Set_Read_Recipe_Item : Internal DB Clear ***
+19:44:40.330	*** Set_Read_Recipe_Item : [Body] ***
+19:44:40.330	*** Set_Read_Recipe_Item : Inspection_Open_RB@Enable ***
+19:44:40.330	*** Set_Read_Recipe_Item : Inspection_Open_RA@Enable ***
+19:44:40.330	*** Set_Read_Recipe_Item : Inspection_3D_Scan@Enable ***
+19:44:40.330	*** Set_Read_Recipe_Item : Inspection_Telecentric@Enable ***
+19:44:40.330	*** Set_Read_Recipe_Item : [MotorPos] ***
+19:44:40.330	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@WAIT@INS_Stage_X_WAIT@0 ***
+19:44:40.334	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L4@INS_Stage_X_L4@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T4@INS_Stage_X_T4@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_STARTPOS@INS_Stage_X_3DScan_STARTPOS@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LOAD@INS_Stage_X_LOAD@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LongB_STARTPOS@INS_Stage_X_LongB_STARTPOS@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_Wait@INS_Stage_X_3DScan_Wait@10 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L2@INS_Stage_X_L2@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T2@INS_Stage_X_T2@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T5@INS_Stage_X_T5@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@Telecentric_STARTPOS@INS_Stage_X_Telecentric_STARTPOS@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L1@INS_Stage_X_L1@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T1@INS_Stage_X_T1@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRA_STARTPOS@INS_Stage_X_OpenRA_STARTPOS@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L3@INS_Stage_X_L3@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRB_STARTPOS@INS_Stage_X_OpenRB_STARTPOS@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T3@INS_Stage_X_T3@0 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@WAIT@INS_Stage_Z_WAIT@40 ***
+19:44:40.335	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L4@INS_Stage_Z_L4@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Value@INS_Stage_Z_ShortA_Value@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T4@INS_Stage_Z_T4@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightDownOffset@INS_Stage_Z_LongA_HeightDownOffset@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightDownOffset@INS_Stage_Z_LongB_HeightDownOffset@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightUpOffset@INS_Stage_Z_LongB_HeightUpOffset@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LOAD@INS_Stage_Z_LOAD@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Value@INS_Stage_Z_LongA_Value@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightValue@INS_Stage_Z_LongA_HeightValue@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_STARTPOS@INS_Stage_Z_LongB_STARTPOS@0 ***
+19:44:40.337	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L2@INS_Stage_Z_L2@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T2@INS_Stage_Z_T2@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightValue@INS_Stage_Z_Short_HeightValue@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T5@INS_Stage_Z_T5@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightUpOffset@INS_Stage_Z_LongA_HeightUpOffset@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Telecentric_STARTPOS@INS_Stage_Z_Telecentric_STARTPOS@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Tolerance@INS_Stage_Z_LongA_Tolerance@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightTolerance@INS_Stage_Z_LongA_HeightTolerance@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightDownOffset@INS_Stage_Z_Short_HeightDownOffset@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L1@INS_Stage_Z_L1@0 ***
+19:44:40.340	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightValue@INS_Stage_Z_LongB_HeightValue@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T1@INS_Stage_Z_T1@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRA_STARTPOS@INS_Stage_Z_OpenRA_STARTPOS@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightUpOffset@INS_Stage_Z_Short_HeightUpOffset@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Tolerance@INS_Stage_Z_ShortA_Tolerance@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightTolerance@INS_Stage_Z_LongB_HeightTolerance@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L3@INS_Stage_Z_L3@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRB_STARTPOS@INS_Stage_Z_OpenRB_STARTPOS@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T3@INS_Stage_Z_T3@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightTolerance@INS_Stage_Z_Short_HeightTolerance@0 ***
+19:44:40.342	*** Set_Read_Recipe_Item : [MotorVel] ***
+19:44:40.342	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@FAST@Vel_INS_Stage_X_FAST@100@1@1 ***
+19:44:40.346	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@FAST@Vel_INS_Stage_Z_FAST@1@1@1 ***
+19:44:40.346	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@SLOW@Vel_INS_Stage_Z_SLOW@1@1@1 ***
+19:44:40.349	*** Set_Recipe_Update Start ***
+19:44:40.350	*** INS Stage Load Complete ***
+19:44:40.350	*** Long Displacement A Load Complete ***
+19:44:40.350	*** Opening Radius A Load Complete ***
+19:44:40.350	*** Telecentric Load Complete ***
+19:44:40.350	*** Short Displacement Load Complete ***
+19:44:40.350	*** Opening Radius B Load Complete ***
+19:44:40.350	*** Long Displacement B Load Complete ***
+19:44:40.350	*** 3D Line Scan Load Complete ***
+19:44:40.350	*** Set_Recipe_Update End ***
+19:44:42.328	!!!!!!!!!!!!!!!  LOT Control Status Change : END → PAUSE
+19:45:42.814	************************************************************ Sequence_SVM START : 0 ************************************************************
+19:45:42.858	************************************************************ Sequence_SVM START : 1 ************************************************************
+19:45:42.891	************************************************************ Manager_INS_StageA START ************************************************************
+19:45:42.938	************************************************************ Manager_INS_StageB START ************************************************************
+19:45:42.998	************************************************************ Control_Mode START ************************************************************
+19:45:43.123	************************************************************ Scheduler START ************************************************************
+19:45:43.202	************************************************************ Simulation START ************************************************************
+19:45:44.264	Scheduler_Recipe() Recipe File Change[->TEST1]
+19:45:44.268	*** Set_Read_Recipe_Item Start ***
+19:45:44.276	*** Set_Read_Recipe_Item : Internal DB Clear ***
+19:45:44.276	*** Set_Read_Recipe_Item : [Body] ***
+19:45:44.276	*** Set_Read_Recipe_Item : Inspection_Open_RB@Enable ***
+19:45:44.276	*** Set_Read_Recipe_Item : Inspection_Open_RA@Enable ***
+19:45:44.276	*** Set_Read_Recipe_Item : Inspection_3D_Scan@Enable ***
+19:45:44.276	*** Set_Read_Recipe_Item : Inspection_Telecentric@Enable ***
+19:45:44.276	*** Set_Read_Recipe_Item : [MotorPos] ***
+19:45:44.276	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@WAIT@INS_Stage_X_WAIT@0 ***
+19:45:44.280	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L4@INS_Stage_X_L4@0 ***
+19:45:44.281	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T4@INS_Stage_X_T4@0 ***
+19:45:44.281	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_STARTPOS@INS_Stage_X_3DScan_STARTPOS@0 ***
+19:45:44.281	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LOAD@INS_Stage_X_LOAD@0 ***
+19:45:44.281	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@LongB_STARTPOS@INS_Stage_X_LongB_STARTPOS@0 ***
+19:45:44.281	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@3DScan_Wait@INS_Stage_X_3DScan_Wait@10 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L2@INS_Stage_X_L2@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T2@INS_Stage_X_T2@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T5@INS_Stage_X_T5@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@Telecentric_STARTPOS@INS_Stage_X_Telecentric_STARTPOS@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L1@INS_Stage_X_L1@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T1@INS_Stage_X_T1@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRA_STARTPOS@INS_Stage_X_OpenRA_STARTPOS@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@L3@INS_Stage_X_L3@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@OpenRB_STARTPOS@INS_Stage_X_OpenRB_STARTPOS@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@T3@INS_Stage_X_T3@0 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@WAIT@INS_Stage_Z_WAIT@40 ***
+19:45:44.282	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L4@INS_Stage_Z_L4@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Value@INS_Stage_Z_ShortA_Value@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T4@INS_Stage_Z_T4@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightDownOffset@INS_Stage_Z_LongA_HeightDownOffset@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightDownOffset@INS_Stage_Z_LongB_HeightDownOffset@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightUpOffset@INS_Stage_Z_LongB_HeightUpOffset@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LOAD@INS_Stage_Z_LOAD@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Value@INS_Stage_Z_LongA_Value@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightValue@INS_Stage_Z_LongA_HeightValue@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_STARTPOS@INS_Stage_Z_LongB_STARTPOS@0 ***
+19:45:44.284	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L2@INS_Stage_Z_L2@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T2@INS_Stage_Z_T2@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightValue@INS_Stage_Z_Short_HeightValue@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T5@INS_Stage_Z_T5@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightUpOffset@INS_Stage_Z_LongA_HeightUpOffset@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Telecentric_STARTPOS@INS_Stage_Z_Telecentric_STARTPOS@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_Tolerance@INS_Stage_Z_LongA_Tolerance@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongA_HeightTolerance@INS_Stage_Z_LongA_HeightTolerance@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightDownOffset@INS_Stage_Z_Short_HeightDownOffset@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L1@INS_Stage_Z_L1@0 ***
+19:45:44.287	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightValue@INS_Stage_Z_LongB_HeightValue@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T1@INS_Stage_Z_T1@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRA_STARTPOS@INS_Stage_Z_OpenRA_STARTPOS@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightUpOffset@INS_Stage_Z_Short_HeightUpOffset@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@ShortA_Tolerance@INS_Stage_Z_ShortA_Tolerance@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@LongB_HeightTolerance@INS_Stage_Z_LongB_HeightTolerance@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@L3@INS_Stage_Z_L3@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@OpenRB_STARTPOS@INS_Stage_Z_OpenRB_STARTPOS@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@T3@INS_Stage_Z_T3@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@Short_HeightTolerance@INS_Stage_Z_Short_HeightTolerance@0 ***
+19:45:44.289	*** Set_Read_Recipe_Item : [MotorVel] ***
+19:45:44.289	*** Set_Read_Recipe_Item : INS_Stage_X@SV@0@FAST@Vel_INS_Stage_X_FAST@100@1@1 ***
+19:45:44.294	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@FAST@Vel_INS_Stage_Z_FAST@1@1@1 ***
+19:45:44.295	*** Set_Read_Recipe_Item : INS_Stage_Z@SV@1@SLOW@Vel_INS_Stage_Z_SLOW@1@1@1 ***
+19:45:44.298	*** Set_Recipe_Update Start ***
+19:45:44.299	*** INS Stage Load Complete ***
+19:45:44.299	*** Long Displacement A Load Complete ***
+19:45:44.299	*** Opening Radius A Load Complete ***
+19:45:44.299	*** Telecentric Load Complete ***
+19:45:44.299	*** Short Displacement Load Complete ***
+19:45:44.299	*** Opening Radius B Load Complete ***
+19:45:44.300	*** Long Displacement B Load Complete ***
+19:45:44.300	*** 3D Line Scan Load Complete ***
+19:45:44.300	*** Set_Recipe_Update End ***
+19:45:46.271	!!!!!!!!!!!!!!!  LOT Control Status Change : END → PAUSE

@@ -230,26 +230,29 @@ namespace SEQ
 					m_strmake_field += ", `RUN_MODE` varchar(7) NULL DEFAULT NULL";
 					m_strmake_field += ", `COMPLETED_POS` varchar(15) NULL DEFAULT NULL";
 
+					m_strmake_field += ", `LONG_DISPLACEMENTA_JUDGE` varchar(10) NULL DEFAULT NULL";
+					m_strmake_field += ", `LONG_DISPLACEMENTA_HEIGHT_JUDGE` varchar(10) NULL DEFAULT NULL";
+					m_strmake_field += ", `SHORT_DISPLACEMENTA_JUDGE`  varchar(10) NULL DEFAULT NULL";
+					m_strmake_field += ", `SHORT_DISPLACEMENTA_HEIGHT_JUDGE`  varchar(10) NULL DEFAULT NULL";
+					m_strmake_field += ", `LONG_DISPLACEMENTB_HEIGHT_JUDGE` varchar(10) NULL DEFAULT NULL";
+					
 					m_strmake_field += ", `L1` varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `L2`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `L3`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `L4`  varchar(10) NULL DEFAULT NULL";
-
-					m_strmake_field += ", `LONG_DISPLACEMENT_HEIGHT` varchar(10) NULL DEFAULT NULL";
-					m_strmake_field += ", `LONG_DISPLACEMENTA_HEIGHT_JUDGE` varchar(10) NULL DEFAULT NULL";
-					m_strmake_field += ", `LONG_DISPLACEMENTB_HEIGHT` varchar(10) NULL DEFAULT NULL";
-					m_strmake_field += ", `LONG_DISPLACEMENTB_HEIGHT_JUDGE` varchar(10) NULL DEFAULT NULL";
+					m_strmake_field += ", `LONG_DISPLACEMENTA_HEIGHT` varchar(10) NULL DEFAULT NULL";
 
 					m_strmake_field += ", `T1`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `T2`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `T3`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `T4`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `T5`  varchar(10) NULL DEFAULT NULL";
-					m_strmake_field += ", `SHORT_DISPLACEMENTA_JUDGE`  varchar(10) NULL DEFAULT NULL";
-					m_strmake_field += ", `SHORT_DISPLACEMENTA_HEIGHT_JUDGE`  varchar(10) NULL DEFAULT NULL";
+
 					m_strmake_field += ", `SHORT_DISPLACEMENTA_HEIGHT`  varchar(10) NULL DEFAULT NULL";
 					m_strmake_field += ", `SHORT_DISPLACEMENTB_HEIGHT`  varchar(10) NULL DEFAULT NULL";
 
+					m_strmake_field += ", `LONG_DISPLACEMENTB_HEIGHT` varchar(10) NULL DEFAULT NULL";
+					
 					m_strmake_field += ", PRIMARY KEY (`ID`, `INNER_ID`)";
 
 					Thread thread_queue			= new Thread(new ParameterizedThreadStart(Thread_Queue));
@@ -627,10 +630,10 @@ namespace SEQ
 									tsdata.strunit_no		= strpin_number;
 									tsdata.nfinal_reason	= 0;
 
-									Final_Judge_Update(strjudge_opening_radius_a,	strreason_opening_radius_a,	xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA,		ref tsdata.strjudge_opening_radiusa,	ref tsdata.nreason_opening_radiusa,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
-									Final_Judge_Update(strjudge_opening_radius_b,	strreason_opening_radius_b,	xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB,		ref tsdata.strjudge_opening_radiusb,	ref tsdata.nreason_opening_radiusb,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
-									Final_Judge_Update(strjudge_telecentric,		strreason_telecentric,		xInspection_Data.teINSPECTION_MODULE.TELECENTRIC,			ref tsdata.strjudge_telecentric,		ref tsdata.nreason_telecentric,		ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
-									Final_Judge_Update(strjudge_3d_line_scan,		strreason_3d_line_scan,		xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN,			ref tsdata.strjudge_3d_line_scan,		ref tsdata.nreason_3d_line_scan,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
+									Final_Judge_Update(strjudge_opening_radius_a,	strreason_opening_radius_a,	xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1,		ref tsdata.strjudge_opening_radiusa,	ref tsdata.nreason_opening_radiusa,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
+									Final_Judge_Update(strjudge_opening_radius_b,	strreason_opening_radius_b,	xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1,		ref tsdata.strjudge_opening_radiusb,	ref tsdata.nreason_opening_radiusb,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
+									Final_Judge_Update(strjudge_telecentric,		strreason_telecentric,		xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1,			ref tsdata.strjudge_telecentric,		ref tsdata.nreason_telecentric,		ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
+									Final_Judge_Update(strjudge_3d_line_scan,		strreason_3d_line_scan,		xInspection_Data.teINSPECTION_MODULE.TD_SCAN1,			ref tsdata.strjudge_3d_line_scan,		ref tsdata.nreason_3d_line_scan,	ref tsdata.strfinal_reason, ref tsdata.nfinal_reason, ref tsdata.strfinal_type);
 									
 
 									dtData1[strid]			= tsdata;
@@ -839,9 +842,9 @@ namespace SEQ
 									nid, 
 									strDate_Time, 
 									strInnerID_Date_Time, 
-									npin_number + 1, 
+									npin_number + 1,
+									strLotID,
 									strTrayID, 
-									strLotID, 
 									strRecipe,
 									npin_number + 11,
 									npin_number + 1);
@@ -865,6 +868,63 @@ namespace SEQ
 				m_alarm._Set_Post((int)xDefine.teALARM_NO.SCH_DB_UPDATE_ERROR, "- Insert_ID");
 
 				xUtility_Ex_Log._Write(m_log, ex, "xDB.Insert_ID({0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}) Fail", 
+												   strTable_Name, strDate_Time, nStart_ID, nInsert_Count, strInnerID_Date_Time, strLotID, strTrayID, strRecipe);
+
+				return -1;
+			}
+
+			return 1;
+		}
+
+		public static int				Insert_ID(string strTable_Name, string strDate_Time, int nStart_ID, int nInsert_Count, string strInnerID_Date_Time, 
+												  string strTrayID, string strLotID, string strRecipe, string strRunMode)
+		{
+			try
+			{
+				int npin_number = -1;
+				StringBuilder sb = new StringBuilder();
+				for (int nid = nStart_ID; nid < (nStart_ID + nInsert_Count); nid++)
+				{
+					if (sb.Length > 0)
+					{
+						sb.Append(",");
+						sb.AppendLine();
+					}
+
+					npin_number++;
+					// VALUES 순서: ID, DATE_TIME, INNER_ID, TRAY_ID, LOT_ID, RECIPE, CELL_INDEX, PIN_NUMBER, RUN_MODE
+					sb.AppendFormat("({0}, '{1}', '{2}_{3:000}', '{4}', '{5}', '{6}', {7}, {8}, '{9}')",
+									nid,
+									strDate_Time,
+									strInnerID_Date_Time,
+									npin_number + 1,
+									strTrayID, // TRAY_ID
+									strLotID, // LOT_ID
+									strRecipe, // RECIPE
+									npin_number + 11, // CELL_INDEX
+									npin_number + 1, // PIN_NUMBER
+									strRunMode); // RUN_MODE
+				}
+
+				using (MySqlConnection sql_connection = new MySqlConnection(m_strconnection_string_db_yes))
+				{
+					using (MySqlCommand sql_command = sql_connection.CreateCommand())
+					{
+						sql_connection.Open();
+
+						sql_command.CommandText = string.Format("INSERT INTO `{0}`(`{1}`,`{2}`,`{3}`,`{4}`,`{5}`,`{6}`,`{7}`,`{8}`,`{9}`) VALUES{10};",
+																strTable_Name,teDB_FIELD.ID, teDB_FIELD.DATE_TIME, teDB_FIELD.INNER_ID,
+																teDB_FIELD.TRAY_ID, teDB_FIELD.LOT_ID, teDB_FIELD.RECIPE, teDB_FIELD.CELL_INDEX, teDB_FIELD.PIN_NUMBER, teDB_FIELD.RUN_MODE,
+					sb.ToString());
+						sql_command.ExecuteNonQuery();
+					}
+				}
+			}
+			catch (Exception ex)
+			{
+				m_alarm._Set_Post((int)xDefine.teALARM_NO.SCH_DB_UPDATE_ERROR, "- Insert_ID");
+
+				xUtility_Ex_Log._Write(m_log, ex, "xDB.Insert_ID({0}, {1}, {2}, {3}, {4}, {5}, {6}, {7}) Fail",
 												   strTable_Name, strDate_Time, nStart_ID, nInsert_Count, strInnerID_Date_Time, strLotID, strTrayID, strRecipe);
 
 				return -1;
@@ -1742,8 +1802,8 @@ namespace SEQ
 							
 							break;
 						case teQUEUE_DATA_TYPE.CREATE_TABLE:			if (Is_Table(tsqueue.strmake_name) < 0)	Create_Table(tsqueue.strmake_name);											break;
-						case teQUEUE_DATA_TYPE.INSERT:					Insert_ID(tsqueue.strtable_name, tsqueue.ltstrinsert_lotid, tsqueue.strdate_time, tsqueue.ninsert_start_id, tsqueue.ninsert_count,
-																				  tsqueue.strinsert_innerid_date_time, tsqueue.strinsert_trayid, tsqueue.strinsert_recipe, tsqueue.strinsert_run_mode); break;
+						case teQUEUE_DATA_TYPE.INSERT:					Insert_ID(tsqueue.strtable_name, tsqueue.strdate_time, tsqueue.ninsert_start_id, tsqueue.ninsert_count,
+																				  tsqueue.strinsert_innerid_date_time, tsqueue.strinsert_trayid, tsqueue.strinsert_lotid,tsqueue.strinsert_recipe, tsqueue.strinsert_run_mode); break;
 						case teQUEUE_DATA_TYPE.UPDATE_ID1_VALUE1:		Update(tsqueue.strtable_name, tsqueue.strupdate_id, tsqueue.teupdate_db_field, tsqueue.strupdate_value);			break;
 						case teQUEUE_DATA_TYPE.UPDATE_ID1_VALUEn:		Update(tsqueue.strtable_name, tsqueue.strupdate_id, tsqueue.ltupdate_db_field, tsqueue.ltupdate_value);				break;
 						case teQUEUE_DATA_TYPE.UPDATE_IDn_VALUE1:		Update(tsqueue.strtable_name, tsqueue.ltupdate_id, tsqueue.teupdate_db_field, tsqueue.strupdate_value);				break;

@@ -1,0 +1,36 @@
+﻿14:27:54.685	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+14:27:54.686	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 6,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+14:27:54.688	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 5,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+14:27:54.692	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+14:27:54.693	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 6,
+  "type": "td_scan",
+  "judge": "OK"
+}
+14:27:54.693	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 5,
+  "type": "telecentric",
+  "judge": "OK"
+}

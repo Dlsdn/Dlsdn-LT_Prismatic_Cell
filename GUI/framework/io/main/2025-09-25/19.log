@@ -1,0 +1,15 @@
+﻿19:41:58.234	xIO.__Set_Server(EF.IO.DATE.TIME, 2025-09-25 19:41:58.231) Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Send_IO_Collection(String strName, String strValue)
+   위치: Launcher.IO.xIO.__Set_Server(tsIO_INFO tsInfo, String strName, String strValue)
+19:44:47.845	xIO.__Set_List_Clear(SEQ+sSCH_CAN_Info_INS_StageA, 0) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageA
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO.__Set_List_Clear(String strName, String strClear_Value)
+19:44:49.917	xIO.__Set_List_Clear(SEQ+sSCH_CAN_Info_INS_StageB, 0) Fail
+Error Message : IO name : SEQ+sSCH_CAN_Info_INS_StageB
+IO type : STRING
+IO type not list
+Stack Trace :    위치: Launcher.IO.xIO.__Set_List_Clear(String strName, String strClear_Value)

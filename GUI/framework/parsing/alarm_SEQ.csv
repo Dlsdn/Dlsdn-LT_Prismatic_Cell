@@ -1,0 +1,40 @@
+﻿Alarm ID,Sub Module,Code,Message(Alarm Text),Description,Level(Light/Serious)
+1,,0,[INS-STAGE-X-00] 모터 구동 조건 오류,,Serious
+2,,0,[INS-STAGE-X-00] 설정한 시간 내 명령 미 완료,,Serious
+3,,0,[INS-STAGE-X-00] OEM Page 설정값 오류,,Serious
+4,,0,[INS-STAGE-X-00] 소프트에서 설정한 Limit 값 범위 벗어남,,Serious
+6,,0,[INS-STAGE-Z-01] 모터 구동 조건 오류,,Serious
+7,,0,[INS-STAGE-Z-01] 설정한 시간 내 명령 미 완료,,Serious
+8,,0,[INS-STAGE-Z-01] OEM Page 설정값 오류,,Serious
+9,,0,[INS-STAGE-Z-01] 소프트에서 설정한 Limit 값 범위 벗어남,,Serious
+101,,0,[INS-STAGE] 구동 명령 조건 오류,,Serious
+102,,0,[INS-STAGE] 설정한 시간 내 명령 미 완료,,Serious
+103,,0,[INS-STAGE] 레시피 세팅 응답 오류,,Serious
+104,,0,[INS-STAGE] 검사 완료 응답 오류,,Serious
+201,,0,[CTL-Mode] 구동 명령 조건 오류,,Serious
+301,,0,[MON-IO] EMS 버튼 누름 감지,,Serious
+302,,0,[MON-IO] Door 열림 감지,,Serious
+303,,0,[MON-IO] 전장박스 FAN 알람 감지,,Light
+304,,0,[MON-IO] Main Air#1 압력 낮음(공장단 압력 확인),,Serious
+305,,0,[MON-IO] 메인(MC) 전원 Down,,Serious
+306,,0,[MON-IO] ServoMotor EMG 전원 Down,,Serious
+307,,0,[MON-IO] 모터 구동 차단 버튼 활성화 상태,,Serious
+308,,0,[MON-IO] IO 보드 통신 오프라인,,Serious
+309,,0,[MON-IO] IO 보드 노드 통신 오프라인,,Serious
+310,,0,[MON-IO] 서보모터 노드오프라인,,Serious
+311,,0,[MON-IO] 서보모터 내부 알람 발생,,Serious
+312,,0,[MON-IO] 서보모터 Limit(+) 범위 벗어남,,Serious
+313,,0,[MON-IO] 서보모터 Limit(-) 범위 벗어남,,Serious
+314,,0,[MON-IO] EC FAN Alarm SEOSNR 감지 됨,,Serious
+315,,0,[MON-IO] EC TEMP SEOSNR 감지 됨,,Serious
+701,,0,[MON-IO]LONGA 센서 오프라인,,Serious
+702,,0,[MON-IO]LONGB 센서 오프라인,,Serious
+703,,0,[MON-IO]SHORTA 센서 오프라인,,Serious
+704,,0,[MON-IO]SHORTB 센서 오프라인,,Serious
+1001,,0,[MON-DB] NAS 마리아DB 통신 연결 실패,,Serious
+1002,,0,[MON-DB] DB Data 업데이트 오류,,Light
+1003,,0,[SCH] 설정한 시간 내 프로그램 무언정지(이동X) 감지,,Serious
+1004,,0,[SCH] Recipe 설정파일 오픈 에러,,Serious
+1005,,0,[SCH] DB VS 내부정보 CAN ID 불일치,,Serious
+9999,,0,소프트웨어 예외처리 알람 발생,,Serious
+

@@ -1,0 +1,561 @@
+﻿19:41:58.193	xManager_Module_Link_TCP_Server.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_Send_Packet(Object oData)
+19:41:58.215	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.215	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.215	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.216	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.216	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.216	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.216	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.217	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.217	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.217	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.218	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.219	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.219	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.219	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.219	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.220	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.220	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.220	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.220	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.221	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.221	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.221	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.221	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.222	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.222	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.222	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.222	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.223	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.223	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.223	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.223	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.224	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.224	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.224	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.224	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.225	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.226	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.226	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.226	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.226	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.227	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.227	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.227	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.228	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.228	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.228	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.228	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.228	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.229	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.229	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.229	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.229	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.229	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.230	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.230	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.230	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.231	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.231	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.231	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.232	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.232	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.232	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.232	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.232	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.233	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.234	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.234	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.234	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.234	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.235	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.235	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.235	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.235	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.246	xManager_Module_Link_TCP_Server.Thread_Register() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: Launcher.IO.xIO._Set(String strName, String strValue)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_Register(Object oData)
+19:41:58.246	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.246	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.247	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.247	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.247	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.248	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.248	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.249	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.249	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.249	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.250	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.250	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.251	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.251	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.252	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.252	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.253	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.253	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.253	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.254	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.254	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.254	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.254	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.255	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.255	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.255	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)
+19:41:58.256	xManager_Module_Link_TCP_Server.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Server.Thread_IO_Update(Object oData)

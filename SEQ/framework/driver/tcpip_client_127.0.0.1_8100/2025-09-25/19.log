@@ -1,0 +1,133 @@
+﻿19:41:46.681	xTCPIP_Client._Connection(127.0.0.1, 8100) Start
+19:41:46.686	xTCPIP_Client._Connection(127.0.0.1, 8100) End
+19:41:58.268	xTCPIP_Client._Disconnection() Start
+19:41:58.271	xTCPIP_Client._Disconnection() End
+19:41:58.272	xTCPIP_Client._Disconnection() Start
+19:41:58.272	xTCPIP_Client._Disconnection() OK : Not Connection
+19:41:58.275	xTCPIP_Client.OnReceive(0, 0) Fail
+Error Code : 10054
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Client.OnReceive(IAsyncResult ar)
+19:42:01.713	xTCPIP_Client.Connection() Start
+19:42:03.744	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:08.757	xTCPIP_Client.Connection() Start
+19:42:10.809	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:15.820	xTCPIP_Client.Connection() Start
+19:42:17.864	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:22.869	xTCPIP_Client.Connection() Start
+19:42:24.892	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:29.903	xTCPIP_Client.Connection() Start
+19:42:31.944	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:36.947	xTCPIP_Client.Connection() Start
+19:42:39.000	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:44.007	xTCPIP_Client.Connection() Start
+19:42:46.049	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:51.062	xTCPIP_Client.Connection() Start
+19:42:53.106	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:42:58.109	xTCPIP_Client.Connection() Start
+19:43:00.137	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:05.147	xTCPIP_Client.Connection() Start
+19:43:07.187	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:12.191	xTCPIP_Client.Connection() Start
+19:43:14.236	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:19.249	xTCPIP_Client.Connection() Start
+19:43:21.295	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:26.300	xTCPIP_Client.Connection() Start
+19:43:28.341	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:33.342	xTCPIP_Client.Connection() Start
+19:43:35.362	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:40.370	xTCPIP_Client.Connection() Start
+19:43:42.410	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:47.418	xTCPIP_Client.Connection() Start
+19:43:49.458	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:43:54.474	xTCPIP_Client.Connection() Start
+19:43:56.516	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:44:01.519	xTCPIP_Client.Connection() Start
+19:44:03.574	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:44:08.579	xTCPIP_Client.Connection() Start
+19:44:10.609	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:44:15.621	xTCPIP_Client.Connection() Start
+19:44:17.666	xTCPIP_Client.Connection() Fail1
+Error Message : 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다 127.0.0.1:8100
+Stack Trace :    위치: System.Net.Sockets.Socket.Connect(IPAddress[] addresses, Int32 port)
+   위치: System.Net.Sockets.Socket.Connect(String host, Int32 port)
+   위치: EF.Driver.xTCPIP_Client.Connection()
+19:44:38.495	xTCPIP_Client._Connection(127.0.0.1, 8100) Start
+19:45:42.411	xTCPIP_Client._Connection(127.0.0.1, 8100) Start

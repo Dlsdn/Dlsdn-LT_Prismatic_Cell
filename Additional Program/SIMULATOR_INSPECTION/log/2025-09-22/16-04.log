@@ -1,0 +1,56 @@
+﻿16:42:35.945	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65116]) Start
+16:42:35.947	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65117]) Start
+16:42:35.948	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65118]) Start
+16:42:35.950	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65119]) Start
+16:43:05.476	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65125]) Start
+16:43:05.478	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65126]) Start
+16:43:05.479	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65127]) Start
+16:43:05.481	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 65128]) Start
+16:43:19.169	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+16:43:19.169	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+16:43:19.169	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+16:43:19.170	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+16:43:19.326	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+16:43:19.326	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+16:43:19.326	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+16:43:19.326	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}

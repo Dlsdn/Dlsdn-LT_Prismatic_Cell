@@ -158,7 +158,7 @@ namespace SEQ
 
 				m_io._Set(gi.me.dCTL_Mode_Auto_Item_All_SEQ_Stop,					gd.me.dCTL_Mode_Auto_Item_All_SEQ_Stop.Wait);
 				m_io._Set(gi.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait,			gd.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait.Wait);
-				//m_io._Set(gi.me.dCTL_Mode_Auto_Item_INS_StageB_MoveWait,			gd.me.dCTL_Mode_Auto_Item_INS_StageB_MoveWait.Wait);
+				m_io._Set(gi.me.dCTL_Mode_Auto_Item_INS_StageB_MoveWait,			gd.me.dCTL_Mode_Auto_Item_INS_StageB_MoveWait.Wait);
 
 				m_io._Set(gi.me.dCTL_Mode_Auto_Item_Sensor_Check,					gd.me.dCTL_Mode_Auto_Item_Sensor_Check.Wait);
 
@@ -167,7 +167,8 @@ namespace SEQ
 				Thread.Sleep(100);
 
 
-				bool bmng_ins_stage = false;
+				bool bmng_ins_stagea = false;
+				bool bmng_ins_stageb = false;
 
 				while (true)
 				{
@@ -186,8 +187,9 @@ namespace SEQ
 
 							m_io._Set(gi.me.dSVM_Control_Lock, gd.me.dSVM_Control_Lock.No); 
 
-							xCommon.SEQ_Abort(gi.me.dMNG_INS_StageA_Mode,			true);
-														
+							xCommon.SEQ_Abort(gi.me.dMNG_INS_StageA_Status,			true);
+							xCommon.SEQ_Abort(gi.me.dMNG_INS_StageB_Status,			true);
+
 
 							m_io._Set(gi.me.dCTL_Mode_Auto_Item_All_SEQ_Stop, gd.me.dCTL_Mode_Auto_Item_All_SEQ_Stop.OK);
 
@@ -195,24 +197,24 @@ namespace SEQ
 							m_io._Set(gi.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait,		 gd.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait.Start);
 							
 							xCommon.SEQ_Run(gi.me.dMNG_INS_StageA_Status,	gi.me.dMNG_INS_StageA_Mode,	gd.me.dMNG_INS_StageA_Mode.MoveWait);
-							
+							xCommon.SEQ_Run(gi.me.dMNG_INS_StageB_Status,	gi.me.dMNG_INS_StageB_Mode,	gd.me.dMNG_INS_StageB_Mode.MoveWait);
+
 							nstep += 10;
 
 							break;
 
 						case 10:
-							if (Check_Initialize(ref bmng_ins_stage,		  gi.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait,		 gi.me.dMNG_INS_StageA_Status) < 0)		    return -1;
+							if (Check_Initialize(ref bmng_ins_stagea,		  gi.me.dCTL_Mode_Auto_Item_INS_StageA_MoveWait,		 gi.me.dMNG_INS_StageA_Status) < 0)		    return -1;
+							if (Check_Initialize(ref bmng_ins_stageb,		  gi.me.dCTL_Mode_Auto_Item_INS_StageB_MoveWait,		 gi.me.dMNG_INS_StageB_Status) < 0)		    return -1;
 							
-							if (bmng_ins_stage == true)
+							if (bmng_ins_stagea == true && bmng_ins_stageb == true)
 							{
 								m_io._Set(gi.me.dCTL_Mode_Auto_Item_Sensor_Check, gd.me.dCTL_Mode_Auto_Item_Sensor_Check.Start);
 								nstep += 10;
 							}
-
 							break;
 						case 20:
-							//Sensor Check Mode
-							
+							//Sensor Check Mode							
 							if (xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageA) > 0)
 							{
 								string strsensor = "";
@@ -223,22 +225,22 @@ namespace SEQ
 								if (strsensor.Contains("1") == false && xCommon.ptSYSTEM_OPERATION_MODE == xCommon.teOPERATION_MODE.NORMAL)
 								{
 									string strrecovery;
-									m_alarm._Set_Message_Post_Recovery(" 검사 Stage 에 CAN 정보 있으나 실제 센서 미 감지 상태입니다.!\r\n실제 캔 및 정보 확인 후 진행 필요!", "확인", out strrecovery);
+									m_alarm._Set_Message_Post_Recovery(" 검사 StageA에 CAN 정보 있으나 실제 센서 미 감지 상태입니다.!\r\n실제 캔 및 정보 확인 후 진행 필요!", "확인", out strrecovery);
 									m_io._Set(gi.me.dCTL_Mode_Auto_Item_Sensor_Check, gd.me.dCTL_Mode_Auto_Item_Sensor_Check.NG);
 									return -1;
 								}
 							}
-							else
+							else if(xCommon.CAN_Exist(gi.me.sSCH_CAN_Info_INS_StageB) > 0)
 							{
 								string strsensor = "";
 
 								if (m_io._Equal(string.Format(gi.me.diIO_INS_StageA_Mat_Detect), gd.me.diIO_INS_StageA_Mat_Detect.On) > 0) strsensor += "1";
 								else strsensor += "0";
 
-								if (strsensor.Contains("1") == true)
+								if (strsensor.Contains("1") == true && xCommon.ptSYSTEM_OPERATION_MODE == xCommon.teOPERATION_MODE.NORMAL)
 								{
 									string strrecovery;
-									m_alarm._Set_Message_Post_Recovery(" TOP 검사 Stage 에 CAN 정보 없으나 실제 센서 감지 상태입니다.!\r\n 실제 캔 및 정보 확인 후 진행 필요!", "확인", out strrecovery);
+									m_alarm._Set_Message_Post_Recovery(" 검사 StageB에 CAN 정보 있으나 검사 StageA의 실제 센서 상태입니다.!\r\n실제 캔 및 정보 확인 후 진행 필요!", "확인", out strrecovery);
 									m_io._Set(gi.me.dCTL_Mode_Auto_Item_Sensor_Check, gd.me.dCTL_Mode_Auto_Item_Sensor_Check.NG);
 									return -1;
 								}
@@ -351,7 +353,7 @@ namespace SEQ
 			try
 			{
 				xCommon.SEQ_Abort(gi.me.dMNG_INS_StageA_Status);
-				
+				xCommon.SEQ_Abort(gi.me.dMNG_INS_StageB_Status);
 
 			}
 			catch (Exception ex)

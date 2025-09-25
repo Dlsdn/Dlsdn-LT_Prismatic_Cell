@@ -17,10 +17,10 @@ namespace SEQ
 	{
 		public enum teINSPECTION_MODULE
 		{
-            OPENING_RADIUSA,
-            OPENING_RADIUSB,
-            TELECENTRIC,
-            TD_LINE_SCAN,
+            OPENING_RADIUSA1 = 0,
+            OPENING_RADIUSB1,
+            TELECENTRIC1,
+            TD_SCAN1,
         }
 
         public struct tsDATA
@@ -50,7 +50,18 @@ namespace SEQ
             public string strreason_opening_radiusb_detail;
             public string strreason_telecentric_detail;
             public string strreason_3d_line_scan_detail;
-            
+
+            //Measurement
+            public string strjudge_longa;
+            public string strjudge_longa_height;
+            public string strjudge_shorta;
+            public string strjudge_shorta_height;
+            public string strjudge_shortb_height;
+            public string strjudge_longb_height;
+
+            //image
+            public string strimage_path;
+
             public int nfinal_reason;
 			public string strfinal_reason;
 			public string strfinal_type;
@@ -242,7 +253,7 @@ namespace SEQ
             }
         }
 
-        public static int       Data_Update_UniqueID_To_Judge1(string strUniqueID, xInspection_Data.teINSPECTION_MODULE teModule, string strJudge, string strReason, string strReason_Detail, int nSection = 0)
+        public static int       Data_Update_UniqueID_To_Judge1(string strUniqueID, xInspection_Data.teINSPECTION_MODULE teModule, string strJudge, string strReason, string strReason_Detail, string strimage_path, int nSection = 0)
         {
             lock (m_lock_inspection_data)
             {
@@ -253,10 +264,10 @@ namespace SEQ
                     xInspection_Data.teINSPECTION_MODULE temodule = teModule;
                     switch (teModule)
                     {
-                        case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA:    temodule = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA;    break;
-                        case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB:    temodule = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB;    break;
-                        case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC:        temodule = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC;        break;
-                        case xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN:       temodule = xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN;       break;
+                        case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1:    temodule = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1;    break;
+                        case xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1:    temodule = xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1;    break;
+                        case xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1:        temodule = xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1;        break;
+                        case xInspection_Data.teINSPECTION_MODULE.TD_SCAN1:       temodule = xInspection_Data.teINSPECTION_MODULE.TD_SCAN1;       break;
                     }
 
                     tsDATA tsdata = m_dtuniqueid_to_data[strUniqueID];
@@ -264,28 +275,32 @@ namespace SEQ
                     xInspection_Data.teINSPECTION_MODULE tefinal_type = teModule;
                     switch (teModule)
                     {
-                        case teINSPECTION_MODULE.OPENING_RADIUSA:                           
+                        case teINSPECTION_MODULE.OPENING_RADIUSA1:                           
                                tsdata.strjudge_opening_radiusa     = strJudge;
                                tsdata.nreason_opening_radiusa      = nreason;
                                tsdata.strreason_opening_radiusa_detail = strReason_Detail;
-                            
-                            break;
-                        case teINSPECTION_MODULE.OPENING_RADIUSB:                            
-                             tsdata.strjudge_opening_radiusb = strJudge;
-                             tsdata.nreason_opening_radiusb = nreason;
-                             tsdata.strreason_opening_radiusb_detail = strReason_Detail;                            
+                               tsdata.strimage_path = strimage_path;
 
                             break;
-                        case teINSPECTION_MODULE.TELECENTRIC:
+                        case teINSPECTION_MODULE.OPENING_RADIUSB1:                            
+                             tsdata.strjudge_opening_radiusb = strJudge;
+                             tsdata.nreason_opening_radiusb = nreason;
+                             tsdata.strreason_opening_radiusb_detail = strReason_Detail;
+                             tsdata.strimage_path = strimage_path;
+
+                            break;
+                        case teINSPECTION_MODULE.TELECENTRIC1:
                             tsdata.strjudge_telecentric = strJudge;
                             tsdata.nreason_telecentric = nreason;
                             tsdata.strreason_telecentric_detail = strReason_Detail;
+                            tsdata.strimage_path = strimage_path;
 
                             break;
-                        case teINSPECTION_MODULE.TD_LINE_SCAN:
+                        case teINSPECTION_MODULE.TD_SCAN1:
                             tsdata.strjudge_3d_line_scan = strJudge;
                             tsdata.nreason_3d_line_scan = nreason;
                             tsdata.strreason_3d_line_scan_detail = strReason_Detail;
+                            tsdata.strimage_path = strimage_path;
 
                             break;                                                    
                     }
@@ -363,22 +378,22 @@ namespace SEQ
 
                     switch (teModule)
                     {
-                        case teINSPECTION_MODULE.OPENING_RADIUSA:
+                        case teINSPECTION_MODULE.OPENING_RADIUSA1:
                             tsdata.strjudge_opening_radiusa = strJudge;
                             tsdata.nreason_opening_radiusa = nreason;
 
                             break;
-                        case teINSPECTION_MODULE.OPENING_RADIUSB:
+                        case teINSPECTION_MODULE.OPENING_RADIUSB1:
                             tsdata.strjudge_opening_radiusb = strJudge;
                             tsdata.nreason_opening_radiusb = nreason;
 
                             break;
-                        case teINSPECTION_MODULE.TELECENTRIC:
+                        case teINSPECTION_MODULE.TELECENTRIC1:
                             tsdata.strjudge_telecentric = strJudge;
                             tsdata.nreason_telecentric = nreason;
 
                             break;
-                        case teINSPECTION_MODULE.TD_LINE_SCAN:
+                        case teINSPECTION_MODULE.TD_SCAN1:
                             tsdata.strjudge_3d_line_scan = strJudge;
                             tsdata.nreason_3d_line_scan = nreason;
 
@@ -747,10 +762,10 @@ namespace SEQ
                                     {
                                         npriority++;
 
-                                        if (ltsplit[0].Equals(teINSPECTION_MODULE.OPENING_RADIUSA.ToString(),           StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA, ltsplit[2].ToUpper());
-                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.OPENING_RADIUSB.ToString(),      StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB, ltsplit[2].ToUpper());
-                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.TELECENTRIC.ToString(),          StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.TELECENTRIC, ltsplit[2].ToUpper());
-                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.TD_LINE_SCAN.ToString(),         StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.TD_LINE_SCAN, ltsplit[2].ToUpper());
+                                        if (ltsplit[0].Equals(teINSPECTION_MODULE.OPENING_RADIUSA1.ToString(),           StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSA1, ltsplit[2].ToUpper());
+                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.OPENING_RADIUSB1.ToString(),      StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.OPENING_RADIUSB1, ltsplit[2].ToUpper());
+                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.TELECENTRIC1.ToString(),          StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.TELECENTRIC1, ltsplit[2].ToUpper());
+                                        else if (ltsplit[0].Equals(teINSPECTION_MODULE.TD_SCAN1.ToString(),         StringComparison.CurrentCultureIgnoreCase) == true) strreason_name = string.Format("{0}_{1}", xInspection_Data.teINSPECTION_MODULE.TD_SCAN1, ltsplit[2].ToUpper());
                                         else strreason_name = string.Format("-_{0}", ltsplit[2].ToUpper());
 
                                         m_dtreason_name_to_priority[strreason_name] = npriority;
@@ -772,7 +787,7 @@ namespace SEQ
         {
             int nreason = 0;
 
-            if (teModule == teINSPECTION_MODULE.OPENING_RADIUSA)
+            if (teModule == teINSPECTION_MODULE.OPENING_RADIUSA1)
 
             try
             {

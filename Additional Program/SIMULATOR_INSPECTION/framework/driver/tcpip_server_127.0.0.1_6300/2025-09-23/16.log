@@ -1,0 +1,63 @@
+﻿16:05:10.615	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:05:10.615	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:05:10.615	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:05:10.615	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:05:12.246	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55611]) Start
+16:05:12.247	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55611]) End
+16:10:42.818	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:10:42.819	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:10:42.819	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:10:42.819	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:10:44.417	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55636]) Start
+16:10:44.422	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55636]) End
+16:11:06.983	xTCPIP_Server._Client_Disconnection() Start
+16:11:06.983	_Client_Disconnection Info(IP : 127.0.0.1, Port : 55636)
+16:11:06.987	xTCPIP_Server._Client_Disconnection(IP : 127.0.0.1, Port : 55636) End
+16:11:07.008	xTCPIP_Server.OnReceive() Fail
+Error Message : 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다
+Stack Trace :    위치: System.Net.Sockets.Socket.EndReceive(IAsyncResult asyncResult)
+   위치: EF.Driver.xTCPIP_Server.OnReceive(IAsyncResult ar)
+16:11:10.790	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55646]) Start
+16:11:10.791	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55646]) End
+16:20:02.803	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:20:02.803	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:20:02.803	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:20:02.803	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:20:04.351	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55767]) Start
+16:20:04.353	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55767]) End
+16:22:02.312	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:22:02.313	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:22:02.313	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:22:02.313	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:22:03.933	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55790]) Start
+16:22:03.935	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55790]) End
+16:27:51.554	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:27:51.554	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:27:51.554	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:27:51.554	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:27:53.098	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55827]) Start
+16:27:53.100	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55827]) End
+16:32:21.641	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:32:21.642	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:32:21.642	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:32:21.642	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:32:23.200	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55860]) Start
+16:32:23.202	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55860]) End
+16:37:42.486	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:37:42.486	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:37:42.486	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:37:42.486	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:37:44.086	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55891]) Start
+16:37:44.088	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55891]) End
+16:40:08.210	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:40:08.211	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:40:08.211	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:40:08.211	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:40:09.834	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55907]) Start
+16:40:09.836	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 55907]) End
+16:54:00.805	xTCPIP_Server._Bind(127.0.0.1, 6300) Start
+16:54:00.806	xTCPIP_Server._Bind(127.0.0.1, 6300) End
+16:54:00.806	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+16:54:00.806	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+16:54:02.319	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 56017]) Start
+16:54:02.320	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 56017]) End

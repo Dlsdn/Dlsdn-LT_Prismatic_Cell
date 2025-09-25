@@ -1,0 +1,279 @@
+﻿19:41:45.509	******************** EF.SEQ Load Start ********************
+19:41:45.519	xStart[Get Module Name] Start
+19:41:45.522	xStart[Get Module Name] End
+19:41:45.522	xModule Start
+19:41:45.529	xModule End
+19:41:45.529	xFile_Socekt Start
+19:41:45.530	xFile_Socekt End
+19:41:45.530	xModule_Socekt Start
+19:41:45.531	xModule_Socekt End
+19:41:45.531	Task Scheduler Start
+19:41:45.532	Task Scheduler End
+19:41:45.532	xStart Start
+19:41:45.564	xStart End
+19:41:45.565	xOption Framework Start
+19:41:45.573	xOption Framework End
+19:41:45.573	EF Version Read Start
+19:41:45.574	EF Version Read End
+19:41:45.614	Program Loading Start Initialize Start
+19:41:45.724	Program Loading Start Initialize End
+19:41:45.793	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\descriptor.xml
+19:41:45.815	IO Server Start
+19:41:45.850	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_oem.xml
+19:41:45.906	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_lot.xml
+19:41:45.939	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_system.xml
+19:41:45.976	Module Link Descriptor XML File Link Count : 0
+19:41:45.992	Module Link I/O XML File Link Count : 0
+19:41:46.008	Object Sequence Load : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:41:46.070	Object Sequence Load : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:41:46.111	Object Sequence Load : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:41:46.177	Object Sequence Load : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:41:46.203	Object Sequence Load : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:41:46.238	Object Sequence Load : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:41:46.265	Object Sequence Load : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:41:46.303	Object Sequence Load : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:41:46.359	Object Sequence Load : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:41:46.389	Object Serial Define Count : 0
+19:41:46.406	Object TCPIP Load : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.456	Object TCPIP Load : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.487	Object TCPIP Load : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.518	Object TCPIP Load : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.549	Object UDP Define Count : 0
+19:41:46.563	Object Device Load : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_RTEX_R32IO_LCM]
+19:41:46.598	Object Device Load : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_R2405_RTEX]
+19:41:46.631	Module Link Read XML File Link Count : 0
+19:41:46.647	Module Link Start
+19:41:46.710	Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\alarm.xml]
+19:41:46.767	Module Link Alarm XML File Link Count : 0
+19:41:46.786	Public Object Load Count : 0
+19:41:46.803	IO Link XML File Link Count : 0
+19:41:46.816	Factory Start
+19:41:46.849	Object Wafer 300mm Define Count : 0
+19:41:46.881	Object TCPIP Start : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.913	Object TCPIP Start : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.944	Object TCPIP Start : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:46.976	Object TCPIP Start : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:41:47.023	Object Device Start : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:41:47.055	Object Device Start : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:41:47.085	Object Sequence Start : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:41:47.130	Info_Version.Set_Info_Version(Sequence_SVM_0, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:41:47.146	Object Sequence Start : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:41:47.165	Info_Version.Set_Info_Version(Sequence_SVM_1, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:41:47.177	Object Sequence Start : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:41:47.195	Info_Version.Set_Info_Version(Manager_INS_StageA, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:41:47.210	Object Sequence Start : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:41:47.228	Info_Version.Set_Info_Version(Manager_INS_StageB, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:41:47.240	Object Sequence Start : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:41:47.272	Object Sequence Start : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:41:47.306	Object Sequence Start : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:41:47.334	Object Sequence Start : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:41:47.389	Info_Version.Set_Info_Version(Scheduler, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:41:47.414	Object Sequence Start : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:41:47.445	Module Link Write XML File Link Count : 0
+19:41:47.510	******************** EF.SEQ Load End : Loading Time[2.001]  ********************
+19:44:37.353	******************** EF.SEQ Load Start ********************
+19:44:37.364	xStart[Get Module Name] Start
+19:44:37.367	xStart[Get Module Name] End
+19:44:37.367	xModule Start
+19:44:37.374	xModule End
+19:44:37.374	xFile_Socekt Start
+19:44:37.376	xFile_Socekt End
+19:44:37.378	xModule_Socekt Start
+19:44:37.380	xModule_Socekt End
+19:44:37.381	Task Scheduler Start
+19:44:37.383	Task Scheduler End
+19:44:37.384	xStart Start
+19:44:37.417	xStart End
+19:44:37.417	xOption Framework Start
+19:44:37.423	xOption Framework End
+19:44:37.423	EF Version Read Start
+19:44:37.425	EF Version Read End
+19:44:37.465	Program Loading Start Initialize Start
+19:44:37.571	Program Loading Start Initialize End
+19:44:37.640	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\descriptor.xml
+19:44:37.673	IO Server Start
+19:44:37.701	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_oem.xml
+19:44:37.749	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_lot.xml
+19:44:37.784	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_system.xml
+19:44:37.823	Module Link Descriptor XML File Link Count : 0
+19:44:37.846	Module Link I/O XML File Link Count : 0
+19:44:37.870	Object Sequence Load : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:44:37.916	Object Sequence Load : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:44:37.935	Object Sequence Load : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:44:37.971	Object Sequence Load : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:44:37.999	Object Sequence Load : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:44:38.035	Object Sequence Load : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:44:38.070	Object Sequence Load : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:44:38.096	Object Sequence Load : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:44:38.153	Object Sequence Load : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:44:38.183	Object Serial Define Count : 0
+19:44:38.199	Object TCPIP Load : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.246	Object TCPIP Load : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.301	Object TCPIP Load : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.326	Object TCPIP Load : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.368	Object UDP Define Count : 0
+19:44:38.374	Object Device Load : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_RTEX_R32IO_LCM]
+19:44:38.414	Object Device Load : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_R2405_RTEX]
+19:44:38.437	Module Link Read XML File Link Count : 0
+19:44:38.461	Module Link Start
+19:44:38.515	Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\alarm.xml]
+19:44:38.561	Module Link Alarm XML File Link Count : 0
+19:44:38.588	Public Object Load Count : 0
+19:44:38.596	IO Link XML File Link Count : 0
+19:44:38.619	Factory Start
+19:44:38.644	Object Wafer 300mm Define Count : 0
+19:44:38.681	Object TCPIP Start : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.707	Object TCPIP Start : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.731	Object TCPIP Start : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.768	Object TCPIP Start : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:44:38.823	Object Device Start : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:44:38.853	Object Device Start : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:44:38.884	Object Sequence Start : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:44:38.910	Info_Version.Set_Info_Version(Sequence_SVM_0, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:44:38.932	Object Sequence Start : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:44:38.938	Info_Version.Set_Info_Version(Sequence_SVM_1, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:44:38.959	Object Sequence Start : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:44:38.969	Info_Version.Set_Info_Version(Manager_INS_StageA, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:44:38.996	Object Sequence Start : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:44:39.030	Info_Version.Set_Info_Version(Manager_INS_StageB, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:44:39.049	Object Sequence Start : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:44:39.104	Object Sequence Start : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:44:39.134	Object Sequence Start : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:44:39.166	Object Sequence Start : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:44:39.201	Info_Version.Set_Info_Version(Scheduler, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:44:39.228	Object Sequence Start : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:44:39.261	Module Link Write XML File Link Count : 0
+19:44:39.323	******************** EF.SEQ Load End : Loading Time[1.970]  ********************
+19:45:41.314	******************** EF.SEQ Load Start ********************
+19:45:41.325	xStart[Get Module Name] Start
+19:45:41.328	xStart[Get Module Name] End
+19:45:41.328	xModule Start
+19:45:41.337	xModule End
+19:45:41.338	xFile_Socekt Start
+19:45:41.340	xFile_Socekt End
+19:45:41.341	xModule_Socekt Start
+19:45:41.343	xModule_Socekt End
+19:45:41.345	Task Scheduler Start
+19:45:41.346	Task Scheduler End
+19:45:41.348	xStart Start
+19:45:41.388	xStart End
+19:45:41.388	xOption Framework Start
+19:45:41.394	xOption Framework End
+19:45:41.394	EF Version Read Start
+19:45:41.397	EF Version Read End
+19:45:41.445	Program Loading Start Initialize Start
+19:45:41.555	Program Loading Start Initialize End
+19:45:41.616	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\descriptor.xml
+19:45:41.642	IO Server Start
+19:45:41.673	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_oem.xml
+19:45:41.720	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_lot.xml
+19:45:41.755	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\io_virtual_system.xml
+19:45:41.780	Module Link Descriptor XML File Link Count : 0
+19:45:41.798	Module Link I/O XML File Link Count : 0
+19:45:41.814	Object Sequence Load : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:45:41.861	Object Sequence Load : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:45:41.893	Object Sequence Load : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:45:41.922	Object Sequence Load : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:45:41.957	Object Sequence Load : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:45:41.983	Object Sequence Load : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:45:42.018	Object Sequence Load : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:45:42.049	Object Sequence Load : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:45:42.081	Object Sequence Load : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:45:42.112	Object Serial Define Count : 0
+19:45:42.125	Object TCPIP Load : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.173	Object TCPIP Load : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.202	Object TCPIP Load : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.236	Object TCPIP Load : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.264	Object UDP Define Count : 0
+19:45:42.289	Object Device Load : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_RTEX_R32IO_LCM]
+19:45:42.331	Object Device Load : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_R2405_RTEX]
+19:45:42.365	Module Link Read XML File Link Count : 0
+19:45:42.380	Module Link Start
+19:45:42.420	Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\file\io\alarm.xml]
+19:45:42.475	Module Link Alarm XML File Link Count : 0
+19:45:42.492	Public Object Load Count : 0
+19:45:42.509	IO Link XML File Link Count : 0
+19:45:42.524	Factory Start
+19:45:42.556	Object Wafer 300mm Define Count : 0
+19:45:42.584	Object TCPIP Start : Name[Driver_Measurement_Long_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.615	Object TCPIP Start : Name[Driver_Measurement_Long_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.644	Object TCPIP Start : Name[Driver_Measurement_Short_a], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.674	Object TCPIP Start : Name[Driver_Measurement_Short_b], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Driver_HL_G2_Measurement]
+19:45:42.745	Object Device Start : Name[Driver_IO], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:45:42.776	Object Device Start : Name[Driver_SVM], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[EF.Factory.iStart+tsDATA_OBJECT_DEVICE]
+19:45:42.803	Object Sequence Start : Name[Sequence_SVM_0], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:45:42.832	Info_Version.Set_Info_Version(Sequence_SVM_0, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:45:42.855	Object Sequence Start : Name[Sequence_SVM_1], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Sequence_SVM]
+19:45:42.859	Info_Version.Set_Info_Version(Sequence_SVM_1, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:45:42.885	Object Sequence Start : Name[Manager_INS_StageA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageA]
+19:45:42.892	Info_Version.Set_Info_Version(Manager_INS_StageA, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:45:42.905	Object Sequence Start : Name[Manager_INS_StageB], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Manager_INS_StageB]
+19:45:42.939	Info_Version.Set_Info_Version(Manager_INS_StageB, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:45:42.967	Object Sequence Start : Name[Control_Mode], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Control_Mode]
+19:45:43.028	Object Sequence Start : Name[Monitor_EQP], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_EQP]
+19:45:43.076	Object Sequence Start : Name[Monitor_REA], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Monitor_REA]
+19:45:43.107	Object Sequence Start : Name[Scheduler], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Scheduler]
+19:45:43.154	Info_Version.Set_Info_Version(Scheduler, ) Fail
+Error Message : 인덱스가 범위를 벗어났습니다. 인덱스는 음수가 아니어야 하며 컬렉션의 크기보다 작아야 합니다.
+매개 변수 이름: index
+Stack Trace :    위치: System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   위치: Launcher.Integration.Info_Version.Set_Info_Version(String strObject_Name, List`1 ltData)
+19:45:43.189	Object Sequence Start : Name[Simulation], Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ], Class[Simulation]
+19:45:43.235	Module Link Write XML File Link Count : 0
+19:45:43.299	******************** EF.SEQ Load End : Loading Time[1.986]  ********************

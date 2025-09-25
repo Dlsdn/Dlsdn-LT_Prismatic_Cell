@@ -1,0 +1,8667 @@
+﻿##### dNavi_Top
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Navi_Top
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dNavi_Side_Main
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Navi_Side_Main
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dNavi_Side_Maint
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Navi_Side_Maint
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dPopup_Login
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dPopup_Image_Monitor
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dPopup_Cylinder_Cycle
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dPopup_Setting_All
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### sUser_Level
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : Unknown
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### sUser_Name
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### sUser_Level_Index
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 0
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dAlarm_Exsit
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dConfig_Data_Change
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dImage_Screen_Log_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dMaint_Interlock_Disable
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dGUI_REA_Change_Event_Register
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### dGUI_REA_Change_Event_Priority
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_SCH
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_CTL_Mode
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_MNG_INS_Stage
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_SEQ_SVM_00
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_SEQ_SVM_01
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_SEQ_SVM_Done_00
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Sleep_SEQ_SVM_Done_01
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Move_Done_Offset_Use_SEQ_SVM_00
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Move_Done_Offset_Use_SEQ_SVM_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Move_Done_Offset_SEQ_SVM_00
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 3
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aOEM_Move_Done_Offset_SEQ_SVM_01
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 3
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Move_Done_Check_Inposition_SEQ_SVM_00
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Move_Done_Check_Inposition_SEQ_SVM_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Door_Interlock
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_DB_Sync_ID_Modify_Possible
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_DB_Connect_Interlock
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Make_CAN_Info
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Make_Pos
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Vision_Pos
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sOEM_Vision_Interface_TrayID
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sOEM_Vision_Interface_Recipe
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sOEM_Vision_Interface_LotID
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Opening_RadiusA
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Vision_Interface
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Opening_RadiusB
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Vision_Interface
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Telecentric
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Vision_Interface
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_3D_Line_Scan
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Vision_Interface
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dOEM_Vision_Interface_Section
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Section_No
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lINS_Reason_Count_Opening_RadiusA
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 50
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lINS_Reason_Count_Opening_RadiusB
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 50
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lINS_Reason_Count_Telecentric
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 50
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lINS_Reason_Count_3D_Line_Scan
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 50
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lINS_Reason_Count_Final
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 50
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SYS_Equipment_No
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SYS_Factory_Site
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 10
+Decimal       : 0
+LookUp        : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SYS_Buzzer_Select
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 3
+Decimal       : 0
+LookUp        : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSYS_Reason_Priority_Update
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSYS_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SYS_Mode
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSYS_Operation_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SYS_Operation
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSYS_Manual_Test_Make_CAN_Info
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dLOT_Cycle_Stop
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dLOT_Popup_Show
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dLOT_Control
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Lot_Control
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_Recipe
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_LotID
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_TrayID
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_Yield_Total_SUM
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_Yield_Total_OK
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_Yield_Total_NG
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sLOT_Yield
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Communication
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_00
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_02
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_03
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_04
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_05
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_06
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_07
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_08
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_09
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_10
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_11
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_12
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_13
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_14
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_15
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_16
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_17
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_18
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_19
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_20
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_21
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_22
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_23
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_24
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_25
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_26
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_27
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_28
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_29
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_30
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dIO_Node_Connection_31
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diIO_MC_On_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,00
+##### SEQ+diIO_Spare_001
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,01
+##### SEQ+diIO_EC1_Temp_Alarm
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,02
+##### SEQ+diIO_EC1_Fan_Alarm_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,03
+##### SEQ+diIO_EC1_Fan_Alarm_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,04
+##### SEQ+diIO_Spare_005
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,05
+##### SEQ+diIO_Spare_006
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,06
+##### SEQ+diIO_Spare_007
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,07
+##### SEQ+diIO_Switch_Start1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,08
+##### SEQ+diIO_Switch_Start2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,09
+##### SEQ+diIO_Switch_Stop
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,10
+##### SEQ+diIO_Spare_011
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,11
+##### SEQ+diIO_Spare_012
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,12
+##### SEQ+diIO_Safety_Teach_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,13
+##### SEQ+diIO_Safety_Key_Control_Enable
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,14
+##### SEQ+diIO_Safety_Key_NotExist
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 00,15
+##### SEQ+diIO_Spare_016
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,00
+##### SEQ+diIO_Spare_017
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,01
+##### SEQ+diIO_Spare_018
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,02
+##### SEQ+diIO_Spare_019
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,03
+##### SEQ+diIO_Spare_020
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,04
+##### SEQ+diIO_Spare_021
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,05
+##### SEQ+diIO_Spare_022
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,06
+##### SEQ+diIO_Spare_023
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,07
+##### SEQ+diIO_Spare_024
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,08
+##### SEQ+diIO_Spare_025
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,09
+##### SEQ+diIO_Spare_026
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,10
+##### SEQ+diIO_Spare_027
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,11
+##### SEQ+diIO_Spare_028
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,12
+##### SEQ+diIO_Spare_029
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,13
+##### SEQ+diIO_Spare_030
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,14
+##### SEQ+diIO_Spare_031
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 01,15
+##### SEQ+diIO_INS_StageA_Align_FWD_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,00
+##### SEQ+diIO_INS_StageA_Align_BWD_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,01
+##### SEQ+diIO_INS_StageA_Align_FWD_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,02
+##### SEQ+diIO_INS_StageA_Align_BWD_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,03
+##### SEQ+diIO_INS_StageA_Mat_Detect
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,04
+##### SEQ+diIO_INS_StageA_Vacuum_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,05
+##### SEQ+diIO_INS_StageA_Vacuum_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,06
+##### SEQ+diIO_Spare_039
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,07
+##### SEQ+diIO_Spare_040
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,08
+##### SEQ+diIO_Spare_041
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,09
+##### SEQ+diIO_Spare_042
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,10
+##### SEQ+diIO_Spare_043
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,11
+##### SEQ+diIO_Spare_044
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,12
+##### SEQ+diIO_Spare_045
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,13
+##### SEQ+diIO_Spare_046
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,14
+##### SEQ+diIO_Spare_047
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 02,15
+##### SEQ+diIO_Spare_048
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,00
+##### SEQ+diIO_Spare_049
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,01
+##### SEQ+diIO_Spare_050
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,02
+##### SEQ+diIO_Spare_051
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,03
+##### SEQ+diIO_Spare_052
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,04
+##### SEQ+diIO_INS_StageB_Vacuum_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,05
+##### SEQ+diIO_INS_StageB_Vacuum_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,06
+##### SEQ+diIO_Spare_055
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,07
+##### SEQ+diIO_Spare_056
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,08
+##### SEQ+diIO_Spare_057
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,09
+##### SEQ+diIO_Spare_058
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,10
+##### SEQ+diIO_Spare_059
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,11
+##### SEQ+diIO_Spare_060
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,12
+##### SEQ+diIO_Spare_061
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,13
+##### SEQ+diIO_Spare_062
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,14
+##### SEQ+diIO_Spare_063
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 03,15
+##### SEQ+diIO_Spare_064
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,00
+##### SEQ+diIO_Spare_065
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,01
+##### SEQ+diIO_Spare_066
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,02
+##### SEQ+diIO_Spare_067
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,03
+##### SEQ+diIO_Spare_068
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,04
+##### SEQ+diIO_Spare_069
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,05
+##### SEQ+diIO_Spare_070
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,06
+##### SEQ+diIO_Spare_071
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,07
+##### SEQ+diIO_Spare_072
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,08
+##### SEQ+diIO_Spare_073
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,09
+##### SEQ+diIO_Spare_074
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,10
+##### SEQ+diIO_Spare_075
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,11
+##### SEQ+diIO_Spare_076
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,12
+##### SEQ+diIO_Spare_077
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,13
+##### SEQ+diIO_Spare_078
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,14
+##### SEQ+diIO_Spare_079
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 04,15
+##### SEQ+diIO_Spare_080
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,00
+##### SEQ+diIO_Spare_081
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,01
+##### SEQ+diIO_Spare_082
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,02
+##### SEQ+diIO_Spare_083
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,03
+##### SEQ+diIO_Spare_084
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,04
+##### SEQ+diIO_Spare_085
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,05
+##### SEQ+diIO_Spare_086
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,06
+##### SEQ+diIO_Spare_087
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,07
+##### SEQ+diIO_Spare_088
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,08
+##### SEQ+diIO_Spare_089
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,09
+##### SEQ+diIO_Spare_090
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,10
+##### SEQ+diIO_Spare_091
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,11
+##### SEQ+diIO_Spare_092
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,12
+##### SEQ+diIO_Spare_093
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,13
+##### SEQ+diIO_Spare_094
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,14
+##### SEQ+diIO_Spare_095
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 10,15
+##### SEQ+diIO_Spare_096
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,00
+##### SEQ+diIO_Spare_097
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,01
+##### SEQ+diIO_Spare_098
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,02
+##### SEQ+diIO_Spare_099
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,03
+##### SEQ+diIO_Spare_100
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,04
+##### SEQ+diIO_Spare_101
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,05
+##### SEQ+diIO_Spare_102
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,06
+##### SEQ+diIO_Spare_103
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,07
+##### SEQ+diIO_Spare_104
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,08
+##### SEQ+diIO_Spare_105
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,09
+##### SEQ+diIO_Spare_106
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,10
+##### SEQ+diIO_Spare_107
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,11
+##### SEQ+doIO_Safety_Door_Unlock
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,12
+##### SEQ+diIO_Spare_109
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,13
+##### SEQ+diIO_Spare_110
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,14
+##### SEQ+diIO_Main_Air_Check
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 11,15
+##### SEQ+diIO_Spare_112
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,00
+##### SEQ+diIO_Spare_113
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,01
+##### SEQ+diIO_Spare_114
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,02
+##### SEQ+diIO_Spare_115
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,03
+##### SEQ+diIO_Spare_116
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,04
+##### SEQ+diIO_Spare_117
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,05
+##### SEQ+diIO_Spare_118
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,06
+##### SEQ+diIO_Spare_119
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,07
+##### SEQ+diIO_Spare_120
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,08
+##### SEQ+diIO_Spare_121
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,09
+##### SEQ+diIO_Spare_122
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,10
+##### SEQ+diIO_Spare_123
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,11
+##### SEQ+diIO_Spare_124
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,12
+##### SEQ+diIO_Spare_125
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,13
+##### SEQ+diIO_Spare_126
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,14
+##### SEQ+diIO_Spare_127
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 12,15
+##### SEQ+diIO_Spare_128
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,00
+##### SEQ+diIO_Spare_129
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,01
+##### SEQ+diIO_Spare_130
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,02
+##### SEQ+diIO_Spare_131
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,03
+##### SEQ+diIO_Spare_132
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,04
+##### SEQ+diIO_Spare_133
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,05
+##### SEQ+diIO_Spare_134
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,06
+##### SEQ+diIO_Spare_135
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,07
+##### SEQ+diIO_Spare_136
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,08
+##### SEQ+diIO_Spare_137
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,09
+##### SEQ+diIO_Spare_138
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,10
+##### SEQ+diIO_Spare_139
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,11
+##### SEQ+diIO_Spare_140
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,12
+##### SEQ+diIO_Spare_141
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,13
+##### SEQ+diIO_Spare_142
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,14
+##### SEQ+diIO_Spare_143
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 13,15
+##### SEQ+diIO_EMO_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,01
+##### SEQ+diIO_EMO_02
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,00
+##### SEQ+diIO_Spare_146
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,02
+##### SEQ+diIO_Spare_147
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,03
+##### SEQ+diIO_Spare_148
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,04
+##### SEQ+diIO_Spare_149
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,05
+##### SEQ+diIO_Spare_150
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,06
+##### SEQ+diIO_Spare_151
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,07
+##### SEQ+diIO_Spare_152
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,08
+##### SEQ+diIO_Spare_153
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,09
+##### SEQ+diIO_Spare_154
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,10
+##### SEQ+diIO_Spare_155
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,11
+##### SEQ+diIO_Spare_156
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,12
+##### SEQ+diIO_Spare_157
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,13
+##### SEQ+diIO_Spare_158
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,14
+##### SEQ+diIO_Spare_159
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 14,15
+##### SEQ+diIO_Main_Door_Open_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,00
+##### SEQ+diIO_Main_Door_Lock_01
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,01
+##### SEQ+diIO_Main_Door_Open_02
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,02
+##### SEQ+diIO_Main_Door_Lock_02
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,03
+##### SEQ+diIO_Spare_164
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,04
+##### SEQ+diIO_Spare_165
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,05
+##### SEQ+diIO_Spare_166
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,06
+##### SEQ+diIO_Spare_167
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,07
+##### SEQ+diIO_Spare_168
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,08
+##### SEQ+diIO_Spare_169
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,09
+##### SEQ+diIO_Spare_170
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,10
+##### SEQ+diIO_Spare_171
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,11
+##### SEQ+diIO_Spare_172
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,12
+##### SEQ+diIO_Spare_173
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,13
+##### SEQ+diIO_Spare_174
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,14
+##### SEQ+diIO_Spare_175
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 15,15
+##### SEQ+diIO_Spare_176
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,00
+##### SEQ+diIO_Spare_177
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,01
+##### SEQ+diIO_Spare_178
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,02
+##### SEQ+diIO_Spare_179
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,03
+##### SEQ+diIO_Spare_180
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,04
+##### SEQ+diIO_Spare_181
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,05
+##### SEQ+diIO_Spare_182
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,06
+##### SEQ+diIO_Spare_183
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,07
+##### SEQ+diIO_Spare_184
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,08
+##### SEQ+diIO_Spare_185
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,09
+##### SEQ+diIO_Servo_Motor_EMG_NotDetect
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,10
+##### SEQ+diIO_EC2_Temp_Alarm
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,11
+##### SEQ+diIO_EC2_Fan_Alarm_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,12
+##### SEQ+diIO_EC2_Fan_Alarm_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,13
+##### SEQ+diIO_Spare_190
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,14
+##### SEQ+diIO_Spare_191
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 16,15
+##### SEQ+diIO_Spare_192
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,00
+##### SEQ+diIO_Spare_193
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,01
+##### SEQ+diIO_Spare_194
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,02
+##### SEQ+diIO_Spare_195
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,03
+##### SEQ+diIO_Spare_196
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,04
+##### SEQ+diIO_Spare_197
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,05
+##### SEQ+diIO_Spare_198
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,06
+##### SEQ+diIO_Spare_199
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,07
+##### SEQ+diIO_Spare_200
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,08
+##### SEQ+diIO_Spare_201
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,09
+##### SEQ+diIO_Spare_202
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,10
+##### SEQ+diIO_Spare_203
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,11
+##### SEQ+diIO_Spare_204
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,12
+##### SEQ+diIO_Spare_205
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,13
+##### SEQ+diIO_Spare_206
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,14
+##### SEQ+diIO_Spare_207
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 22,15
+##### SEQ+diIO_Spare_208
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,00
+##### SEQ+diIO_Spare_209
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,01
+##### SEQ+diIO_Spare_210
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,02
+##### SEQ+diIO_Spare_211
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,03
+##### SEQ+diIO_Spare_212
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,04
+##### SEQ+diIO_Spare_213
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,05
+##### SEQ+diIO_Spare_214
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,06
+##### SEQ+diIO_Spare_215
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,07
+##### SEQ+diIO_Spare_216
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,08
+##### SEQ+diIO_Spare_217
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,09
+##### SEQ+diIO_Spare_218
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,10
+##### SEQ+diIO_Spare_219
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,11
+##### SEQ+diIO_Spare_220
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,12
+##### SEQ+diIO_Spare_221
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,13
+##### SEQ+diIO_Spare_222
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,14
+##### SEQ+diIO_Spare_223
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 23,15
+##### SEQ+diIO_Spare_224
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,00
+##### SEQ+diIO_Spare_225
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,01
+##### SEQ+diIO_Spare_226
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,02
+##### SEQ+diIO_Spare_227
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,03
+##### SEQ+diIO_Spare_228
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,04
+##### SEQ+diIO_Spare_229
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,05
+##### SEQ+diIO_Spare_230
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,06
+##### SEQ+diIO_Spare_231
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,07
+##### SEQ+diIO_Spare_232
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,08
+##### SEQ+diIO_Spare_233
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,09
+##### SEQ+diIO_Spare_234
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,10
+##### SEQ+diIO_Spare_235
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,11
+##### SEQ+diIO_Spare_236
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,12
+##### SEQ+diIO_Spare_237
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,13
+##### SEQ+diIO_Spare_238
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,14
+##### SEQ+diIO_Spare_239
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 24,15
+##### SEQ+diIO_Spare_240
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,00
+##### SEQ+diIO_Spare_241
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,01
+##### SEQ+diIO_Spare_242
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,02
+##### SEQ+diIO_Spare_243
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,03
+##### SEQ+diIO_Spare_244
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,04
+##### SEQ+diIO_Spare_245
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,05
+##### SEQ+diIO_Spare_246
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,06
+##### SEQ+diIO_Spare_247
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,07
+##### SEQ+diIO_Spare_248
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,08
+##### SEQ+diIO_Spare_249
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,09
+##### SEQ+diIO_Spare_250
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,10
+##### SEQ+diIO_Spare_251
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,11
+##### SEQ+diIO_Spare_252
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,12
+##### SEQ+diIO_Spare_253
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,13
+##### SEQ+diIO_Spare_254
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,14
+##### SEQ+diIO_Spare_255
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 25,15
+##### SEQ+diIO_Spare_256
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,00
+##### SEQ+diIO_Spare_257
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,01
+##### SEQ+diIO_Spare_258
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,02
+##### SEQ+diIO_Spare_259
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,03
+##### SEQ+diIO_Spare_260
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,04
+##### SEQ+diIO_Spare_261
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,05
+##### SEQ+diIO_Spare_262
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,06
+##### SEQ+diIO_Spare_263
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,07
+##### SEQ+diIO_Spare_264
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,08
+##### SEQ+diIO_Spare_265
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,09
+##### SEQ+diIO_Spare_266
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,10
+##### SEQ+diIO_Spare_267
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,11
+##### SEQ+diIO_Spare_268
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,12
+##### SEQ+diIO_Spare_269
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,13
+##### SEQ+diIO_Spare_270
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,14
+##### SEQ+diIO_Spare_271
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 26,15
+##### SEQ+diIO_Spare_272
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,00
+##### SEQ+diIO_Spare_273
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,01
+##### SEQ+diIO_Spare_274
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,02
+##### SEQ+diIO_Spare_275
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,03
+##### SEQ+diIO_Spare_276
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,04
+##### SEQ+diIO_Spare_277
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,05
+##### SEQ+diIO_Spare_278
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^On_Off
+Unit          : 
+Log List      : X
+Option        : 27,06
+##### SEQ+diIO_Spare_279
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^On_Off
+Unit          : 
+Log List      : X
+Option        : 27,07
+##### SEQ+diIO_Spare_280
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,08
+##### SEQ+diIO_Spare_281
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,09
+##### SEQ+diIO_Spare_282
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,10
+##### SEQ+diIO_EC3_Temp_Alarm
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,11
+##### SEQ+diIO_EC3_Fan_Alarm_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,12
+##### SEQ+diIO_EC3_Fan_Alarm_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,13
+##### SEQ+diIO_EC3_Fan_Alarm_3
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,14
+##### SEQ+diIO_EC3_Fan_Alarm_4
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Log List      : X
+Option        : 27,15
+##### SEQ+doIO_Signal_Tower_Red
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,00
+##### SEQ+doIO_Signal_Tower_Yellow
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,01
+##### SEQ+doIO_Signal_Tower_Green
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,02
+##### SEQ+doIO_Buzzer_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,03
+##### SEQ+doIO_Buzzer_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,04
+##### SEQ+doIO_Buzzer_3
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,05
+##### SEQ+doIO_Lamp_Inside
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,06
+##### SEQ+doIO_Spare_007
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,07
+##### SEQ+doIO_Spare_008
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,08
+##### SEQ+doIO_Switch_Start
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,09
+##### SEQ+doIO_Switch_Stop
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,10
+##### SEQ+doIO_Switch_Reset
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,11
+##### SEQ+doIO_Safety_Key_Control_Enable
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,12
+##### SEQ+doIO_Spare_013
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,13
+##### SEQ+doIO_Spare_014
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,14
+##### SEQ+doIO_Spare_015
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 05,15
+##### SEQ+doIO_INS_StageA_Align_BWD
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,00
+##### SEQ+doIO_INS_StageA_Align_FWD
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,01
+##### SEQ+doIO_Spare_018
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,02
+##### SEQ+doIO_INS_StageA_Vacuum_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,03
+##### SEQ+doIO_INS_StageA_Vacuum_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,04
+##### SEQ+doIO_Spare_021
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,05
+##### SEQ+doIO_Spare_022
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,06
+##### SEQ+doIO_Spare_023
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,07
+##### SEQ+doIO_Spare_024
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,08
+##### SEQ+doIO_Spare_025
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,09
+##### SEQ+doIO_Spare_026
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,10
+##### SEQ+doIO_Spare_027
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,11
+##### SEQ+doIO_Spare_028
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,12
+##### SEQ+doIO_Spare_029
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,13
+##### SEQ+doIO_Spare_030
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,14
+##### SEQ+doIO_Spare_031
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 06,15
+##### SEQ+doIO_Spare_032
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,00
+##### SEQ+doIO_Spare_033
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,01
+##### SEQ+doIO_Spare_034
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,02
+##### SEQ+doIO_INS_StageB_Vacuum_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,03
+##### SEQ+doIO_INS_StageB_Vacuum_2
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,04
+##### SEQ+doIO_Spare_037
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,05
+##### SEQ+doIO_Spare_038
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,06
+##### SEQ+doIO_Spare_039
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,07
+##### SEQ+doIO_Spare_040
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,08
+##### SEQ+doIO_Spare_041
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,09
+##### SEQ+doIO_Spare_042
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,10
+##### SEQ+doIO_Spare_043
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,11
+##### SEQ+doIO_Spare_044
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,12
+##### SEQ+doIO_Spare_045
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,13
+##### SEQ+doIO_Spare_046
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,14
+##### SEQ+doIO_Spare_047
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 07,15
+##### SEQ+doIO_Spare_048
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,00
+##### SEQ+doIO_Spare_049
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,01
+##### SEQ+doIO_Spare_050
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,02
+##### SEQ+doIO_Spare_051
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,03
+##### SEQ+doIO_Spare_052
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,04
+##### SEQ+doIO_Spare_053
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,05
+##### SEQ+doIO_Spare_054
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,06
+##### SEQ+doIO_Spare_055
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,07
+##### SEQ+doIO_Spare_056
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,08
+##### SEQ+doIO_Spare_057
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,09
+##### SEQ+doIO_Spare_058
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,10
+##### SEQ+doIO_Spare_059
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,11
+##### SEQ+doIO_Spare_060
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,12
+##### SEQ+doIO_Spare_061
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,13
+##### SEQ+doIO_Spare_062
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,14
+##### SEQ+doIO_Spare_063
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 08,15
+##### SEQ+doIO_Spare_064
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,00
+##### SEQ+doIO_Spare_065
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,01
+##### SEQ+doIO_Spare_066
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,02
+##### SEQ+doIO_Spare_067
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,03
+##### SEQ+doIO_Spare_068
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,04
+##### SEQ+doIO_Spare_069
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,05
+##### SEQ+doIO_Spare_070
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,06
+##### SEQ+doIO_Spare_071
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,07
+##### SEQ+doIO_Spare_072
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,08
+##### SEQ+doIO_Spare_073
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,09
+##### SEQ+doIO_Spare_074
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,10
+##### SEQ+doIO_Spare_075
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,11
+##### SEQ+doIO_Spare_076
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,12
+##### SEQ+doIO_Spare_077
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,13
+##### SEQ+doIO_Spare_078
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,14
+##### SEQ+doIO_Spare_079
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 09,15
+##### SEQ+doIO_Spare_080
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,00
+##### SEQ+doIO_Spare_081
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,01
+##### SEQ+doIO_Spare_082
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,02
+##### SEQ+doIO_Spare_083
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,03
+##### SEQ+doIO_Spare_084
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,04
+##### SEQ+doIO_Spare_085
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,05
+##### SEQ+doIO_Spare_086
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,06
+##### SEQ+doIO_Spare_087
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,07
+##### SEQ+doIO_Spare_088
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,08
+##### SEQ+doIO_Spare_089
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,09
+##### SEQ+doIO_Spare_090
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,10
+##### SEQ+doIO_Spare_091
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,11
+##### SEQ+doIO_Spare_092
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,12
+##### SEQ+doIO_Spare_093
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,13
+##### SEQ+doIO_Spare_094
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,14
+##### SEQ+doIO_Spare_095
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 17,15
+##### SEQ+doIO_Spare_096
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,00
+##### SEQ+doIO_Spare_097
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,01
+##### SEQ+doIO_Spare_098
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,02
+##### SEQ+doIO_Spare_099
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,03
+##### SEQ+doIO_Spare_100
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,04
+##### SEQ+doIO_Spare_101
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,05
+##### SEQ+doIO_Spare_102
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,06
+##### SEQ+doIO_Spare_103
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,07
+##### SEQ+doIO_Spare_104
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,08
+##### SEQ+doIO_Spare_105
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,09
+##### SEQ+doIO_Spare_106
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,10
+##### SEQ+doIO_Spare_107
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,11
+##### SEQ+doIO_Spare_108
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,12
+##### SEQ+doIO_Spare_109
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,13
+##### SEQ+doIO_Spare_110
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,14
+##### SEQ+doIO_Spare_111
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 18,15
+##### SEQ+doIO_Spare_112
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,00
+##### SEQ+doIO_Spare_113
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,01
+##### SEQ+doIO_Spare_114
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,02
+##### SEQ+doIO_Spare_115
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,03
+##### SEQ+doIO_Spare_116
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,04
+##### SEQ+doIO_Spare_117
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,05
+##### SEQ+doIO_Spare_118
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,06
+##### SEQ+doIO_Spare_119
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,07
+##### SEQ+doIO_Spare_120
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,08
+##### SEQ+doIO_Spare_121
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,09
+##### SEQ+doIO_Spare_122
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,10
+##### SEQ+doIO_Spare_123
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,11
+##### SEQ+doIO_Spare_124
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,12
+##### SEQ+doIO_Spare_125
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,13
+##### SEQ+doIO_Spare_126
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,14
+##### SEQ+doIO_Spare_127
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 19,15
+##### SEQ+doIO_Spare_128
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,00
+##### SEQ+doIO_Spare_129
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,01
+##### SEQ+doIO_Spare_130
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,02
+##### SEQ+doIO_Spare_131
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,03
+##### SEQ+doIO_Spare_132
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,04
+##### SEQ+doIO_Spare_133
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,05
+##### SEQ+doIO_Spare_134
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,06
+##### SEQ+doIO_Spare_135
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,07
+##### SEQ+doIO_Spare_136
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,08
+##### SEQ+doIO_Spare_137
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,09
+##### SEQ+doIO_Spare_138
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,10
+##### SEQ+doIO_Spare_139
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,11
+##### SEQ+doIO_Spare_140
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,12
+##### SEQ+doIO_Spare_141
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,13
+##### SEQ+doIO_Spare_142
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,14
+##### SEQ+doIO_Spare_143
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 20,15
+##### SEQ+doIO_Spare_144
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,00
+##### SEQ+doIO_Spare_145
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,01
+##### SEQ+doIO_Spare_146
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,02
+##### SEQ+doIO_Spare_147
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,03
+##### SEQ+doIO_Spare_148
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,04
+##### SEQ+doIO_Spare_149
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,05
+##### SEQ+doIO_Spare_150
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,06
+##### SEQ+doIO_Spare_151
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,07
+##### SEQ+doIO_Spare_152
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,08
+##### SEQ+doIO_Spare_153
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,09
+##### SEQ+doIO_Spare_154
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,10
+##### SEQ+doIO_Spare_155
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,11
+##### SEQ+doIO_Spare_156
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,12
+##### SEQ+doIO_Spare_157
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,13
+##### SEQ+doIO_Spare_158
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,14
+##### SEQ+doIO_Spare_159
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 21,15
+##### SEQ+doIO_Spare_160
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,00
+##### SEQ+doIO_Spare_161
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,01
+##### SEQ+doIO_Spare_162
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,02
+##### SEQ+doIO_Spare_163
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,03
+##### SEQ+doIO_Spare_164
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,04
+##### SEQ+doIO_Spare_165
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,05
+##### SEQ+doIO_Spare_166
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,06
+##### SEQ+doIO_Spare_167
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,07
+##### SEQ+doIO_Spare_168
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,08
+##### SEQ+doIO_Spare_169
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,09
+##### SEQ+doIO_Spare_170
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,10
+##### SEQ+doIO_Spare_171
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,11
+##### SEQ+doIO_Spare_172
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,12
+##### SEQ+doIO_Spare_173
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,13
+##### SEQ+doIO_Spare_174
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,14
+##### SEQ+doIO_Spare_175
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 28,15
+##### SEQ+doIO_Spare_176
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,00
+##### SEQ+doIO_Spare_177
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,01
+##### SEQ+doIO_Spare_178
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,02
+##### SEQ+doIO_Spare_179
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,03
+##### SEQ+doIO_Spare_180
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,04
+##### SEQ+doIO_Spare_181
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,05
+##### SEQ+doIO_Spare_182
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,06
+##### SEQ+doIO_Spare_183
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,07
+##### SEQ+doIO_Spare_184
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,08
+##### SEQ+doIO_Spare_185
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,09
+##### SEQ+doIO_Spare_186
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,10
+##### SEQ+doIO_Spare_187
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,11
+##### SEQ+doIO_Spare_188
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,12
+##### SEQ+doIO_Spare_189
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,13
+##### SEQ+doIO_Spare_190
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,14
+##### SEQ+doIO_Spare_191
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 29,15
+##### SEQ+doIO_Spare_192
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,00
+##### SEQ+doIO_Spare_193
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,01
+##### SEQ+doIO_Spare_194
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,02
+##### SEQ+doIO_Spare_195
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,03
+##### SEQ+doIO_Spare_196
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,04
+##### SEQ+doIO_Spare_197
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,05
+##### SEQ+doIO_Spare_198
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,06
+##### SEQ+doIO_Spare_199
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,07
+##### SEQ+doIO_Spare_200
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,08
+##### SEQ+doIO_Spare_201
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,09
+##### SEQ+doIO_Spare_202
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,10
+##### SEQ+doIO_Spare_203
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,11
+##### SEQ+doIO_Spare_204
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,12
+##### SEQ+doIO_Spare_205
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,13
+##### SEQ+doIO_Spare_206
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,14
+##### SEQ+doIO_Spare_207
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 30,15
+##### SEQ+doIO_Spare_208
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^On_Off
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,00
+##### SEQ+doIO_Spare_209
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,01
+##### SEQ+doIO_Spare_210
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,02
+##### SEQ+doIO_Spare_211
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,03
+##### SEQ+doIO_Spare_212
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,04
+##### SEQ+doIO_Spare_213
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,05
+##### SEQ+doIO_Spare_214
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,06
+##### SEQ+doIO_Spare_215
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,07
+##### SEQ+doIO_Spare_216
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,08
+##### SEQ+doIO_Spare_217
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,09
+##### SEQ+doIO_Spare_218
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,10
+##### SEQ+doIO_Spare_219
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,11
+##### SEQ+doIO_Spare_220
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,12
+##### SEQ+doIO_Spare_221
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,13
+##### SEQ+doIO_Spare_222
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,15
+##### SEQ+doIO_Spare_223
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^Off_On
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 31,14
+##### SEQ+dSVM_Communication
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSVM_Node_Connection_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSVM_Node_Connection_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSVM_Control_Lock
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Position_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Position_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Vel_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Vel_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Acc_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Acc_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Dec_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSVM_Set_Move_Dec_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_ServoOn_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_ServoOn_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Limit_Positive_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Limit
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Limit_Positive_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Limit
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Limit_Negative_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Limit
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Limit_Negative_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Limit
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Home_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Home_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Alarm_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Alarm
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Alarm_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SVM_Alarm
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_EStop_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_EStop_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+siSVM_Alarm_No_0
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+siSVM_Alarm_No_1
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiSVM_Position_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -999999
+Max           : 999999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiSVM_Position_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -999999
+Max           : 999999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiSVM_Vel_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiSVM_Vel_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+diSVM_Inposition_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Log List      : X
+Option        : 0,0
+##### SEQ+diSVM_Inposition_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[READ]
+Online ID     : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Log List      : X
+Option        : 0,1
+##### SEQ+doSVM_Control_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^SVM_CMD
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 0,0
+##### SEQ+doSVM_Control_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^SVM_CMD
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 0,1
+##### SEQ+doSVM_Control_Jog_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^SVM_JOG
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 1,0
+##### SEQ+doSVM_Control_Jog_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[WRITE]
+Online ID     : 
+Descriptor    : SEQ^SVM_JOG
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 1,1
+##### SEQ+dmeasurement_Communication_long_a
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiMeasurement_Long_a_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[READ]
+Online ID     : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : 
+Log List      : X
+Option        : 0
+##### SEQ+dmeasurement_Communication_long_b
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiMeasurement_Long_b_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[READ]
+Online ID     : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : 
+Log List      : X
+Option        : 0
+##### SEQ+dmeasurement_Communication_short_a
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiMeasurement_Short_a_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[READ]
+Online ID     : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : 
+Log List      : X
+Option        : 0
+##### SEQ+dmeasurement_Communication_short_b
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aiMeasurement_Short_b_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[READ]
+Online ID     : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : 
+Log List      : X
+Option        : 0
+##### SEQ+aCFG_SEQ_SVM_Move_TimeOut_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 999
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Move_TimeOut_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 999
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Home_TimeOut_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 9999
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Home_TimeOut_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 9999
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Move_Acc_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Move_Acc_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Move_Dec_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_SEQ_SVM_Move_Dec_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Position_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Position_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Vel_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Vel_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Acc_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Acc_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Dec_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Move_Dec_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Position_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Position_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Vel_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Vel_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Acc_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Acc_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Dec_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Manual_Dec_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Position_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Position_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Vel_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Vel_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Acc_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Acc_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Dec_0
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aSEQ_SVM_Index_Dec_1
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 0
+LookUp        : 
+Unit          : mm/sec2
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+dSEQ_SVM_Mode_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Mode_SVM
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+dSEQ_SVM_Mode_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Mode_SVM
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+dSEQ_SVM_Status_0
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+dSEQ_SVM_Status_1
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : Continue,0,1
+##### SEQ+aCFG_MNG_INS_StageA_Action_TimeOut
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Align_OK_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Wait_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Wait_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Load_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Load_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Target_OK_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Measurement_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Speed_Fast_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Speed_Fast_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Speed_Slow_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Long_DisplacementA_Position
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Long_DisplacementA_Position
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_INS_StageA_Long_DisplacementA_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 9999
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L1_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L2_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L3_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L4_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L1_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L2_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L3_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L4_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L1_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L2_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L3_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_L4_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Target_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Tolerance
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Height_Up_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -100
+Max           : 100
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Height_Down_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -1
+Max           : 1
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Height_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_measure_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Height_Target_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementA_Height_Tolerance
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusA_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusA_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusA_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusB_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusB_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Opening_RadiusB_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Telecentric_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Telecentric_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Telecentric_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Short_DisplacementA_Position
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Short_DisplacementA_Position
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_INS_StageA_Short_DisplacementA_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 9999
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T1_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T2_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T3_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T4_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T5_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T1_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T2_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T3_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T4_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T5_Target_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T1_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T2_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T3_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T4_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_T5_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementA_Target_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementA_Tolerance
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_Displacement_Height_Up_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -100
+Max           : 100
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_Displacement_Height_Down_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -1
+Max           : 1
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementA_Height_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementB_Height_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_Displacement_Measure_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementA_Height_Target_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Short_DisplacementA_Height_Tolerance
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Z
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Up_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -100
+Max           : 100
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Down_Offset
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -1
+Max           : 1
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Measurement
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageA_Long_DisplacementB_Measure_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Target_Value
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_Long_DisplacementB_Height_Tolerance
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Communication
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Current_Position
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Current_Position_INS_StageA
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^MNG_Mode_INS_StageA
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageA_Status
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_Action_TimeOut
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 1000
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_Speed_Fast_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999
+Decimal       : 3
+LookUp        : 
+Unit          : mm/sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_Wait_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_Target_OK_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_OK_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_3D_Scan_Target_X
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : -9999
+Max           : 9999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_MNG_INS_StageB_3D_Scan_Delay_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 5000
+Decimal       : 0
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageB_Communication
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Offline_Online
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageB_Current_Position
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Current_Position_INS_StageB
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageB_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^MNG_Mode_INS_StageB
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMNG_INS_StageB_Status
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Popup_Show
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_EQP_Initialize_OK
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^CTL_Mode_Mode
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Status
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^SEQ_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Auto_Item_All_SEQ_Stop
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Auto_Item_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Auto_Item_INS_StageA_MoveWait
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Auto_Item_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Auto_Item_INS_StageB_MoveWait
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Auto_Item_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCTL_Mode_Auto_Item_Sensor_Check
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Auto_Item_Status
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aMON_Auto_Logout_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 60
+Decimal       : 0
+LookUp        : 
+Unit          : min
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMON_Auto_Logout_Execute
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sMON_Auto_Logout_User_Name
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMON_Alarm_Occur_INS_StageA
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMON_Alarm_Occur_INS_StageB
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dMON_Popup_Door_Show
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_MON_NG_Door_Interlock
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Inspection_Heart_Beat_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Inspection_Heart_Beat_Log_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Inspection_Heart_Beat_Interval_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 60
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Inspection_Heart_Beat_Check_Times
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 10
+Decimal       : 0
+LookUp        : 
+Unit          : times
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Inspection_Heart_Beat_Timeout
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 60
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Inspection_Recipe_Ack_Timeout
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 60
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Inspection_Grab_Done_Timeout
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 1
+Max           : 60
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Deadlock_Check_Time
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 30
+Max           : 300
+Decimal       : 0
+LookUp        : 
+Unit          : sec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Recipe_OpeningRadiusA_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Recipe_OpeningRadiusB_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Recipe_Telecentric_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Recipe_3D_Line_Scan_Use
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Disable_Enable
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Contamination
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Rust
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Fleck
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Scratch
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Crack
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Dent
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_TopDent
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Size
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCFG_SCH_Reason_Name_Other
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Pause_Popup_Show
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^Hide_Show
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_PPM
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 9999
+Decimal       : 1
+LookUp        : 
+Unit          : ppm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_CAN_ID
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 12959999
+Decimal       : 0
+LookUp        : 
+Unit          : EA
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_Lot_Start_Date
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCell_ID_1
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCell_ID_2
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCell_ID_3
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sCell_ID_4
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Long_DisplacementA
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Long_DisplacementA_Height
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Long_DisplacementB_Height
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Short_DisplacementA
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Short_DisplacementA_Height
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_OpeningRadiusA
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_OpeningRadiusB
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_Telecentric
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Complete_3D_Scan
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lSCH_CAN_Info_DB_Sync_Table
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 7
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_DB_Sync_Data_Update
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+lSCH_DB_Sync_Data
+Object Type   : VIRTUAL
+I/O Type      : LIST[BOTH]
+Size          : 60
+Default Value : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_BCR_Scan
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_CAN_Info_INS_StageA
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_CAN_Info_INS_StageB
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Judge_Random_NG_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aCFG_SCH_Judge_Random_NG_Ratio
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 100
+Decimal       : 0
+LookUp        : 
+Unit          : %
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Judge_All_OK_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dCFG_SCH_Judge_All_NG_Mode
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Manual_DB_Move_Source
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^DB_MOVE
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSCH_Manual_DB_Move_Target
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^DB_MOVE
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_Open_RA_Image_Path
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_Telecentric_Image_Path
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+sSCH_Open_RB_Image_Path
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartMeasurement_LongA
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartMeasurement_Height_LongA
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartMeasurement_Short
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartMeasurement_Height_Short
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartMeasurement_Height_LongB
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartInspection_OpenRA
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartInspection_OpenRB
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartInspection_Telecentric
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_StartInspection_3D_Line_Scan
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSCH_INS_Stage_TACT_Unload
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0
+Max           : 99999999
+Decimal       : 3
+LookUp        : 
+Unit          : msec
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+dSIM_Alarm_Auto_Clear_Test
+Object Type   : VIRTUAL
+I/O Type      : DIGITAL[BOTH]
+Default Value : 
+Descriptor    : SEQ^No_Yes
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSIM_Move_Amount_SVM_00
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0.001
+Max           : 999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+aSIM_Move_Amount_SVM_01
+Object Type   : VIRTUAL
+I/O Type      : ANALOG[BOTH]
+Default Value : 
+Min           : 0.001
+Max           : 999
+Decimal       : 3
+LookUp        : 
+Unit          : mm
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.ALARM.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.ALARM.RECOVERY
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.MESSAGE.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.MESSAGE.RECOVERY
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.AUTO.CLEAN.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.AUTO.CLEAN.NO
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.ALARM.REQUEST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.ALARM.RESPONSE
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.DATE.TIME
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.LOAD.COMPLETE
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### EF.IO.FINISH
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.ALARM.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.ALARM.RECOVERY
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.MESSAGE.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.MESSAGE.RECOVERY
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.AUTO.CLEAN.POST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.AUTO.CLEAN.NO
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.ALARM.REQUEST
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.ALARM.RESPONSE
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.DATE.TIME
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.LOAD.COMPLETE
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 
+##### SEQ+EF.IO.FINISH
+Object Type   : VIRTUAL
+I/O Type      : STRING[BOTH]
+Default Value : 
+Unit          : 
+Record        : X
+Record File   : 
+Log List      : X
+Option        : 

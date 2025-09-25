@@ -1,0 +1,505 @@
+﻿20:06:05.846	******************** EF.GUI Load Start ********************
+20:06:05.854	xStart[Get Module Name] Start
+20:06:05.857	xStart[Get Module Name] End
+20:06:05.857	xModule Start
+20:06:05.863	xModule End
+20:06:05.864	xFile_Socekt Start
+20:06:05.865	xFile_Socekt End
+20:06:05.865	xModule_Socekt Start
+20:06:05.866	xModule_Socekt End
+20:06:05.866	Task Scheduler Start
+20:06:05.866	Task Scheduler End
+20:06:05.867	xStart Start
+20:06:05.897	xStart End
+20:06:05.898	xOption Framework Start
+20:06:05.903	xOption Framework End
+20:06:05.903	EF Version Read Start
+20:06:05.904	EF Version Read End
+20:06:05.940	Program Loading Start Initialize Start
+20:06:06.044	Program Loading Start Initialize End
+20:06:06.138	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:06:06.175	GUI Log Exception IO Read
+20:06:06.204	IO Server Start
+20:06:06.237	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:06:06.264	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:06:06.282	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:06:06.296	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:06:06.310	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:06:06.327	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:06:06.344	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:06:06.358	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:06:06.374	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:06:06.389	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:06:06.405	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:06:06.422	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:06:06.438	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:06:06.454	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:06:06.470	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:06:06.486	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:06:06.502	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:06:06.516	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:06:06.533	Module Link Read XML File Link Count : 0
+20:06:06.549	Module Link Start
+20:06:06.597	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:06:06.659	Public Object Load Count : 0
+20:06:06.676	IO Link XML File Link Count : 0
+20:06:06.692	Factory Start
+20:06:06.724	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:06:06.895	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:06:06.968	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:06:07.024	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:06:07.207	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:06:07.364	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:06:07.396	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:06:07.507	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:06:07.599	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:06:07.849	Object GUI Popup Modal Define Count : 0
+20:06:07.929	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:06:07.977	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:06:08.024	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:06:08.055	******************** EF.GUI Load End  ********************
+20:06:08.084	Navigation Start : Loading Time[2.238]
+20:07:38.461	******************** EF.GUI Load Start ********************
+20:07:38.468	xStart[Get Module Name] Start
+20:07:38.472	xStart[Get Module Name] End
+20:07:38.472	xModule Start
+20:07:38.478	xModule End
+20:07:38.479	xFile_Socekt Start
+20:07:38.480	xFile_Socekt End
+20:07:38.480	xModule_Socekt Start
+20:07:38.481	xModule_Socekt End
+20:07:38.482	Task Scheduler Start
+20:07:38.483	Task Scheduler End
+20:07:38.483	xStart Start
+20:07:38.514	xStart End
+20:07:38.514	xOption Framework Start
+20:07:38.520	xOption Framework End
+20:07:38.520	EF Version Read Start
+20:07:38.521	EF Version Read End
+20:07:38.558	Program Loading Start Initialize Start
+20:07:38.662	Program Loading Start Initialize End
+20:07:38.748	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:07:38.783	GUI Log Exception IO Read
+20:07:38.812	IO Server Start
+20:07:38.845	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:07:38.874	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:07:38.890	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:07:38.908	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:07:38.922	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:07:38.940	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:07:38.955	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:07:38.971	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:07:38.985	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:07:39.002	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:07:39.018	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:07:39.032	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:07:39.048	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:07:39.064	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:07:39.080	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:07:39.098	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:07:39.112	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:07:39.125	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:07:39.143	Module Link Read XML File Link Count : 0
+20:07:39.158	Module Link Start
+20:07:39.205	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:07:39.266	Public Object Load Count : 0
+20:07:39.283	IO Link XML File Link Count : 0
+20:07:39.299	Factory Start
+20:07:39.332	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:07:39.376	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:07:39.455	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:07:39.485	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:07:39.657	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:07:39.812	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:07:39.844	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:07:39.954	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:07:40.033	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:07:40.281	Object GUI Popup Modal Define Count : 0
+20:07:40.345	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:07:40.391	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:07:40.437	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:07:40.477	******************** EF.GUI Load End  ********************
+20:07:40.500	Navigation Start : Loading Time[2.039]
+20:10:08.554	******************** EF.GUI Load Start ********************
+20:10:08.563	xStart[Get Module Name] Start
+20:10:08.567	xStart[Get Module Name] End
+20:10:08.568	xModule Start
+20:10:08.576	xModule End
+20:10:08.576	xFile_Socekt Start
+20:10:08.578	xFile_Socekt End
+20:10:08.579	xModule_Socekt Start
+20:10:08.580	xModule_Socekt End
+20:10:08.580	Task Scheduler Start
+20:10:08.581	Task Scheduler End
+20:10:08.581	xStart Start
+20:10:08.612	xStart End
+20:10:08.612	xOption Framework Start
+20:10:08.616	xOption Framework End
+20:10:08.617	EF Version Read Start
+20:10:08.618	EF Version Read End
+20:10:08.652	Program Loading Start Initialize Start
+20:10:08.752	Program Loading Start Initialize End
+20:10:08.845	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:10:08.878	GUI Log Exception IO Read
+20:10:08.920	IO Server Start
+20:10:08.951	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:10:08.984	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:10:09.001	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:10:09.016	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:10:09.034	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:10:09.048	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:10:09.063	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:10:09.075	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:10:09.094	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:10:09.108	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:10:09.126	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:10:09.142	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:10:09.158	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:10:09.174	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:10:09.191	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:10:09.202	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:10:09.223	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:10:09.238	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:10:09.250	Module Link Read XML File Link Count : 0
+20:10:09.270	Module Link Start
+20:10:09.332	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:10:09.378	Public Object Load Count : 0
+20:10:09.392	IO Link XML File Link Count : 0
+20:10:09.409	Factory Start
+20:10:09.439	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:10:09.608	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:10:09.686	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:10:09.722	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:10:09.895	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:10:10.070	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:10:10.119	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:10:10.202	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:10:10.307	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:10:10.528	Object GUI Popup Modal Define Count : 0
+20:10:10.613	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:10:10.664	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:10:10.713	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:10:10.753	******************** EF.GUI Load End  ********************
+20:10:10.779	Navigation Start : Loading Time[2.225]
+20:10:53.938	******************** EF.GUI Load Start ********************
+20:10:53.946	xStart[Get Module Name] Start
+20:10:53.950	xStart[Get Module Name] End
+20:10:53.950	xModule Start
+20:10:53.961	xModule End
+20:10:53.961	xFile_Socekt Start
+20:10:53.974	xFile_Socekt End
+20:10:53.974	xModule_Socekt Start
+20:10:53.975	xModule_Socekt End
+20:10:53.975	Task Scheduler Start
+20:10:53.976	Task Scheduler End
+20:10:53.976	xStart Start
+20:10:54.010	xStart End
+20:10:54.010	xOption Framework Start
+20:10:54.014	xOption Framework End
+20:10:54.015	EF Version Read Start
+20:10:54.016	EF Version Read End
+20:10:54.052	Program Loading Start Initialize Start
+20:10:54.148	Program Loading Start Initialize End
+20:10:54.236	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:10:54.279	GUI Log Exception IO Read
+20:10:54.312	IO Server Start
+20:10:54.344	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:10:54.380	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:10:54.396	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:10:54.406	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:10:54.423	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:10:54.440	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:10:54.456	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:10:54.468	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:10:54.484	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:10:54.498	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:10:54.514	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:10:54.531	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:10:54.549	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:10:54.563	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:10:54.577	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:10:54.596	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:10:54.613	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:10:54.625	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:10:54.642	Module Link Read XML File Link Count : 0
+20:10:54.658	Module Link Start
+20:10:54.704	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:10:54.750	Public Object Load Count : 0
+20:10:54.765	IO Link XML File Link Count : 0
+20:10:54.781	Factory Start
+20:10:54.810	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:10:54.861	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:10:54.936	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:10:54.970	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:10:55.125	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Main]
+20:10:55.145	Main.tmr_program_loading_Tick() Fail
+Error Message : Dll file path : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.dll
+Class name : GUI.Side_Main
+Check dll/class name [Match case]
+Stack Trace :    위치: Launcher.Integration.Main.tmr_program_loading_Tick(Object sender, EventArgs e)
+20:10:59.966	******************** EF.GUI Unload Start ********************
+20:10:59.966	Navigation Stop Start
+20:10:59.968	Navigation Stop End
+20:11:00.170	IO Set End Start
+20:11:00.170	IO Set End End
+20:11:00.172	Module Link Stop Start
+20:11:00.264	Module Link Stop End
+20:11:00.264	Object Screen Unload : Name : Top, Class : GUI.Top : Start
+20:11:00.267	Object Screen Unload : Name : Top, Class : GUI.Top : End
+20:11:00.267	Object Screen Unload : Name : Recipe_Control, Class : GUI.Recipe_Control : Start
+20:11:00.268	Object Screen Unload : Name : Recipe_Control, Class : GUI.Recipe_Control : End
+20:11:00.269	Object Screen Unload : Name : OP_Recipe, Class : GUI.Screen.RecipeMotor.CAN.Main : Start
+20:11:00.271	Object Screen Unload : Name : OP_Recipe, Class : GUI.Screen.RecipeMotor.CAN.Main : End
+20:11:00.271	******************** EF.GUI Unload End  ********************
+20:11:11.880	******************** EF.GUI Load Start ********************
+20:11:11.890	xStart[Get Module Name] Start
+20:11:11.893	xStart[Get Module Name] End
+20:11:11.894	xModule Start
+20:11:11.899	xModule End
+20:11:11.899	xFile_Socekt Start
+20:11:11.900	xFile_Socekt End
+20:11:11.900	xModule_Socekt Start
+20:11:11.901	xModule_Socekt End
+20:11:11.901	Task Scheduler Start
+20:11:11.902	Task Scheduler End
+20:11:11.902	xStart Start
+20:11:11.938	xStart End
+20:11:11.938	xOption Framework Start
+20:11:11.943	xOption Framework End
+20:11:11.943	EF Version Read Start
+20:11:11.944	EF Version Read End
+20:11:11.979	Program Loading Start Initialize Start
+20:11:12.061	Program Loading Start Initialize End
+20:11:12.148	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:11:12.179	GUI Log Exception IO Read
+20:11:12.204	IO Server Start
+20:11:12.252	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:11:12.282	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:11:12.295	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:11:12.313	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:11:12.326	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:11:12.343	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:11:12.360	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:11:12.376	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:11:12.389	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:11:12.405	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:11:12.422	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:11:12.437	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:11:12.452	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:11:12.468	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:11:12.483	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:11:12.500	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:11:12.515	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:11:12.532	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:11:12.547	Module Link Read XML File Link Count : 0
+20:11:12.562	Module Link Start
+20:11:12.608	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:11:12.654	Public Object Load Count : 0
+20:11:12.670	IO Link XML File Link Count : 0
+20:11:12.685	Factory Start
+20:11:12.718	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:11:12.813	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:11:12.889	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:11:12.921	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:11:13.063	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Main]
+20:11:13.093	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:11:13.203	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_DB_Sync]
+20:11:13.265	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:11:13.296	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:11:13.404	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:11:13.482	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:11:13.687	Object GUI Popup Modal Define Count : 0
+20:11:13.752	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:11:13.797	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:11:13.843	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:11:13.890	******************** EF.GUI Load End  ********************
+20:11:13.911	Navigation Start : Loading Time[2.032]
+20:14:18.186	******************** EF.GUI Load Start ********************
+20:14:18.200	xStart[Get Module Name] Start
+20:14:18.203	xStart[Get Module Name] End
+20:14:18.204	xModule Start
+20:14:18.210	xModule End
+20:14:18.210	xFile_Socekt Start
+20:14:18.211	xFile_Socekt End
+20:14:18.211	xModule_Socekt Start
+20:14:18.212	xModule_Socekt End
+20:14:18.212	Task Scheduler Start
+20:14:18.213	Task Scheduler End
+20:14:18.213	xStart Start
+20:14:18.247	xStart End
+20:14:18.247	xOption Framework Start
+20:14:18.253	xOption Framework End
+20:14:18.254	EF Version Read Start
+20:14:18.255	EF Version Read End
+20:14:18.293	Program Loading Start Initialize Start
+20:14:18.397	Program Loading Start Initialize End
+20:14:18.493	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:14:18.514	GUI Log Exception IO Read
+20:14:18.546	IO Server Start
+20:14:18.577	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:14:18.626	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:14:18.642	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:14:18.660	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:14:18.675	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:14:18.689	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:14:18.705	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:14:18.717	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:14:18.733	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:14:18.754	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:14:18.771	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:14:18.785	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:14:18.801	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:14:18.818	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:14:18.832	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:14:18.849	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:14:18.866	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:14:18.882	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:14:18.895	Module Link Read XML File Link Count : 0
+20:14:18.913	Module Link Start
+20:14:18.975	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:14:19.030	Public Object Load Count : 0
+20:14:19.045	IO Link XML File Link Count : 0
+20:14:19.070	Factory Start
+20:14:19.093	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:14:19.187	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:14:19.264	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:14:19.324	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:14:19.494	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Main]
+20:14:19.541	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:14:19.667	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_DB_Sync]
+20:14:19.738	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:14:19.799	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:14:19.928	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:14:20.030	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:14:20.268	Object GUI Popup Modal Define Count : 0
+20:14:20.342	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:14:20.408	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:14:20.451	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:14:20.519	******************** EF.GUI Load End  ********************
+20:14:20.540	Navigation Start : Loading Time[2.354]
+20:24:01.311	******************** EF.GUI Load Start ********************
+20:24:01.323	xStart[Get Module Name] Start
+20:24:01.326	xStart[Get Module Name] End
+20:24:01.326	xModule Start
+20:24:01.333	xModule End
+20:24:01.333	xFile_Socekt Start
+20:24:01.334	xFile_Socekt End
+20:24:01.335	xModule_Socekt Start
+20:24:01.335	xModule_Socekt End
+20:24:01.336	Task Scheduler Start
+20:24:01.336	Task Scheduler End
+20:24:01.337	xStart Start
+20:24:01.369	xStart End
+20:24:01.369	xOption Framework Start
+20:24:01.373	xOption Framework End
+20:24:01.373	EF Version Read Start
+20:24:01.375	EF Version Read End
+20:24:01.412	Program Loading Start Initialize Start
+20:24:01.514	Program Loading Start Initialize End
+20:24:01.601	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:24:01.627	GUI Log Exception IO Read
+20:24:01.664	IO Server Start
+20:24:01.687	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:24:01.720	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:24:01.734	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:24:01.753	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:24:01.764	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:24:01.780	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:24:01.797	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:24:01.815	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:24:01.830	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:24:01.845	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:24:01.861	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:24:01.875	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:24:01.891	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:24:01.906	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:24:01.921	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:24:01.936	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:24:01.952	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:24:01.969	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:24:01.984	Module Link Read XML File Link Count : 0
+20:24:01.999	Module Link Start
+20:24:02.048	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:24:02.094	Public Object Load Count : 0
+20:24:02.108	IO Link XML File Link Count : 0
+20:24:02.124	Factory Start
+20:24:02.155	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:24:02.248	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:24:02.327	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:24:02.390	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:24:02.530	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Main]
+20:24:02.560	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:24:02.687	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_DB_Sync]
+20:24:02.765	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:24:02.830	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:24:02.966	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:24:03.075	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:24:03.315	Object GUI Popup Modal Define Count : 0
+20:24:03.374	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:24:03.422	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:24:03.477	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:24:03.536	******************** EF.GUI Load End  ********************
+20:24:03.557	Navigation Start : Loading Time[2.246]
+20:25:30.585	******************** EF.GUI Load Start ********************
+20:25:30.594	xStart[Get Module Name] Start
+20:25:30.597	xStart[Get Module Name] End
+20:25:30.597	xModule Start
+20:25:30.604	xModule End
+20:25:30.604	xFile_Socekt Start
+20:25:30.606	xFile_Socekt End
+20:25:30.607	xModule_Socekt Start
+20:25:30.607	xModule_Socekt End
+20:25:30.608	Task Scheduler Start
+20:25:30.608	Task Scheduler End
+20:25:30.609	xStart Start
+20:25:30.640	xStart End
+20:25:30.641	xOption Framework Start
+20:25:30.645	xOption Framework End
+20:25:30.645	EF Version Read Start
+20:25:30.646	EF Version Read End
+20:25:30.681	Program Loading Start Initialize Start
+20:25:30.785	Program Loading Start Initialize End
+20:25:30.876	Descriptor Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\descriptor.xml
+20:25:30.905	GUI Log Exception IO Read
+20:25:30.942	IO Server Start
+20:25:30.970	Virtual IO Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\io_virtual_gui.xml
+20:25:31.002	Module Link Descriptor Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\descriptor.xml]
+20:25:31.016	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_oem.xml]
+20:25:31.031	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_system.xml]
+20:25:31.046	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_virtual_lot.xml]
+20:25:31.061	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_rtex_r32io_lcm.xml]
+20:25:31.077	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_r2405_rtex.xml]
+20:25:31.096	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_a.xml]
+20:25:31.107	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_long_b.xml]
+20:25:31.123	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_a.xml]
+20:25:31.139	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_driver_measurement_short_b.xml]
+20:25:31.156	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_sequence_svm.xml]
+20:25:31.171	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stagea.xml]
+20:25:31.187	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_manager_ins_stageb.xml]
+20:25:31.202	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_control_mode.xml]
+20:25:31.216	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_monitor_eqp.xml]
+20:25:31.232	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_scheduler.xml]
+20:25:31.251	Module Link IO Read : Module[SEQ], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\io_simulation.xml]
+20:25:31.264	Module Link Read XML File Link Count : 0
+20:25:31.281	Module Link Start
+20:25:31.328	Module Link Alarm Read : Module[SEQ], Offset[0], File[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\..\SEQ\file\io\alarm.xml]
+20:25:31.374	Public Object Load Count : 0
+20:25:31.389	IO Link XML File Link Count : 0
+20:25:31.407	Factory Start
+20:25:31.439	Object Interlock Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[GUI_Interlock]
+20:25:31.486	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Top]
+20:25:31.562	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Recipe_Control]
+20:25:31.593	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.RecipeMotor.CAN], Class[Main]
+20:25:31.734	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Main]
+20:25:31.784	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Main]
+20:25:31.909	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_DB_Sync]
+20:25:31.993	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Side_Maint]
+20:25:32.037	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Operation_Maint]
+20:25:32.144	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Reason.Register], Class[Main]
+20:25:32.218	GUI Screen Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI.Screen.Alarm], Class[Main]
+20:25:32.458	Object GUI Popup Modal Define Count : 0
+20:25:32.522	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Ready]
+20:25:32.563	GUI Popup Modeless Load : Dll[D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\bin\GUI], Class[Popup_System_Pause]
+20:25:32.625	Module Link Write Read : D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\file\io\module_link_write.xml
+20:25:32.671	******************** EF.GUI Load End  ********************
+20:25:32.698	Navigation Start : Loading Time[2.112]

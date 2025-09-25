@@ -1,0 +1,1873 @@
+﻿20:11:00.182	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Connection_Get()
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.183	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.183	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.184	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.190	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.191	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.191	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.193	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.193	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.193	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.194	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.194	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.194	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.194	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.195	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.195	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.196	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.196	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.196	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.197	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.197	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.197	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.198	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.198	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.198	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.198	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.199	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.199	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.199	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.200	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.200	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.200	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.201	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.201	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.201	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.201	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.201	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.202	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.202	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.202	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.204	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.205	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.205	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.205	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.205	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.205	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.206	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.206	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.206	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.207	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.207	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.207	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.208	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.208	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.208	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.209	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.209	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.209	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.210	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.210	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.210	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.210	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.211	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.211	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.211	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.211	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.211	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.212	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.212	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.212	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.212	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.213	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.214	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.215	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.215	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.215	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.215	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.215	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.216	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.217	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.217	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.217	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.217	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.217	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.218	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.218	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.221	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.221	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.221	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.221	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.222	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.222	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.222	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.222	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.223	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.224	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.225	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.226	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.227	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.227	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.227	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.227	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.227	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.228	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.229	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.230	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.231	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.232	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.232	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.232	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.233	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.233	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.233	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.233	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.233	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.234	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.235	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.235	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.235	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.236	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.236	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.236	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.236	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.237	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.237	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.237	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.237	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.237	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.238	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.238	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.238	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.239	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.239	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.239	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.240	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.240	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.240	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.240	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.241	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.241	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.241	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.241	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.241	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.242	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.242	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.242	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.243	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.243	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.243	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.244	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.244	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.244	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.244	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.244	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.245	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.245	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.245	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.245	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.246	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.246	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.246	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.247	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.248	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.248	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.248	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.248	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.249	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.249	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.249	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.249	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.250	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.250	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.250	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.250	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.251	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.251	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.251	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.251	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.252	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.252	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.252	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.252	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.253	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.253	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.253	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.254	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.254	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.254	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.254	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.255	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.255	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.255	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.255	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.255	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.256	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.256	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.256	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.256	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.257	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.258	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.258	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.258	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.258	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.258	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.259	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.259	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.259	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.259	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.260	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.260	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.260	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.260	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.260	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.261	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.262	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.263	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.264	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.264	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.264	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.264	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.264	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.265	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.266	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.266	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.266	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.266	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.267	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.267	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.267	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.267	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.267	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.268	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.268	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.268	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.268	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.269	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.269	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.269	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.269	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.269	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.270	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.270	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.270	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.270	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.271	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.271	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.271	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)
+20:11:00.271	xManager_Module_Link_TCP_Client.Thread_IO_Update() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Monitor.Enter(Object obj)
+   위치: EF.Collection.xCollection_Queue._Dequeue(Object& oData)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_IO_Update(Object oData)
+20:11:00.271	xManager_Module_Link_TCP_Client.Thread_Send_Packet() Fail
+Error Message : 스레드가 중단되었습니다.
+Stack Trace :    위치: System.Threading.Thread.SleepInternal(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(Int32 millisecondsTimeout)
+   위치: System.Threading.Thread.Sleep(TimeSpan timeout)
+   위치: Launcher.IO.xManager_Module_Link_TCP_Client.Thread_Send_Packet(Object oData)

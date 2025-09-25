@@ -1,0 +1,12 @@
+﻿10:02:44.335	xTCPIP_Server._Bind(127.0.0.1, 6500) Start
+10:02:44.336	xTCPIP_Server._Bind(127.0.0.1, 6500) End
+10:02:44.336	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+10:02:44.336	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+10:02:46.052	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 61133]) Start
+10:02:46.052	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 61133]) End
+10:54:31.507	xTCPIP_Server._Bind(127.0.0.1, 6500) Start
+10:54:31.508	xTCPIP_Server._Bind(127.0.0.1, 6500) End
+10:54:31.508	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+10:54:31.508	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+10:54:33.357	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 61564]) Start
+10:54:33.357	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 61564]) End

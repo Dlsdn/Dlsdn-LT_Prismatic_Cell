@@ -117,8 +117,8 @@ D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capin
 D:\enscape\LT 각형 외관 검수 치수 측정\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ.dll
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\bin\SEQ.pdb
-D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CoreCompileInputs.cache
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.CopyComplete
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.dll
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.pdb
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\SEQ\source\SEQ\SEQ\obj\Debug\SEQ.csproj.AssemblyReference.cache

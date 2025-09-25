@@ -1,0 +1,18 @@
+﻿20:03:42.914	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:03:43.932	xTCPIP_Client._Connection(127.0.0.1, 5300, 1000) Fail2
+Error Message : Connection Timeout
+Stack Trace :    위치: EF.Driver.xTCPIP_Client._Connection(String strIP, String strPort, Int32 nConnection_Timeout_Millisecond, Boolean bAuto_Connection_Thread_Start)
+20:06:07.739	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:06:07.740	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:07:40.321	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:07:40.322	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:10:10.454	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:10:10.456	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:10:55.815	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:10:55.821	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:14:20.268	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:14:20.270	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:24:03.298	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:24:03.299	xTCPIP_Client._Connection(127.0.0.1, 5300) End
+20:25:32.458	xTCPIP_Client._Connection(127.0.0.1, 5300) Start
+20:25:32.459	xTCPIP_Client._Connection(127.0.0.1, 5300) End

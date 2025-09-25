@@ -443,26 +443,6 @@ namespace GUI.Properties {
         /// <summary>
         ///   System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
         /// </summary>
-        internal static System.Drawing.Bitmap ST_Lenz_Holder {
-            get {
-                object obj = ResourceManager.GetObject("ST_Lenz_Holder", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
-        /// </summary>
-        internal static System.Drawing.Bitmap ST_Rear_Housing {
-            get {
-                object obj = ResourceManager.GetObject("ST_Rear_Housing", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
-        /// </summary>
         internal static System.Drawing.Bitmap stop {
             get {
                 object obj = ResourceManager.GetObject("stop", resourceCulture);
@@ -543,9 +523,19 @@ namespace GUI.Properties {
         /// <summary>
         ///   System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
         /// </summary>
-        internal static System.Drawing.Bitmap WV_Rear_Housing {
+        internal static System.Drawing.Bitmap TEST1 {
             get {
-                object obj = ResourceManager.GetObject("WV_Rear_Housing", resourceCulture);
+                object obj = ResourceManager.GetObject("TEST1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   System.Drawing.Bitmap 형식의 지역화된 리소스를 찾습니다.
+        /// </summary>
+        internal static System.Drawing.Bitmap TEST2 {
+            get {
+                object obj = ResourceManager.GetObject("TEST2", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

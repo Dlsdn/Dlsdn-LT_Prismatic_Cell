@@ -74,11 +74,10 @@ namespace GUI
 				xpath._Make_Path("MAINTENANCE_SCREEN.exe", out m_strfile_path_SafetyPopup);
 
 				List<string> ltrc_module = new List<string>();
-				ltrc_module.Add("TOP");
-				ltrc_module.Add("BOTTOM");
-				ltrc_module.Add("SIDE1");
-				ltrc_module.Add("SIDE2");
-				ltrc_module.Add("HEIGHT");
+				ltrc_module.Add("OPEN_RA");
+				ltrc_module.Add("TELECENTRIC");
+				ltrc_module.Add("OPEN_RB");
+				ltrc_module.Add("3D_SCAN");
 
 				string strpath_file_ini, strip, strport, struser, strpassword;
 				xUtility_IniFile xini_file = new xUtility_IniFile();
@@ -95,15 +94,14 @@ namespace GUI
 
 						switch (strmodule)
 						{
-							case "TOP":		lb_rc_top.Remote_Connection_Info(struser, strpassword, strip, strport); break;
-							case "BOTTOM":	lb_rc_bottom.Remote_Connection_Info(struser, strpassword, strip, strport); break;
-							case "SIDE1":	lb_rc_side1.Remote_Connection_Info(struser, strpassword, strip, strport); break;
-							case "SIDE2":	lb_rc_side2.Remote_Connection_Info(struser, strpassword, strip, strport); break;
-							case "HEIGHT":	lb_rc_height.Remote_Connection_Info(struser, strpassword, strip, strport); break;
+							case "OPEN_RA":		lb_rc_open_ra.Remote_Connection_Info(struser, strpassword, strip, strport); break;
+							case "TELECENTRIC":	lb_rc_telecentric.Remote_Connection_Info(struser, strpassword, strip, strport); break;
+							case "OPEN_RB":		lb_rc_open_rb.Remote_Connection_Info(struser, strpassword, strip, strport); break;
+							case "3D_SCAN":		lb_rc_3d_scan.Remote_Connection_Info(struser, strpassword, strip, strport); break;							
 						}
 					}
 				}
-				else lb_rc_top.Visible = lb_rc_bottom.Visible = lb_rc_side1.Visible = lb_rc_side2.Visible = lb_rc_height.Visible = false;
+				else lb_rc_open_ra.Visible = lb_rc_telecentric.Visible = lb_rc_open_rb.Visible = lb_rc_3d_scan.Visible = false;
 
 			}
             catch (Exception ex)
@@ -243,12 +241,24 @@ namespace GUI
 			}
 		}
 
-        
+		private void lb_Remote_Click(object sender, EventArgs e)
+		{
+			try
+			{
+				Remote_Label label = sender as Remote_Label;
 
-       
+				label.Remote_Connection();
+			}
+			catch (Exception ex)
+			{
+				xUtility_Ex_Msg_Box_And_Log._Error(m_log, ex, "[GUI]Top.lb_Remote_Click() Fail");
+			}
+		}
 
 
-        private void	btn_buzzer_off_Click(object sender, EventArgs e)
+
+
+		private void	btn_buzzer_off_Click(object sender, EventArgs e)
 		{
 			try
 			{
@@ -330,10 +340,10 @@ namespace GUI
 				#endregion
 
 				#region Remote Online Check 
-				lb_rc_top.BackColor			= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_Opening_RadiusA_Communication, gd.SEQ.dMNG_Opening_RadiusA_Communication.Offline) > 0 ? Color.Red : Color.Green;
-				lb_rc_bottom.BackColor		= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_Opening_RadiusB_Communication, gd.SEQ.dMNG_Opening_RadiusB_Communication.Offline) > 0 ? Color.Red : Color.Green;
-				lb_rc_side1.BackColor		= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_Telecentric_Communication, gd.SEQ.dMNG_Telecentric_Communication.Offline) > 0 ? Color.Red : Color.Green;
-				lb_rc_side2.BackColor		= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_3D_Line_Scan_Communication, gd.SEQ.dMNG_3D_Line_Scan_Communication.Offline) > 0 ? Color.Red : Color.Green;
+				lb_rc_open_ra.BackColor			= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_INS_StageA_Communication, gd.SEQ.dMNG_INS_StageA_Communication.Offline) > 0 ? Color.Red : Color.Green;
+				lb_rc_telecentric.BackColor		= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_INS_StageA_Communication, gd.SEQ.dMNG_INS_StageA_Communication.Offline) > 0 ? Color.Red : Color.Green;
+				lb_rc_open_rb.BackColor			= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_INS_StageA_Communication, gd.SEQ.dMNG_INS_StageA_Communication.Offline) > 0 ? Color.Red : Color.Green;
+				lb_rc_3d_scan.BackColor			= m_io._Equal(gm.SEQ, gi.SEQ.dMNG_INS_StageB_Communication, gd.SEQ.dMNG_INS_StageB_Communication.Offline) > 0 ? Color.Red : Color.Green;
 				#endregion
 
 				#region SIGNAL TOWER

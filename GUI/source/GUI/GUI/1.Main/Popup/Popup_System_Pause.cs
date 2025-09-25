@@ -69,7 +69,8 @@ namespace GUI
 						switch (e.Position.Row)
 						{
 							case 1:		xCommon.SEQ_Abort(gi.SEQ.dMNG_INS_StageA_Status);				break;
-							
+							case 2:		xCommon.SEQ_Abort(gi.SEQ.dMNG_INS_StageB_Status);				break;
+
 						}
 						break;					
 				}
@@ -108,7 +109,7 @@ namespace GUI
 				nrow		= 1;	
 
 							bcheck_run = xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageA_Status) > 0;				grid._set_button_text(nrow, 2, bcheck_run == true ? "Stop" : "Idle");	grid._set_button_color_fore(nrow, 2, bcheck_run == true ? Color.Red : Color.Black);
-			
+				nrow++;		bcheck_run = xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageB_Status) > 0;				grid._set_button_text(nrow, 2, bcheck_run == true ? "Stop" : "Idle");	grid._set_button_color_fore(nrow, 2, bcheck_run == true ? Color.Red : Color.Black);
 				grid._grid_redraw(true);
 			}
 			catch (Exception ex)

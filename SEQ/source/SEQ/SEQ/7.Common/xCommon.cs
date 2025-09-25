@@ -133,10 +133,10 @@ namespace SEQ
         }
         public struct tsRecipe_Body
         {
-            public const string INSPECTION_OPENING_RADIUS_A  = "Inspection_Top";
-            public const string INSPECTION_OPENING_RADIUS_B  = "Inspection_Bottom";
-            public const string INSPECTION_TELECENTRIC       = "Inspection_Side";
-            public const string INSPECTION_3D_LINE_SCAN      = "Inspection_Height";
+            public const string INSPECTION_OPENING_RADIUS_A  = "Inspection_Open_RA";
+            public const string INSPECTION_OPENING_RADIUS_B  = "Inspection_Open_RB";
+            public const string INSPECTION_TELECENTRIC       = "Inspection_Telecentric";
+            public const string INSPECTION_3D_LINE_SCAN      = "Inspection_3D_Scan";
             
 
         }
@@ -1597,15 +1597,21 @@ namespace SEQ
                 m_io._Set(gi.me.aCFG_MNG_INS_StageA_Wait_Target_X, ts_sv_motor_x.dtpos["WAIT"].ToString());                                            // Ini에 등록한 Action 이름 (Recipe 저장 파일과 매칭)
                 m_io._Set(gi.me.aCFG_MNG_INS_StageA_Wait_Target_Z, ts_sv_motor_z.dtpos["WAIT"].ToString());
 
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Load_Target_X, ts_sv_motor_x.dtpos["LOAD"].ToString());                                            
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Load_Target_Z, ts_sv_motor_z.dtpos["LOAD"].ToString());
 
                 m_io._Set(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_X, ts_sv_motor_x.dtvel["FAST"].dvel.ToString());
                 m_io._Set(gi.me.aCFG_MNG_INS_StageA_Speed_Fast_Z, ts_sv_motor_z.dtvel["FAST"].dvel.ToString());
 
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Speed_Slow_Z, ts_sv_motor_z.dtvel["SLOW"].dvel.ToString());
+                
                 m_io._Set(string.Format(gi.me.aCFG_SEQ_SVM_Move_Acc_X, (int)xDefine.teAxis_NO.INS_Stage_X), ts_sv_motor_x.dtvel["FAST"].dacc.ToString());
                 m_io._Set(string.Format(gi.me.aCFG_SEQ_SVM_Move_Dec_X, (int)xDefine.teAxis_NO.INS_Stage_X), ts_sv_motor_x.dtvel["FAST"].ddec.ToString());
 
                 m_io._Set(string.Format(gi.me.aCFG_SEQ_SVM_Move_Acc_X, (int)xDefine.teAxis_NO.INS_Stage_Z), ts_sv_motor_z.dtvel["FAST"].dacc.ToString());
                 m_io._Set(string.Format(gi.me.aCFG_SEQ_SVM_Move_Dec_X, (int)xDefine.teAxis_NO.INS_Stage_Z), ts_sv_motor_z.dtvel["FAST"].ddec.ToString());
+
+    
 
                 m_log._Write("*** INS Stage Load Complete ***");
                 #endregion
@@ -1625,27 +1631,25 @@ namespace SEQ
                 m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Tolerance,    ts_sv_motor_z.dtpos["LongA_Tolerance"].ToString());
 
                 // Height
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Up_Offset,   ts_sv_motor_z.dtpos["LongA_Height_Up_Offset"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Down_Offset, ts_sv_motor_z.dtpos["LongA_Height_Down_Offset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Up_Offset,   ts_sv_motor_z.dtpos["LongA_HeightUpOffset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Down_Offset, ts_sv_motor_z.dtpos["LongA_HeightDownOffset"].ToString());
 
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Target_Value, ts_sv_motor_z.dtpos["LongA_Height_Value"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Tolerance,    ts_sv_motor_z.dtpos["LongA_Height_Tolerance"].ToString());
-
-                m_io._Set(gi.me.aCFG_INS_StageA_Long_DisplacementA_Speed_Slow_Z, ts_sv_motor_z.dtvel["LongA_Height_SLOW"].dvel.ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Target_Value, ts_sv_motor_z.dtpos["LongA_HeightValue"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementA_Height_Tolerance,    ts_sv_motor_z.dtpos["LongA_HeightTolerance"].ToString());
                 
                 m_log._Write("*** Long Displacement A Load Complete ***");
                 #endregion
 
                 #region Opening Radius A                               
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusA_Target_X, ts_sv_motor_x.dtpos["STARTPOS"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusA_Target_Z, ts_sv_motor_z.dtpos["STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusA_Target_X, ts_sv_motor_x.dtpos["OpenRA_STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusA_Target_Z, ts_sv_motor_z.dtpos["OpenRA_STARTPOS"].ToString());
                                 
                 m_log._Write("*** Opening Radius A Load Complete ***");
                 #endregion
 
                 #region Telecentric                               
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X, ts_sv_motor_x.dtpos["STARTPOS"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z, ts_sv_motor_z.dtpos["STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_X, ts_sv_motor_x.dtpos["Telecentric_STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Telecentric_Target_Z, ts_sv_motor_z.dtpos["Telecentric_STARTPOS"].ToString());
 
                 m_log._Write("*** Telecentric Load Complete ***");
                 #endregion
@@ -1667,45 +1671,42 @@ namespace SEQ
                 m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Tolerance, ts_sv_motor_z.dtpos["ShortA_Tolerance"].ToString());
 
                 // Height
-                m_io._Set(gi.me.aCFG_MNG_Short_Displacement_Height_Up_Offset, ts_sv_motor_z.dtpos["Short_Height_Up_Offset"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Short_Displacement_Height_Down_Offset, ts_sv_motor_z.dtpos["Short_Height_Down_Offset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Short_Displacement_Height_Up_Offset, ts_sv_motor_z.dtpos["Short_HeightUpOffset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Short_Displacement_Height_Down_Offset, ts_sv_motor_z.dtpos["Short_HeightDownOffset"].ToString());
 
-                m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Height_Target_Value, ts_sv_motor_z.dtpos["Short_Height_Value"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Height_Tolerance, ts_sv_motor_z.dtpos["Short_Height_Tolerance"].ToString());
-
-                m_io._Set(gi.me.aCFG_MNG_Short_Displacement_Speed_Slow_Z, ts_sv_motor_z.dtvel["Short_Height_SLOW"].dvel.ToString());
+                m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Height_Target_Value, ts_sv_motor_z.dtpos["Short_HeightValue"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Short_DisplacementA_Height_Tolerance, ts_sv_motor_z.dtpos["Short_HeightTolerance"].ToString());
 
                 m_log._Write("*** Short Displacement Load Complete ***");
                 #endregion
 
                 #region Opening Radius B                               
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusB_Target_X, ts_sv_motor_x.dtpos["STARTPOS"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusB_Target_Z, ts_sv_motor_z.dtpos["STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusB_Target_X, ts_sv_motor_x.dtpos["OpenRB_STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageA_Opening_RadiusB_Target_Z, ts_sv_motor_z.dtpos["OpenRB_STARTPOS"].ToString());
                 
                 m_log._Write("*** Opening Radius B Load Complete ***");
                 #endregion
 
                 #region Long Displacement B                               
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_X, ts_sv_motor_x.dtpos["STARTPOS"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z, ts_sv_motor_z.dtpos["STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_X, ts_sv_motor_x.dtpos["LongB_STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Z, ts_sv_motor_z.dtpos["LongB_STARTPOS"].ToString());
 
                 // Height
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Up_Offset, ts_sv_motor_z.dtpos["LongB_Height_Up_Offset"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Down_Offset, ts_sv_motor_z.dtpos["LongB_Height_DownOffset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Up_Offset, ts_sv_motor_z.dtpos["LongB_HeightUpOffset"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Down_Offset, ts_sv_motor_z.dtpos["LongB_HeightDownOffset"].ToString());
 
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Target_Value, ts_sv_motor_z.dtpos["LongB_Height_Value"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Tolerance, ts_sv_motor_z.dtpos["LongB_Height_Tolerance"].ToString());
-
-                m_io._Set(gi.me.aCFG_INS_StageA_Long_DisplacementB_Speed_Slow_Z, ts_sv_motor_z.dtvel["LongB_Height_SLOW"].dvel.ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Target_Value, ts_sv_motor_z.dtpos["LongB_HeightValue"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_Long_DisplacementB_Height_Tolerance, ts_sv_motor_z.dtpos["LongB_HeightTolerance"].ToString());
 
                 m_log._Write("*** Long Displacement B Load Complete ***");
                 #endregion
 
                 #region 3D Line Scan
-                m_io._Set(gi.me.aCFG_MNG_INS_StageB_3D_Scan_Target_X, ts_sv_motor_x.dtpos["STARTPOS"].ToString());
-                m_io._Set(gi.me.aCFG_MNG_INS_StageB_3D_Scan_Target_Z, ts_sv_motor_z.dtpos["STARTPOS"].ToString());
+                m_io._Set(gi.me.aCFG_MNG_INS_StageB_Wait_Target_X, ts_sv_motor_x.dtpos["3DScan_Wait"].ToString());
 
-                m_log._Write("*** Telecentric Load Complete ***");
+                m_io._Set(gi.me.aCFG_MNG_INS_StageB_3D_Scan_Target_X, ts_sv_motor_x.dtpos["3DScan_STARTPOS"].ToString());
+
+                m_log._Write("*** 3D Line Scan Load Complete ***");
                 #endregion
 
 

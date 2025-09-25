@@ -16,7 +16,7 @@ namespace GUI
 		private iIO m_io					= null;
 		private iCommon_Log m_log			= null;
 
-		private List<string> m_ltcan_info	= new List<string>();
+		private string m_strcan_info		= "";
 
 		private string m_strio_name			= "";
 
@@ -53,12 +53,12 @@ namespace GUI
 
 				m_strio_name = strIO_Name;
 
-				m_ltcan_info = m_io._Get_List(gm.SEQ, m_strio_name);
+				m_strcan_info = m_io._Get(gm.SEQ, m_strio_name);
 
 				grid._grid_redraw(false);
 				for (int ncol = 1; ncol < grid._Count_Col; ncol++)
 				{
-					grid._set_cell_text(1, ncol, m_ltcan_info[ncol - 1]);
+					grid._set_cell_text(1, ncol, m_strcan_info);
 
 					grid._set_cell_edit(1, ncol, bmodify);
 				}
@@ -147,7 +147,7 @@ namespace GUI
 				grid._grid_redraw(false);
 				for (int ncol = 1; ncol < grid._Count_Col; ncol++)
 				{
-					grid._set_cell_text(1, ncol, m_ltcan_info[ncol - 1]);
+					grid._set_cell_text(1, ncol, m_strcan_info);
 				}
 				grid._grid_redraw(true);
 			}

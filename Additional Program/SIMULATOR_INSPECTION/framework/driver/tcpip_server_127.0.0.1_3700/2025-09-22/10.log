@@ -1,0 +1,8 @@
+﻿10:55:09.090	xTCPIP_Server._Bind(127.0.0.1, 3700) Start
+10:55:09.091	xTCPIP_Server._Bind(127.0.0.1, 3700) End
+10:55:09.091	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+10:55:09.091	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End
+10:55:21.826	xTCPIP_Server._Bind(127.0.0.1, 3700) Start
+10:55:21.826	xTCPIP_Server._Bind(127.0.0.1, 3700) End
+10:55:21.826	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) Start
+10:55:21.826	xTCPIP_Server._Set_Option_Nagle_Algorithm_Disable(True) End

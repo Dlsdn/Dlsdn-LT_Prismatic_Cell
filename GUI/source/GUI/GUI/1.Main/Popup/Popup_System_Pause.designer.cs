@@ -57,7 +57,7 @@ namespace GUI
             this.grid._Config_File_Link = "";
             this.grid._Config_File_Open = false;
             this.grid._Count_Col = 3;
-            this.grid._Count_Row = 9;
+            this.grid._Count_Row = 3;
             this.grid._Design = ((EF.Controls.xDefine.tsGRID_DESIGN)(resources.GetObject("grid._Design")));
             this.grid._Design_Popup_Type = EF.Controls.xDefine.teDESIGN_POPUP_TYPE.TOTAL;
             this.grid._Drag_Box_Color = System.Drawing.SystemColors.Control;
@@ -81,7 +81,7 @@ namespace GUI
             this.grid.GridToolTipActive = true;
             this.grid.Location = new System.Drawing.Point(8, 99);
             this.grid.Name = "grid";
-            this.grid.Size = new System.Drawing.Size(327, 317);
+            this.grid.Size = new System.Drawing.Size(327, 107);
             this.grid.SpecialKeys = ((SourceGrid2.GridSpecialKeys)(((((((((SourceGrid2.GridSpecialKeys.Ctrl_C | SourceGrid2.GridSpecialKeys.Ctrl_V) 
             | SourceGrid2.GridSpecialKeys.Ctrl_X) 
             | SourceGrid2.GridSpecialKeys.Delete) 

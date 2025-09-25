@@ -1,0 +1,32 @@
+﻿20:06:06.575	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:06:06.578	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:06:07.073	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60259]) Start
+20:06:07.076	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60259]) End
+20:07:39.184	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:07:39.187	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:07:39.677	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60272]) Start
+20:07:39.680	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60272]) End
+20:10:09.297	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:10:09.301	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:10:09.802	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60288]) Start
+20:10:09.805	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60288]) End
+20:10:54.684	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:10:54.687	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:10:55.174	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60300]) Start
+20:10:55.177	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60300]) End
+20:11:12.589	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:11:12.592	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:11:12.767	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60308]) Start
+20:11:12.770	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60308]) End
+20:14:18.939	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:14:18.942	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:14:19.460	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60326]) Start
+20:14:19.463	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60326]) End
+20:24:02.025	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:24:02.028	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:24:02.585	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60463]) Start
+20:24:02.587	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60463]) End
+20:25:31.305	xTCPIP_Server._Bind(127.0.0.1, 8100) Start
+20:25:31.308	xTCPIP_Server._Bind(127.0.0.1, 8100) End
+20:25:31.804	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60477]) Start
+20:25:31.807	xTCPIP_Server.onaccept(Client Info[IP : 127.0.0.1, Port : 60477]) End

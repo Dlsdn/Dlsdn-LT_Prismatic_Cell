@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="EUC-KR"?>
+
+
+<io_list>
+
+	<virtual	type="d"	name="dmeasurement_Communication_short_b"	default_value="Online"	descriptor="Offline_Online"	unit=""		record=""		record_folder=""	log_list=""		option=""/>
+	
+	
+	
+	<real		type="ai"	name="aiMeasurement_Short_b_Value"				online_identifier=""	min="-9999"		max="9999"		decimal="3"		lookup=""	unit=""			log_list=""		option="0"/>	
+	
+
+	
+</io_list>

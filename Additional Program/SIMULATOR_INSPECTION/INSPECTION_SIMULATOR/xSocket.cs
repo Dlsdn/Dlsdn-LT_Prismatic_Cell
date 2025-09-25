@@ -21,14 +21,10 @@ namespace INSPECTION_SIMULATOR
 		private static Random m_rnd						= new Random();
 		private xUtility_Path m_xpath					= new xUtility_Path();
 
-		private List<string> m_ltimage_path_top			= new List<string>();
-		private List<string> m_ltimage_path_bottom		= new List<string>();
-		private List<string> m_ltimage_path_side1_s0	= new List<string>();
-		private List<string> m_ltimage_path_side1_s1	= new List<string>();
-		private List<string> m_ltimage_path_side2_s0	= new List<string>();
-		private List<string> m_ltimage_path_side2_s1	= new List<string>();
-		private List<string> m_ltimage_path_height_s0	= new List<string>();
-		private List<string> m_ltimage_path_height_s1	= new List<string>();
+		private List<string> m_ltimage_path_open_ra		= new List<string>();
+		private List<string> m_ltimage_path_telecentric = new List<string>();
+		private List<string> m_ltimage_path_open_rb		= new List<string>();
+		private List<string> m_ltimage_path_3d_scan		= new List<string>();
 
 
 		private List<string> m_ltreason					= new List<string>();
@@ -47,9 +43,10 @@ namespace INSPECTION_SIMULATOR
 				m_strtype			= strType;
 
 
-                if (strImage_Key_Name == "TOP") m_strimage_key_name = "TOP1";
-                else if (strImage_Key_Name == "BOTTOM") m_strimage_key_name = "BOTTOM1";
-                else if (strImage_Key_Name == "HEIGHT") m_strimage_key_name = "HEIGHT1";
+                if (strImage_Key_Name == "OPENING_RADIUSA") m_strimage_key_name = "OPENING_RADIUSA1";
+                else if (strImage_Key_Name == "TELECENTRIC") m_strimage_key_name = "TELECENTRIC1";
+                else if (strImage_Key_Name == "OPENING_RADIUSB") m_strimage_key_name = "OPENING_RADIUSB1";
+                else if (strImage_Key_Name == "TD_SCAN") m_strimage_key_name = "TD_SCAN1";
                 else m_strimage_key_name = strImage_Key_Name;
 
                 //m_strimage_key_name = strImage_Key_Name;
@@ -77,14 +74,10 @@ namespace INSPECTION_SIMULATOR
 				m_xtcpip_server.m_evAccept			+= OnAccept;
 				m_xtcpip_server.m_evDisconnection	+= OnDisconnection;
 
-				Image_Source("image_top",		out m_ltimage_path_top);
-				Image_Source("image_bottom",	out m_ltimage_path_bottom);
-				Image_Source("image_side1_s0",	out m_ltimage_path_side1_s0);
-				Image_Source("image_side1_s1",	out m_ltimage_path_side1_s1);
-				Image_Source("image_side2_s0",	out m_ltimage_path_side2_s0);
-				Image_Source("image_side2_s1",	out m_ltimage_path_side2_s1);
-				Image_Source("image_height_s0", out m_ltimage_path_height_s0);
-				Image_Source("image_height_s1", out m_ltimage_path_height_s1);
+				Image_Source("image_open_ra",		out m_ltimage_path_open_ra);
+				Image_Source("image_telecentric",	out m_ltimage_path_telecentric);
+				Image_Source("image_open_rb",		out m_ltimage_path_open_rb);
+				Image_Source("image_3d_scan",		out m_ltimage_path_3d_scan);				
 
 			}
 			catch (Exception ex)
@@ -354,36 +347,32 @@ namespace INSPECTION_SIMULATOR
 																						strreason,
 																						strpath_common_back);
 
+										insp_judge.image_path = strresult_image_path;
+
 										if (m_xpath._Is_Directory(strresult_image_path.Substring(0, strresult_image_path.LastIndexOf("\\"))) < 0)
 										{
 											m_xpath._Make_Directory(strresult_image_path.Substring(0, strresult_image_path.LastIndexOf("\\")));
 										}
 
-										if (m_strimage_key_name.Equals("Top1", StringComparison.CurrentCultureIgnoreCase) == true)
+										if (m_strimage_key_name.Equals("OPENING_RADIUSA1", StringComparison.CurrentCultureIgnoreCase) == true)
 										{
-											m_xpath._Copy_File(m_ltimage_path_top[(int)m_rnd.Next(m_ltimage_path_top.Count)], strresult_image_path);
+											m_xpath._Copy_File(m_ltimage_path_open_ra[(int)m_rnd.Next(m_ltimage_path_open_ra.Count)], strresult_image_path);
 										}
-										else if (m_strimage_key_name.Equals("Bottom1", StringComparison.CurrentCultureIgnoreCase) == true)
+										else if (m_strimage_key_name.Equals("TELECENTRIC1", StringComparison.CurrentCultureIgnoreCase) == true)
 										{
-											m_xpath._Copy_File(m_ltimage_path_bottom[(int)m_rnd.Next(m_ltimage_path_bottom.Count)], strresult_image_path);
+											m_xpath._Copy_File(m_ltimage_path_telecentric[(int)m_rnd.Next(m_ltimage_path_telecentric.Count)], strresult_image_path);
 										}
-										else if (m_strimage_key_name.Equals("Side1", StringComparison.CurrentCultureIgnoreCase) == true )
+										else if (m_strimage_key_name.Equals("OPENING_RADIUSB1", StringComparison.CurrentCultureIgnoreCase) == true)
 										{
-											if(json_receive.section == 0) m_xpath._Copy_File(m_ltimage_path_side1_s0[(int)m_rnd.Next(m_ltimage_path_side1_s0.Count)], strresult_image_path);
-											else						  m_xpath._Copy_File(m_ltimage_path_side1_s1[(int)m_rnd.Next(m_ltimage_path_side1_s1.Count)], strresult_image_path);
+											m_xpath._Copy_File(m_ltimage_path_open_rb[(int)m_rnd.Next(m_ltimage_path_open_rb.Count)], strresult_image_path);
 										}
-										else if (m_strimage_key_name.Equals("Side2", StringComparison.CurrentCultureIgnoreCase) == true )
+										else if (m_strimage_key_name.Equals("TD_SCAN1", StringComparison.CurrentCultureIgnoreCase) == true)
 										{
-											if (json_receive.section == 0)  m_xpath._Copy_File(m_ltimage_path_side2_s0[(int)m_rnd.Next(m_ltimage_path_side2_s0.Count)], strresult_image_path);
-											else							m_xpath._Copy_File(m_ltimage_path_side2_s1[(int)m_rnd.Next(m_ltimage_path_side2_s1.Count)], strresult_image_path);
-										}
-										else if (m_strimage_key_name.Equals("Height1", StringComparison.CurrentCultureIgnoreCase) == true)
-										{
-											if (json_receive.section == 0)  m_xpath._Copy_File(m_ltimage_path_height_s0[(int)m_rnd.Next(m_ltimage_path_height_s0.Count)], strresult_image_path);
-											else							m_xpath._Copy_File(m_ltimage_path_height_s1[(int)m_rnd.Next(m_ltimage_path_height_s1.Count)], strresult_image_path);
+											m_xpath._Copy_File(m_ltimage_path_3d_scan[(int)m_rnd.Next(m_ltimage_path_3d_scan.Count)], strresult_image_path);
 										}
 
-									}
+                                    }
+
 
 									insp_judge.unique_id = json_receive.unique_id[nindex];
 									insp_judge.unit_no = json_receive.unit_no[nindex];

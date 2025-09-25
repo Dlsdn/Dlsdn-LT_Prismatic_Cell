@@ -44,19 +44,14 @@
 	
 	
 	
-	<descriptor		name="Current_Position_INS_StageA"				data="Unknown,Wait,Waiting,Load,UnLoad,Moving,TargetLongDisplacementA,L1,L2,L3,L4,TargetShortDisplacementA,T1,T2,T3,T4,T5,TargetShortDisplacementB,TargetLongDisplacementB,TargetOpeningRadiusA,TargetTelecentric,TargetOpeningRadiusB"/>
+	<descriptor		name="Current_Position_INS_StageA"				data="Unknown,Wait,Waiting,Load,Loading,Unload,Moving,TargetLongDisplacementA,L1,L2,L3,L4,TargetShortDisplacementA,T1,T2,T3,T4,T5,TargetShortDisplacementB,TargetLongDisplacementB,TargetOpeningRadiusA,TargetTelecentric,TargetOpeningRadiusB"/>
 																		
-	<descriptor		name="Current_Position_INS_StageB"				data="Unknown,Wait,Waiting,Moving,Load,UnLoad,Target"/>
+	<descriptor		name="Current_Position_INS_StageB"				data="Unknown,Wait,Waiting,Moving,Load,Unload,Target"/>
 		
-	<descriptor		name="MNG_Mode_INS_StageA"						data="ManualInit,MoveWait,MoveUnloadPos,MoveLongDisplacementA,MoveLongDisplacementB,MoveShortDisplacementA,MoveShortDisplacementB,MeasurementLongDisplacementA,MeasurementLongDisplacementAHeight,MeasurementLongDisplacementBHeight,MeasurementShortDisplacementA,MeasurementShortDisplacementAHeight,MeasurementShortDisplacementBHeight,MoveOpeningRadiusA,MoveOpeningRadiusB,MoveTelecentric,InspectionOpeningRadiusA,InspectionOpeningRadiusB,InspectionTelecentric"/>
+	<descriptor		name="MNG_Mode_INS_StageA"						data="ManualLoad,MoveWait,MoveUnloadPos,MoveLongDisplacementA,MoveLongDisplacementB,MoveShortDisplacementA,MoveShortDisplacementB,MeasurementLongDisplacementA,MeasurementLongDisplacementAHeight,MeasurementLongDisplacementBHeight,MeasurementShortDisplacementA,MeasurementShortDisplacementAHeight,MeasurementShortDisplacementBHeight,MoveOpeningRadiusA,MoveOpeningRadiusB,MoveTelecentric,InspectionOpeningRadiusA,InspectionOpeningRadiusB,InspectionTelecentric"/>
 	
 	
-	
-	
-	
-	
-	
-	<descriptor		name="MNG_Mode_INS_StageB"						data="MoveWait,ManualInit,Move3DScan,Inspection3DScan,MoveUnloadPos"/>
+	<descriptor		name="MNG_Mode_INS_StageB"						data="MoveWait,ManualLoad,Move3DScan,Inspection3DScan,MoveUnloadPos"/>
 	
 	
 	<descriptor		name="SEQ_Status"								data="Idle,Run,Abort,Aborted"/>

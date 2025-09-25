@@ -1,0 +1,100 @@
+﻿20:04:53.658	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58245]) Start
+20:04:53.660	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58246]) Start
+20:04:53.661	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58247]) Start
+20:04:53.663	xSocket.OnAccept(Client Info[IP : 127.0.0.1, Port : 58248]) Start
+20:05:03.624	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 1,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:05:03.625	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 3,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:05:03.625	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 4,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:05:03.625	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 2,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:05:03.721	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 1,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+20:05:03.721	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 4,
+  "type": "td_scan",
+  "judge": "OK"
+}
+20:05:03.721	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 2,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+20:05:03.721	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 3,
+  "type": "telecentric",
+  "judge": "OK"
+}
+20:07:35.215	OPENING_RADIUSA1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 6,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:07:35.216	OPENING_RADIUSB1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 7,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:07:35.216	TELECENTRIC1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 8,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:07:35.217	TD_SCAN1 : RECEIVE : {
+  "_cmd": "recipe",
+  "_seq": 9,
+  "model": "TEST1",
+  "bcr_use": "No"
+}
+20:07:35.219	OPENING_RADIUSA1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 6,
+  "type": "opening_radiusa",
+  "judge": "OK"
+}
+20:07:35.220	OPENING_RADIUSB1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 7,
+  "type": "opening_radiusb",
+  "judge": "OK"
+}
+20:07:35.221	TELECENTRIC1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 8,
+  "type": "telecentric",
+  "judge": "OK"
+}
+20:07:35.226	TD_SCAN1 : SEND : {
+  "_cmd": "recipe_ack",
+  "_seq": 9,
+  "type": "td_scan",
+  "judge": "OK"
+}

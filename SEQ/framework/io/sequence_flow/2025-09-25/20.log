@@ -1,0 +1,6 @@
+﻿20:10:15.495	Manager_INS_StageA : ManualLoad : Run Start
+20:10:15.512	Sequence_SVM_0 : MoveAbs : Run Start
+20:10:15.513	Sequence_SVM_1 : MoveAbs : Run Start
+20:10:15.519	Sequence_SVM_0 : MoveAbs : Idle End
+20:10:15.520	Sequence_SVM_1 : MoveAbs : Idle End
+20:10:15.907	Manager_INS_StageA : ManualLoad : Idle End

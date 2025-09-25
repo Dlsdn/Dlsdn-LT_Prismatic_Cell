@@ -726,8 +726,7 @@ D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismati
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_OEM.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Main.resources
-D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x1.resources
-D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_4x2.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_DB_Syne_1x1.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Door.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_Image_Large.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_System_Pause.resources
@@ -735,7 +734,6 @@ D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismati
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_TACT.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_Control.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Recipe_layer.resources
-D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Maint.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Popup_IO_DeviceNet.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Maint.resources
@@ -747,7 +745,8 @@ D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismati
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Top.resources
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.csproj.CopyComplete
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.dll
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.pdb
 D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_DB_Sync.resources
-D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Operation_Image_Monitor.resources
+D:\enscape\LT_Prismatic_Cell\program\es_202504_bat_aoi_capinspection_lt_prismatic\GUI\source\GUI\GUI\obj\Debug\GUI.Side_Main.resources

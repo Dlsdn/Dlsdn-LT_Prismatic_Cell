@@ -86,6 +86,9 @@
     <Reference Include="NModbus, Version=3.0.81.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\..\..\..\packages\NModbus.3.0.81\lib\net46\NModbus.dll</HintPath>
     </Reference>
+    <Reference Include="NModbus4, Version=2.1.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\..\..\packages\NModbus4.2.1.0\lib\net40\NModbus4.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Core" />
     <Reference Include="Microsoft.CSharp" />
@@ -105,8 +108,8 @@
     <Compile Include="0.Driver\AXL\AXM.cs" />
     <Compile Include="0.Driver\AXL\AXP.cs" />
     <Compile Include="0.Driver\AXL\AXS.cs" />
+    <Compile Include="0.Driver\Driver_HL_G2_Measurement.cs" />
     <Compile Include="0.Driver\Driver_R2405_RTEX.cs" />
-    <Compile Include="0.Driver\Driver_Modbus_HLG2.cs" />
     <Compile Include="0.Driver\Driver_RTEX_R32IO_LCM.cs" />
     <Compile Include="1.Sequence\01.Sequence_SVM.cs" />
     <Compile Include="2.Manager\00.Manager_INS_StageB.cs" />
@@ -114,6 +117,7 @@
     <Compile Include="3.Control\01.Control_Mode.cs" />
     <Compile Include="4.Scheduler\Scheduler.cs" />
     <Compile Include="5.Monitor\Monitor_EQP.cs" />
+    <Compile Include="5.Monitor\Monitor_REA.cs" />
     <Compile Include="6.Simulation\Simulation.cs" />
     <Compile Include="7.Common\xCommon.cs" />
     <Compile Include="7.Common\xDB.cs" />

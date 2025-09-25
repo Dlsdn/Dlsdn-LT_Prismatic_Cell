@@ -10,8 +10,7 @@ using EF.Factory;
 using EF.Part;
 using EF.Utility;
 using IO_INFO;
-
-
+using Newtonsoft.Json;
 
 namespace GUI
 {
@@ -19,7 +18,7 @@ namespace GUI
 	{
 		private const string cFORMAT_FILE_PATH = "{0}{1}.rcp";
 		private const string cFILE_DATA_SPLIT_CHAR = "@";
-
+		
 
         public enum teINSPECTION_MODULE
         {
@@ -29,8 +28,9 @@ namespace GUI
 			TD_LINE_SCAN,
 			FINAL,
 		}
-
-        private iIO m_io								= null;
+	
+	
+		private iIO m_io								= null;
 		private iCommon_Log m_log						= null;
 		
 		private xUtility_Path m_xpath = new xUtility_Path();
@@ -57,9 +57,9 @@ namespace GUI
 
 		private Point m_pt_ins_stagea = new Point(0, 0);
 		private Point m_pt_ins_stageb = new Point(0, 0);
+
 		
-		//private int m_nmotor_angle_unload = 0;
-		//private int m_nmotor_angle_cst_unloading = 0, m_nmotor_angle_ng = 0;
+
 
 		public Operation_Main()
 		{
@@ -90,12 +90,12 @@ namespace GUI
 				#region Animation Variable Setting
 				
 				m_pt_ins_stagea = pn_ins_stagea.Location;
-				m_pt_ins_stageb = pn_ins_stageb.Location;				
+				m_pt_ins_stageb = pn_ins_stageb.Location;
 
-				#endregion
-
-				#region SYSTEM
-				xCommon.Make_GU_Button(this, gi.SEQ.dLOT_Cycle_Stop, btn_cycle_stop, 500);
+                #endregion
+                
+                #region SYSTEM
+                xCommon.Make_GU_Button(this, gi.SEQ.dLOT_Cycle_Stop, btn_cycle_stop, 500);
 
 				xGU_Button_Seq_Status xgu_button_system_ready = new xGU_Button_Seq_Status();
 				xgu_button_system_ready._Run_Before_Set_Mode(m_io, string.Format("{0}+{1}", gm.SEQ, gi.SEQ.dCTL_Mode_Mode), gd.SEQ.dCTL_Mode_Mode.Ready);
@@ -105,12 +105,20 @@ namespace GUI
 				xgu_button_system_maint._Run_Before_Set_Mode(m_io, string.Format("{0}+{1}", gm.SEQ, gi.SEQ.dCTL_Mode_Mode), gd.SEQ.dCTL_Mode_Mode.Maint);
 				xgu_button_system_maint._Set_Start(this, m_io, string.Format("{0}+{1}", gm.SEQ, gi.SEQ.dCTL_Mode_Status), btn_system_maint, 100, Color.White, Color.Red, gd.SEQ.dCTL_Mode_Status.Run, gd.SEQ.dCTL_Mode_Status.Abort, "수동", "자동-중지", "시스템 모드를 수동으로 변경하시겠습니까?");
 
-				#endregion
+                #endregion
 
-				
+                #region Manual Load 
+                xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.ManualLoad, btn_ins_stagea_manual_init, btn_ins_stagea_manual_init.Text);
+                xCommon.Make_GU_Button_Seq_Status(this, gi.SEQ.dMNG_INS_StageB_Status, gi.SEQ.dMNG_INS_StageB_Mode, gd.SEQ.dMNG_INS_StageB_Mode.ManualLoad, btn_ins_stageb_manual_init, btn_ins_stageb_manual_init.Text);
+                #endregion
 
-			}
-			catch (Exception ex)
+                #region Measurement
+				xGU_Grid xgu_grid_measurement_result = new xGU_Grid();
+				xgu_grid_measurement_result._Set_Start(this, m_io, grid_measurement_result, grid_measurement_result._Config_File_Link, gm.SEQ);
+				#endregion				
+
+            }
+            catch (Exception ex)
 			{
 				xUtility_Ex_Msg_Box_And_Log._Error(m_log, ex, "[GUI]Operation_Main.Operation_Maint_LD_Load() Fail");
 			}
@@ -428,62 +436,12 @@ namespace GUI
 					m_mutex_reason.ReleaseMutex();
 				}
 
-				grid_yield._grid_redraw(false);
-
-				int ncol = -1, nrow, nindex;
-				List<string> ltio_value, ltreason_name;
-				foreach (KeyValuePair<teINSPECTION_MODULE, List<string>> key_value in m_dtinspection_module_to_read_io)
-				{
-					ltreason_name = m_dtinspection_module_to_reason_name[key_value.Key];
-					foreach (string strio in key_value.Value)
-					{
-						ncol += 2;
-						ltio_value = m_io._Get_List(gm.SEQ, strio);
-						for (nindex = 0; nindex < ltreason_name.Count; nindex++)
-						{
-							nrow = m_dtreason_name_to_row_no[ltreason_name[nindex]];
-							grid_yield._set_cell_text(nrow, ncol, ltio_value[nindex]);
-						}
-						grid_yield._set_cell_text(grid_yield._Count_Row - 1, ncol, ltio_value[ltio_value.Count - 1]);
-					}
-				}
-
-				ncol = -1;
-				int ntotal;
-				string strget;
-				foreach (KeyValuePair<teINSPECTION_MODULE, List<string>> key_value in m_dtinspection_module_to_read_io)
-				{
-					foreach (string strio in key_value.Value)
-					{
-						ncol += 2;
-						ntotal = 0;
-						for (nrow = 3; nrow < grid_yield._Count_Row; nrow++)
-						{
-							strget = grid_yield._get_cell_text(nrow, ncol);
-							if (string.IsNullOrWhiteSpace(strget) != true) ntotal += int.Parse(strget);
-						}
-						grid_yield._set_cell_text(2, ncol, ntotal.ToString());
-
-						for (nrow = 3; nrow < grid_yield._Count_Row; nrow++)
-						{
-							strget = grid_yield._get_cell_text(nrow, ncol);
-							if (string.IsNullOrWhiteSpace(strget) == true)
-							{
-								continue;
-							}
-							if (ntotal > 0) grid_yield._set_cell_text(nrow, ncol + 1, string.Format("{0:F1}", double.Parse(strget) * 100 / (double)ntotal));
-							else grid_yield._set_cell_text(nrow, ncol + 1, "0.0");
-						}
-					}
-				}
-
-				grid_yield._grid_redraw(true);
+				
 			}
 			catch (Exception ex)
 			{
 				m_mutex_reason.ReleaseMutex();
 				tmr_reason.Enabled = false;
-				grid_yield._grid_redraw(true);
 				xUtility_Ex_Msg_Box_And_Log._Error(m_log, ex, "[GUI]Main_Operation.tmr_reason_Tick() Fail");
 			}
 		}
@@ -495,7 +453,7 @@ namespace GUI
 				string strlot_control = m_io._Get(gm.SEQ, gi.SEQ.dLOT_Control);
 				bool bcan_not_exist_in_system = CAN_Not_Exist_In_System();
 
-
+				//TODO
 				#region PPM & YIELD
 				lc_spm.Value		 = m_io._Get(gm.SEQ, gi.SEQ.aSCH_PPM);
 				lc_total_sum.Value	= m_io._Get(gm.SEQ, gi.SEQ.sLOT_Yield_Total_SUM);
@@ -617,8 +575,6 @@ namespace GUI
 				#region INS StageA
 
 				xCommon.Update_CAN_Info(grid_ins_stagea, gi.SEQ.sSCH_CAN_Info_INS_StageA);
-
-
 				// Stage Align
 				switch (m_io._Get(gm.SEQ, gi.SEQ.diIO_INS_StageA_Align_FWD_1) + m_io._Get(gm.SEQ, gi.SEQ.diIO_INS_StageA_Align_BWD_1))
 				{
@@ -636,9 +592,9 @@ namespace GUI
 				// Stage Sensor 
 				led_ins_stagea.On = m_io._Equal(gm.SEQ, gi.SEQ.diIO_INS_StageA_Mat_Detect, gd.SEQ.diIO_INS_StageA_Mat_Detect.On) > 0 ? true : false;
 
-				string strcurrent_pos;
-				strcurrent_pos = m_io._Get(gm.SEQ, gi.SEQ.dMNG_INS_StageA_Current_Position);
-				if (strcurrent_pos.ToUpper().Contains("UNKNOWN") == true)
+				string strcurrent_posa;
+				strcurrent_posa = m_io._Get(gm.SEQ, gi.SEQ.dMNG_INS_StageA_Current_Position);
+				if (strcurrent_posa.ToUpper().Contains("UNKNOWN") == true)
 				{
 					lb_ins_stagea_pos.ForeColor = Color.Red;
 				}
@@ -646,16 +602,16 @@ namespace GUI
 				{
 					lb_ins_stagea_pos.ForeColor = Color.Black;
 				}
-				lb_ins_stagea_pos.Text = strcurrent_pos;
+				lb_ins_stagea_pos.Text = strcurrent_posa;
 				lb_ins_stage_motor.Text = string.Format("X[{0}] : {2}\nZ[{1}] : {3}"	,(int)xDefine.teAxis_NO.INS_Stage_X,
 																						(int)xDefine.teAxis_NO.INS_Stage_Z,
 																						m_io._Get(gm.SEQ, string.Format(gi.SEQ.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X)),
 																						m_io._Get(gm.SEQ, string.Format(gi.SEQ.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z)));
 
-				switch (strcurrent_pos)
+				switch (strcurrent_posa)
 				{
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.Wait: pn_ins_stagea.Location = m_pt_ins_stagea; break;
-					case gd.SEQ.dMNG_INS_StageA_Current_Position.UnLoad: pn_ins_stagea.Location = m_pt_ins_stagea; break;
+					case gd.SEQ.dMNG_INS_StageA_Current_Position.Unload: pn_ins_stagea.Location = m_pt_ins_stagea; break;
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.Load: pn_ins_stagea.Location = m_pt_ins_stagea; break;
 
 					case gd.SEQ.dMNG_INS_StageA_Current_Position.L4: pn_ins_stagea.Location = new Point(m_pt_ins_stagea.X + 55, m_pt_ins_stagea.Y); break;
@@ -680,25 +636,74 @@ namespace GUI
 				}
 				#endregion
 
+				#region INS StageB
+
+				xCommon.Update_CAN_Info(grid_ins_stageb, gi.SEQ.sSCH_CAN_Info_INS_StageB);
+
+				string strcurrent_posb;
+				strcurrent_posb = m_io._Get(gm.SEQ, gi.SEQ.dMNG_INS_StageB_Current_Position);
+				if (strcurrent_posb.ToUpper().Contains("UNKNOWN") == true)
+				{
+					lb_ins_stageb_pos.ForeColor = Color.Red;
+				}
+				else
+				{
+					lb_ins_stageb_pos.ForeColor = Color.Black;
+				}
+				lb_ins_stageb_pos.Text = strcurrent_posb;
+				lb_ins_stageb_motor.Text = string.Format("X[{0}] : {2}\nZ[{1}] : {3}"	,(int)xDefine.teAxis_NO.INS_Stage_X,
+																						(int)xDefine.teAxis_NO.INS_Stage_Z,
+																						m_io._Get(gm.SEQ, string.Format(gi.SEQ.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_X)),
+																						m_io._Get(gm.SEQ, string.Format(gi.SEQ.aiSVM_Position_X, (int)xDefine.teAxis_NO.INS_Stage_Z)));
+
+				switch (strcurrent_posb)
+				{
+					case gd.SEQ.dMNG_INS_StageB_Current_Position.Wait: pn_ins_stageb.Location = m_pt_ins_stageb; break;
+					case gd.SEQ.dMNG_INS_StageB_Current_Position.Unload: pn_ins_stageb.Location = m_pt_ins_stageb; break;
+					case gd.SEQ.dMNG_INS_StageB_Current_Position.Load: pn_ins_stageb.Location = m_pt_ins_stageb; break;
+
+					case gd.SEQ.dMNG_INS_StageB_Current_Position.Target: pn_ins_stageb.Location = new Point(m_pt_ins_stageb.X + 110, m_pt_ins_stagea.Y); break;
+
+				}
+				#endregion
+
+				#region Image
+				string stropen_ra_image_path = m_io._Get(gm.SEQ, gi.SEQ.sSCH_Open_RA_Image_Path);
+				string stropen_rb_image_path = m_io._Get(gm.SEQ, gi.SEQ.sSCH_Open_RB_Image_Path);
+				string strtelecentric_image_path = m_io._Get(gm.SEQ, gi.SEQ.sSCH_Telecentric_Image_Path);
+
+				if (xCommon.CAN_Exist(gi.SEQ.sSCH_CAN_Info_INS_StageA) > 0)
+				{
+					if (string.IsNullOrWhiteSpace(stropen_ra_image_path) != true && m_xpath._Is_File(stropen_ra_image_path) > 0) pic_open_ra._Image_File = stropen_ra_image_path;
+					if (string.IsNullOrWhiteSpace(stropen_rb_image_path) != true && m_xpath._Is_File(stropen_rb_image_path) > 0) pic_open_rb._Image_File = stropen_rb_image_path;
+					if (string.IsNullOrWhiteSpace(strtelecentric_image_path) != true && m_xpath._Is_File(strtelecentric_image_path) > 0) pic_telecentric._Image_File = strtelecentric_image_path;
+				}
+				else
+				{
+					pic_open_ra._Image_Delete();
+					pic_open_rb._Image_Delete();
+					pic_telecentric._Image_Delete();
+				}
+				#endregion
+
+				#region Model Image
+				if (m_io._Equal(gm.SEQ, gi.SEQ.sLOT_Recipe, "TEST1") > 0) pictureBox_model.Image = Properties.Resources.TEST1;
+				else if (m_io._Equal(gm.SEQ, gi.SEQ.sLOT_Recipe, "TEST2") > 0) pictureBox_model.Image = Properties.Resources.TEST2;
+				else pictureBox_model.Image = Properties.Resources.alarm;
+				#endregion
+
+
 				// TODO
 				#region Inspection Action
 				pn_openr_a_inspection.Visible		= xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.InspectionOpeningRadiusA) > 0 ? true : false;
 				pn_telecentric_inspection.Visible	= xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.InspectionTelecentric) > 0 ? true : false;
 				pn_openr_b_inspection.Visible		= xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageA_Status, gi.SEQ.dMNG_INS_StageA_Mode, gd.SEQ.dMNG_INS_StageA_Mode.InspectionOpeningRadiusB) > 0 ? true : false;
-				//pn_3d_scan_inspection.Visible		= xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageB_Status, gi.SEQ.dMNG_INS_StageB_Mode, gd.SEQ.dMNG_INS_StageB_Mode.StartInspection) > 0 ? true : false;
+				pn_3d_scan_inspection.Visible		= xCommon.Check_Status_Run(gi.SEQ.dMNG_INS_StageB_Status, gi.SEQ.dMNG_INS_StageB_Mode, gd.SEQ.dMNG_INS_StageB_Mode.Inspection3DScan) > 0 ? true : false;
 				#endregion
 
 				#region Alarm Area
 				Update_Alarm_Area(gi.SEQ.dMON_Alarm_Occur_INS_StageA,			gd.SEQ.dMON_Alarm_Occur_INS_StageA.Yes,			lb_title_ins_stagea);
 				Update_Alarm_Area(gi.SEQ.dMON_Alarm_Occur_INS_StageB,			gd.SEQ.dMON_Alarm_Occur_INS_StageB.Yes,			lb_title_ins_stageb);								
-				#endregion
-
-				// TODO
-				#region Model Image
-				if (m_io._Equal(gm.SEQ, gi.SEQ.sLOT_Recipe, "Rear_Housing") > 0)	 pictureBox_model.Image = Properties.Resources.ST_Rear_Housing;
-				else if (m_io._Equal(gm.SEQ, gi.SEQ.sLOT_Recipe, "Lens_Holder") > 0) pictureBox_model.Image = Properties.Resources.ST_Lenz_Holder;
-				else if (m_io._Equal(gm.SEQ, gi.SEQ.sLOT_Recipe, "Lens_Holder") > 0) pictureBox_model.Image = Properties.Resources.WV_Rear_Housing;
-				else																 pictureBox_model.Image = Properties.Resources.alarm;
 				#endregion
 
 
@@ -756,45 +761,13 @@ namespace GUI
 					}
 					m_dtinspection_module_to_reason_name[teINSPECTION_MODULE.FINAL] = m_ltreason_name;
 
-					grid_yield._grid_redraw(false);
 
-					grid_yield._Count_Row = 3 + m_ltreason_name.Count + 1;
-
-					nrow = 1;
-					grid_yield._set_cell_text(++nrow, 0, "NG Total");
-					foreach (string strname in m_ltreason_name) grid_yield._set_cell_text(++nrow, 0, strname.Substring(0, 1).ToUpper() + strname.Substring(1).ToLower());
-					grid_yield._set_cell_text(++nrow, 0, "Others");
-
-					for (nrow = 3; nrow < grid_yield._Count_Row; nrow++)
-					{
-						for (ncol = 1; ncol < grid_yield._Count_Col; ncol++) grid_yield._set_cell_text(nrow, ncol, "");
-					}
-
-					ncol = -1;
-					List<string> ltget_reason_name;
-					foreach (KeyValuePair<teINSPECTION_MODULE, List<string>> key_value in m_dtinspection_module_to_read_io)
-					{
-						ltget_reason_name = m_dtinspection_module_to_reason_name[key_value.Key];
-						foreach (string strio in key_value.Value)
-						{
-							ncol += 2;
-							for (nindex = 0; nindex < ltget_reason_name.Count; nindex++)
-							{
-								nrow = m_dtreason_name_to_row_no[ltget_reason_name[nindex]];
-								grid_yield._set_cell_text(nrow, ncol, "0");
-								grid_yield._set_cell_text(nrow, ncol + 1, "0.0");
-							}
-						}
-					}
-
-					grid_yield._grid_redraw(true);
 				}
 
 				m_io._Set(gi.me.dGUI_REA_Change_Event_Register, gd.me.dGUI_REA_Change_Event_Register.No);
 			}
 			catch (Exception ex)
 			{
-				grid_yield._grid_redraw(true);
 				xUtility_Ex_Msg_Box_And_Log._Error(m_log, ex, "[GUI]Main_Operation.File_Read_Reason_Register() Fail");
 			}
 		}
@@ -881,5 +854,6 @@ namespace GUI
 
 			return false;
 		}
+
 	}
 }
